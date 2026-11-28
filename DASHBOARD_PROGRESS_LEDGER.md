@@ -1418,6 +1418,18 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Listing Duration identity through edjobs `k12_posting_identity()` (Utah phase 0, gap 2 slice 1; branch
+  `posting-identity-spells`; edjobs 0.115.0, bostickmike/edjobs#121; Mike's decision 1, 2026-11-28: the package's
+  rule for every state is this repo's Listing Duration key, district + board + title + posted date, numbered;
+  `claude-notes/2026-11-28_gap2-posting-id/README.md`). The K-12 and HE spells panels and `check_frozen_boards.R`
+  call the package (`k12_posting_board()` with the WSBA page as `feeds`); `assign_posting_identity()`,
+  `k12_posting_source()` and `k12_source_posting_id()` deleted here (exports they would mask). Rebuilt on the archives
+  against main's code: `posting_spells_k12.csv` equal apart from the fallback IDs' text (13,063 postings; 11,670
+  fallback IDs, posted date now YYYY-MM-DD), durations, first-seen, advertised windows, HE spells and frozen boards
+  byte-identical. The weekly `posting_id` is unchanged here (slice 2). Pin 0.115.0 (manifest edjobs entry by hand).
+  Rehearsed 2026-11-28 (`claude-notes/logs/2026-11-28_rehearsal-wy-posting-identity.log`): every step ok, rebuild
+  parity 11 of 11, pre- and post-run suites 1511 passed, 0 failed; raw archive 723 rows (AppliTrack 266,
+  SchoolSpring 239, Red Rover 78, TedK12 19, WSBA 44).
 - [x] Direct-board loop through edjobs `k12_raw_rows()` (Utah phase 0, gap 1; branch `raw-rows`; edjobs 0.114.0). Each
   platform in the registry loop keeps its fetch; the mapping to the raw row is the package's. Deleted here (edjobs
   exports they would mask, or replaced): `K12_PLATFORM_SOURCE_LABELS`, `k12_posting_source_label()`,
