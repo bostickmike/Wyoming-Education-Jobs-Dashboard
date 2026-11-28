@@ -1418,6 +1418,15 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] College context through edjobs `refresh_he_context()` (Utah phase 0, gap 3 slice 1b; branch `he-context`; edjobs
+  0.120.0, bostickmike/edjobs#126). The four context chunks are one call: IPEDS staff pay, UW's salary book
+  (`WY_HE_CONFIG`'s `refresh_extra`), salarymap.csv's rows and fixed columns, IPEDS salaries, enrollment and its
+  trend, Pell, county context, same log labels. Mike's call 2026-11-28: the college registry is salarymap.csv's list
+  (additions and removals named) instead of stopping the run; a college with no IPEDS unitid is named;
+  `refresh_he_static_columns()` deleted. Pin 0.120.0. Rehearsed 2026-11-28
+  (`claude-notes/logs/2026-11-28_rehearsal-wy-he-context.log`): every step ok, parity 11 of 11, suites 1517 passed, 0
+  failed; salarymap.csv identical in every cell to the same day's old-code rehearsal (9 rows), uw_salary_book.csv
+  identical; every context fetch ok.
 - [x] College run through edjobs `scrape_he()` / `run_he()` (Utah phase 0, gap 3 slice 1a; branch `run-he`; edjobs
   0.119.0, bostickmike/edjobs#125; Mike's option A 2026-11-28). `WY_HE_CONFIG`: the name corrections and UW's salary
   book as `after_finish`. Posting status and the coverage calendar run after it. The root-level second copy of
