@@ -227,10 +227,10 @@ test_that("AppliTrack postings carry their job ID, per-posting link and closing 
   expect_true(is.na(applitrack_posting_url("tcsd", NA_character_)))
   # The pipeline's source_id "applitrack:<tenant>:<job id>" is the posting_id
   # as given, so two postings with the same title stay two postings.
-  ids <- build_k12_posting_id(source_id = c("applitrack:tcsd:1", "applitrack:tcsd:2"),
-                              title = "Paraprofessional", location = "District Wide",
-                              date_posted = "2026-10-01", url = "https://www.applitrack.com/tcsd/onlineapp/default.aspx?all=1",
-                              district = "Teton County School District 1")
+  ids <- wy_k12_posting_id(data.frame(posting_id = c("applitrack:tcsd:1", "applitrack:tcsd:2"),
+                                      title = "Paraprofessional", location = "District Wide",
+                                      date_posted = "2026-10-01", url = "https://www.applitrack.com/tcsd/onlineapp/default.aspx?all=1",
+                                      District = "Teton County School District 1"))
   expect_equal(ids, c("applitrack:tcsd:1", "applitrack:tcsd:2"))
 })
 
