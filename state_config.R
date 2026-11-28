@@ -92,8 +92,18 @@ carried_surrounding_population <- function(basis, saipe, district_names) {
   pool_saipe_population(saipe[as.character(saipe$LEAID) %in% ids, , drop = FALSE])
 }
 
+# The college run's settings (edjobs scrape_he() / run_he(), gap 3 slice 1a, 2026-11-28; Mike's option A): one group
+# per registry row in file order (the default), the name corrections, and UW's own salary book for its staff
+# postings after the IPEDS estimates (uw_salary_book.R: the median salary of UW staff with the same title).
+wy_uw_salary_book_step <- function(hedata) {
+  path <- file.path("Wy_Ed_Jobs", "uw_salary_book.csv")
+  if (!file.exists(path) || !"Est_Pay" %in% names(hedata)) return(hedata)
+  attach_uw_salary_book_estimates(hedata, utils::read.csv(path, stringsAsFactors = FALSE))
+}
+WY_HE_CONFIG <- he_config(canonicalize = function(x) canonicalize_he_institution(x), after_finish = wy_uw_salary_book_step)
+
 set_state_config(state_config(
-  state = "Wyoming", fips = "56", app_dir = "Wy_Ed_Jobs",
+  state = "Wyoming", fips = "56", app_dir = "Wy_Ed_Jobs", he = WY_HE_CONFIG,
   feed = list(short_name = "WSBA", label = "WSBA statewide vacancies", url = "https://www.wsba-wy.org/vacancies",
               discrepancy_file = "wy_discrepancy_report.csv",
               signature = c("wsba", "wyoming")),   # words the page must show (pre-flight canary, edjobs 0.52.0)

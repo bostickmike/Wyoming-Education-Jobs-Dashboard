@@ -67,9 +67,10 @@ test_that("the higher-ed scrape and combine keep PeopleAdmin's Page_Places for p
   rmd_lines <- readLines(here::here("Wy_ED_Jobs.Rmd"), warn = FALSE)
   scrape_code <- extract_chunk_code(rmd_lines, "higher ed scrapes")
   scrape_code <- sub('source\\("direct_api_scrapers.R"\\)', "", scrape_code)
-  munge_lines <- strsplit(extract_chunk_code(rmd_lines, "munge he data"), "\n")[[1]]
-  bind_code <- grep("^hedata <- combine_he_frames\\(", munge_lines, value = TRUE)
-  expect_length(bind_code, 1)
+  scrape_code <- sub('source\\("uw_salary_book.R"\\)', "", scrape_code)
+  # The munge chunk binds the frames inside edjobs run_he() (combine_he_frames(), 2026-11-28).
+  expect_match(extract_chunk_code(rmd_lines, "munge he data"), "run_he\\(he_frames")
+  bind_code <- "hedata <- combine_he_frames(he_frames)"
 
   posting <- function(title, inst_label) {
     df <- data.frame(Title = title, Location = inst_label, Posted_Date = "2026-11-16",

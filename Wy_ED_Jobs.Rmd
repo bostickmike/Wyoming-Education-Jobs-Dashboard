@@ -601,13 +601,11 @@ source("direct_api_scrapers.R")
 #     hashes.
 #   - UWHeuristic: UW's Oracle Cloud HCM JSON API (fetch_uw_postings(), direct_api_scrapers.R).
 # These replaced the old RSelenium scrapers.
+# Since 2026-11-28 through edjobs scrape_he() (0.119.0, gap 3 slice 1a) with state_config.R's WY_HE_CONFIG; the
+# columns the run keeps are combine_he_frames()'s (the per-college select() here before was the same set).
+source("uw_salary_book.R")   # attach_uw_salary_book_estimates(), WY_HE_CONFIG's after_finish step
 he_registry <- read_he_registry()
-he_frames <- lapply(scrape_registry_platforms(he_registry, NULL, source = "he_institution_registry.csv", shape = "raw"),
-                    function(df) {
-  # A college whose board came back empty keeps its name on a zero-row frame, as before.
-  if (!"Institution" %in% names(df)) df$Institution <- character(0)
-  df %>% select(Title, Location, Posted_Date, Institution, Link, any_of(c(POSTED_PAY_COLUMNS, "Close_Date", "Page_Places")))
-})
+he_frames <- scrape_he(registry = he_registry)
 print(vapply(he_frames, nrow, integer(1)))
 
 ```
@@ -620,32 +618,18 @@ library(writexl)
 library(tidyverse)
 library(readxl)
 
-# Combine all datasets. Pay_* is the pay the posting states: the NEOGOV
-# colleges (LCCC, Casper, Central, Gillette), the PeopleAdmin ones (Western,
-# Eastern, Sheridan, Northwest) and UW carry it (NA where a posting states
-# none). It's kept in hedata.xlsx and the raw archive, but not in the
-# accumulated facultydata.csv below.
-# Close_Date: PeopleAdmin's own close date (or "Open Until Filled"); NA for the other colleges.
-hedata <- combine_he_frames(he_frames)
-
-# Where each posting goes on the map (edjobs place_he_postings(), 2026-11-16):
-# a posting is placed at another WY town only when the posting itself names
-# that town: its Location ("Jackson", "Laramie, WY (Laramie Campus)"), a title
-# marker ("(Rock Springs Campus)"), or an explicit sentence on its PeopleAdmin
-# page (Page_Places, edjobs 0.34.0: "This position is located in Wright, WY",
-# "at the Green River Center"; the four PeopleAdmin colleges' Location is a
-# fixed campus label). Towns come from places.csv (every Census place in the
-# state, its point and county). Anything else (the main campus town, a
-# department, "United States", several towns, another state) stays at the main
-# campus; Place_Basis says which, for the map's note. Page_Places is dropped there.
-hedata <- place_he_postings(hedata, he_registry, read_state_places("places.csv"), "WY")
-
-# Save data with a time stamp
-file_name <- paste0("hedata_", Sys.Date(), ".xlsx")
-
-write_xlsx(hedata, path = file_name)
-
-write_xlsx(hedata, path = file.path("Archived_HE_Data", file_name))
+# The college run (edjobs run_he(), 0.119.0): the frames as one table (combine_he_frames(): Pay_* is the pay the
+# posting states, kept in hedata.xlsx and the raw archive, not in facultydata.csv; Close_Date is PeopleAdmin's own
+# close date), each posting on the map (place_he_postings(): placed at another WY town only when the posting itself
+# names it: its Location, a title marker, or a sentence on its PeopleAdmin page; otherwise the main campus;
+# Place_Basis says which), the raw archive Archived_HE_Data/hedata_<date>.xlsx as scraped, the dashboard's rows
+# (finish_he_rows(): non-postings out, implausible pay blanked, IPEDS staff estimates; then UW's salary book,
+# WY_HE_CONFIG's after_finish) in Wy_Ed_Jobs/hedata.xlsx, and the history files with canonical institution names
+# (write_he_history(); adjunct/pooled titles get their own Job_Type; scripts/rebuild_he_history_from_archive.R builds
+# them with the same build_he_history()). The archive keeps the scraper's spelling; everything after uses the
+# canonical name.
+he_run <- run_he(he_frames, registry = he_registry)
+hedata <- he_run$hedata
 
 # Timestamps straight to the run log (this chunk hides its messages): the
 # 2026-11-13 run sat 16+ minutes in this chunk and hit the job time limit,
@@ -672,42 +656,11 @@ library(edjobs)
 tryCatch(refresh_coverage_calendar(
   "coverage_calendar.csv", "scrape_log.csv",
   k12_entities = read_k12_registry()$District,
-  data_k12 = unique(combined$District), data_he = unique(hedata$Institution),
+  data_k12 = unique(combined$District), data_he = unique(he_run$archived$Institution),
   feeds = c("WSBA statewide feed" = "^WSBA statewide vacancies$",
             "WSBA + own-page districts (group)" = "^Miscellaneous K-12 districts")),
   error = function(e) message("Coverage calendar not updated: ", conditionMessage(e)))
-log_step("coverage calendar: done; pay estimates: start")
-# Non-postings ("Job Title" headers, "No Jobs" notices) stay in the raw archive above but are dropped from
-# everything shown or counted, implausible posted pay is blanked, and staff postings that state no pay get the
-# institution's IPEDS average for their staff category (ipeds_staff_salaries.csv from the previous run), added
-# after the raw archive write (edjobs finish_he_rows()).
-library(edjobs)
-hedata <- finish_he_rows(hedata, "Wy_Ed_Jobs", canonicalize_he_institution)
-# University of Wyoming staff postings use UW's own salary book instead
-# (uw_salary_book.R): the median salary of UW staff with the same title.
-source("uw_salary_book.R")
-uw_book_path <- file.path("Wy_Ed_Jobs", "uw_salary_book.csv")
-if (file.exists(uw_book_path) && "Est_Pay" %in% names(hedata)) {
-  hedata <- attach_uw_salary_book_estimates(hedata, read.csv(uw_book_path, stringsAsFactors = FALSE))
-}
-write_xlsx(hedata, path = file.path("Wy_Ed_Jobs", "hedata.xlsx"))
-log_step("pay estimates: done")
-
-# Fix historical institution-name typos before anything downstream keys off
-# Institution, so a college's history doesn't silently split across two
-# spellings (see canonicalize_he_institution() in k12_he_classification.R).
-# Applied to this week's raw hedata AFTER the xlsx archive writes above, so
-# the archived raw snapshot keeps whatever spelling the scraper actually
-# produced that week (the historical record of what really happened),
-# while everything derived from here on uses the canonical name.
-hedata <- hedata %>%
-  mutate(Institution = canonicalize_he_institution(Institution))
-
-# The higher-ed history files (faculty rows, institution and job-type weekly totals, allsum_he, allnow_he), appended
-# in one call (edjobs 0.97.0): only this run's rows are classified and appended, and a same-day re-run replaces
-# that day's rows. Adjunct/pooled titles get their own Job_Type, so a standing adjunct pool isn't counted as
-# full-time faculty hiring. scripts/rebuild_he_history_from_archive.R builds them with the same build_he_history().
-write_he_history(hedata, "Wy_Ed_Jobs")
+log_step("coverage calendar: done")
 ```
 
 ### Higher Ed faculty salary data, from IPEDS via the Urban Institute's Education Data Portal API

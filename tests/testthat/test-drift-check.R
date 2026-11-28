@@ -93,11 +93,11 @@ test_that("every misc_district_registry district resolves to a fetch_* with the 
 test_that("every he_institution_registry.csv college resolves to the call the Rmd's stage makes", {
   he <- read_he_registry()
   expect_equal(nrow(he), 9)
-  # Wy_ED_Jobs.Rmd scrapes the colleges with edjobs::scrape_registry_platforms() (2026-11-24): one group per row in
-  # file order, each row's spec, so the spec IS the call.
+  # Wy_ED_Jobs.Rmd scrapes the colleges with edjobs::scrape_he() (2026-11-28; scrape_registry_platforms() before):
+  # WY_HE_CONFIG has no platform groups, so one group per row in file order, each row's spec: the spec IS the call.
   rmd <- paste(readLines(here::here("Wy_ED_Jobs.Rmd"), warn = FALSE), collapse = "\n")
-  expect_match(rmd, "scrape_registry_platforms(he_registry, NULL, source = \"he_institution_registry.csv\", shape = \"raw\")",
-               fixed = TRUE)
+  expect_match(rmd, "he_frames <- scrape_he(registry = he_registry)", fixed = TRUE)
+  expect_null(current_state_config()$he$platforms)
   expect_setequal(unique(he$Platform), c("Neogov", "PeopleAdmin", "UWHeuristic"))
   for (i in seq_len(nrow(he))) {
     call <- resolve_scraper_call(he$Institution[i])
