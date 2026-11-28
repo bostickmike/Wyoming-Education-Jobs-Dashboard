@@ -174,70 +174,10 @@ parse_uw_requisitions <- function(reqs_df, ui_base) {
 # organization ID the API takes.
 # ---------------------------------------------------------------------------
 
-# Converts platforms that expose a source posting ID into the K-12 pipeline's
-# lowercase schema without discarding their deep links or identities.
-# The board a K-12 row was read from, written into Posting_Source at scrape
-# time (Wy_ED_Jobs.Rmd, fetch_all_misc_district_postings()) and archived, so
-# a rebuild reads it back. Same wording as Montana's, so the states' files
-# stack: "<platform> (direct district board)" for a registry platform,
-# "<platform> district site (direct board)" for a district's own page, and
-# the statewide feed's label (state_config.R) for a WSBA row.
-# Keyed by k12_district_registry.csv's Platform (renamed 2026-11-16, one
-# registry schema; the labels, which are written into the data, unchanged).
-K12_PLATFORM_SOURCE_LABELS <- c(
-  AppliTrack = "AppliTrack (direct district board)", TedK12 = "TedK12 (direct district board)",
-  SchoolSpring = "SchoolSpring (direct district board)", RedRoverK12 = "Red Rover (direct district board)",
-  Paylocity = "Paylocity (direct board)",
-  SmartSites = "SmartSites district site (direct board)",
-  SchoolBlocks = "SchoolBlocks district site (direct board)", Edlio = "Edlio district site (direct board)",
-  EdlioTabs = "Edlio district site (direct board)",
-  GoogleSitesBespoke = "Google Sites district site (direct board)",
-  EducationalNetworks = "Educational Networks district site (direct board)",
-  Apptegy = "Apptegy district site (direct board)", PrairieViewHeuristic = "Prairie View district site (direct board)"
-)
+# The K-12 Posting_Source labels (K12_PLATFORM_SOURCE_LABELS, k12_posting_source_label()) and the mapping of a
+# board's fetch to the raw row (k12_raw_rows(), which replaced normalize_id_backed_k12_postings()) are in edjobs
+# since 0.114.0 (Utah phase 0 gap 1). WSBA's label stays here.
 WSBA_POSTING_SOURCE <- "WSBA statewide vacancies"
-# A platform with no label yet gets "<platform> (direct board)" and a warning,
-# not an error: inside the misc loop's safe_scrape() an error lost every misc
-# and WSBA row (2026-11-13 review). The test below still requires a label for
-# every registry platform.
-k12_posting_source_label <- function(platform) {
-  label <- unname(K12_PLATFORM_SOURCE_LABELS[as.character(platform)])
-  missing <- is.na(label) & !is.na(platform)
-  if (any(missing)) {
-    warning("No Posting_Source label for platform: ", paste(unique(platform[missing]), collapse = ", "),
-            "; add it to K12_PLATFORM_SOURCE_LABELS", call. = FALSE)
-    label[missing] <- paste0(platform[missing], " (direct board)")
-  }
-  label
-}
-
-normalize_id_backed_k12_postings <- function(postings) {
-  required <- c("Title", "Location", "Posted_Date", "Posting_ID", "Link", "District")
-  missing <- setdiff(required, names(postings))
-  if (length(missing) > 0) {
-    stop(
-      "normalize_id_backed_k12_postings(): missing required column(s): ",
-      paste(missing, collapse = ", ")
-    )
-  }
-
-  # Pay_* passes through when the platform states it (RedRover); NA otherwise.
-  postings <- ensure_posted_pay_columns(postings)
-  data.frame(
-    title = as.character(postings$Title),
-    date_posted = as.character(postings$Posted_Date),
-    position = NA_character_,
-    location = as.character(postings$Location),
-    url = as.character(postings$Link),
-    posting_id = as.character(postings$Posting_ID),
-    District = as.character(postings$District),
-    Pay_Min = as.numeric(postings$Pay_Min),
-    Pay_Max = as.numeric(postings$Pay_Max),
-    Pay_Unit = as.character(postings$Pay_Unit),
-    Pay_Text = as.character(postings$Pay_Text),
-    stringsAsFactors = FALSE
-  )
-}
 
 # ---------------------------------------------------------------------------
 # Applitrack (K-12 districts) -- script-injection endpoint whose payload is
