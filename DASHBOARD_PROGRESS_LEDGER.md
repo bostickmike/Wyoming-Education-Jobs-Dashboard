@@ -1418,6 +1418,22 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Weekly `posting_id` through edjobs `k12_posting_identity()`, history restated (Utah phase 0, gap 2 slice 2;
+  branch `posting-identity-weekly`; edjobs 0.117.0, bostickmike/edjobs#121-#123; `claude-notes/2026-11-28_gap2-wy-weekly/`).
+  `wy_k12_posting_id()` replaces `build_k12_posting_id()`: the posting's own link or source ID, else district + board +
+  title + posted date, numbered within the run; rows identical in every column share one ID (Sweetwater's per-building
+  copies still count once). The Rmd numbers every row before anything is dropped and the rebuild does the same on the
+  archive as read. Found while rehearsing: the package's shared-link rule turned job-number links held by two titles
+  (WSBA's copy worded differently) into two fallback IDs; 0.117.0 keeps job numbers as IDs. History restated once:
+  86 double-counted postings out over 10-23..11-27 (10-30 -26, 11-06 -27: WSBA's AppliTrack `View.asp` links;
+  SchoolSpring `?jobid=`; Paylocity's slug), none added; 11-27 720 -> 713; k12jobanalysis 13,329 -> 13,305;
+  job_duration_spells 1,907 -> 1,906; `k12_recent_postings.csv` rebuilt with the new IDs. Listing Duration with
+  0.117.0: 13,063 -> 13,027 postings, medians unchanged. Run expectations `posting_ids_package_rule`,
+  `posting_id_restate_kept` (Campbell #1 11-27: 26 -> 23) for 12-01; `wsba_schoolspring_counted_once` now passes on the
+  restated files. Pin 0.117.0. Rehearsed 2026-11-28 (`claude-notes/logs/2026-11-28_rehearsal-wy-posting-identity-weekly.log`):
+  every step ok, parity 11 of 11, suites 1514 passed, 0 failed; raw archive 723 rows (AppliTrack 266, SchoolSpring
+  239, Red Rover 78, TedK12 19, WSBA 44) -> combinedclean 713, IDs unique and printable; "new this week" against 11-20
+  (same ISO week as 11-27) 29, none from an ID change (Platte #1's two WSBA town rows are the 11-26 town fill).
 - [x] Listing Duration identity through edjobs `k12_posting_identity()` (Utah phase 0, gap 2 slice 1; branch
   `posting-identity-spells`; edjobs 0.115.0, bostickmike/edjobs#121; Mike's decision 1, 2026-11-28: the package's
   rule for every state is this repo's Listing Duration key, district + board + title + posted date, numbered;
