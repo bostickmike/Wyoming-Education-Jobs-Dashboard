@@ -139,7 +139,9 @@ test_that("SchoolSpring source IDs and deep links survive K-12 aggregation", {
     stringsAsFactors = FALSE
   )
 
-  normalized <- normalize_id_backed_k12_postings(postings)
+  # edjobs k12_raw_rows() (0.114.0) with Crook County SD 1's registry row; was normalize_id_backed_k12_postings().
+  reg <- read_k12_registry()
+  normalized <- k12_raw_rows(postings, reg[reg$District == "Crook County School District 1", ])
   expect_equal(normalized$url, postings$Link)
   expect_equal(normalized$posting_id, postings$Posting_ID)
 
@@ -153,7 +155,7 @@ test_that("SchoolSpring source IDs and deep links survive K-12 aggregation", {
 })
 
 # parse_redrover_json()'s field and empty-board tests moved to edjobs with it (0.14.0); the pay test stays here
-# because it also covers this state's normalize_id_backed_k12_postings().
+# because it also covers the raw row this state archives (edjobs k12_raw_rows(), 0.114.0).
 test_that("parse_redrover_json reads the posting's own pay and keeps hidden pay as NA", {
   # Shapes from the live Johnson County SD1 response (2026-10-30): a pay
   # range, a single figure (min == max), a daily rate, a STIPEND with no
@@ -174,17 +176,17 @@ test_that("parse_redrover_json reads the posting's own pay and keeps hidden pay 
   expect_equal(result$Pay_Text, c("$17.66 - $18.10 per hour", "$20.48 per hour",
                                   "$68.00 - $136.00 per day", NA, NA))
 
-  result$District <- "Johnson County School District #1"
-  normalized <- normalize_id_backed_k12_postings(result)
+  reg <- read_k12_registry()
+  normalized <- k12_raw_rows(result, reg[reg$District == "Johnson County School District 1", ])
   expect_equal(normalized$Pay_Unit, result$Pay_Unit)
   expect_equal(normalized$Pay_Text, result$Pay_Text)
 })
 
-test_that("normalize_id_backed_k12_postings fills Pay_* with NA for a source that states no pay", {
+test_that("the raw row fills Pay_* with NA for a source that states no pay (edjobs k12_raw_rows())", {
   postings <- data.frame(Title = "Teacher", Location = "Sundance", Posted_Date = "2026-10-01",
-                         Posting_ID = "schoolspring:x:1", Link = "https://x/1", District = "Crook",
-                         stringsAsFactors = FALSE)
-  normalized <- normalize_id_backed_k12_postings(postings)
+                         Posting_ID = "schoolspring:x:1", Link = "https://x/1", stringsAsFactors = FALSE)
+  reg <- read_k12_registry()
+  normalized <- k12_raw_rows(postings, reg[reg$District == "Crook County School District 1", ])
   expect_true(is.na(normalized$Pay_Min) && is.na(normalized$Pay_Unit))
   expect_type(normalized$Pay_Min, "double")
 })

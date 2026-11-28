@@ -1418,6 +1418,16 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Direct-board loop through edjobs `k12_raw_rows()` (Utah phase 0, gap 1; branch `raw-rows`; edjobs 0.114.0). Each
+  platform in the registry loop keeps its fetch; the mapping to the raw row is the package's. Deleted here (edjobs
+  exports they would mask, or replaced): `K12_PLATFORM_SOURCE_LABELS`, `k12_posting_source_label()`,
+  `normalize_id_backed_k12_postings()`; their tests use `k12_raw_rows()` with the real registry rows. Mike's calls
+  11-28 (board `position` kept, blank place -> registry `City`) change nothing in WY: the board position was already
+  kept and every registry `City` is blank. Fixture replay on 6 boards: every cell equal. Pin 0.114.0 (manifest edjobs
+  entry by hand). Rehearsed 2026-11-28 (`claude-notes/logs/2026-11-28_rehearsal-wy-raw-rows.log`): every step ok,
+  rebuild parity 11 of 11, pre- and post-run suites 1511 passed, 0 failed. Against the same day's WSBA district-sites
+  rehearsal: raw archive 723 rows, same columns, every cell equal (AppliTrack 266, SchoolSpring 239, Red Rover 78,
+  TedK12 19); `combinedclean.csv` and `k12_recent_postings.csv` byte-identical.
 - [x] WSBA dedupe compares district-site rows too (branch `wsba-district-sites`, 6a83683; Mike's call 11-28: every
   district site, not Paylocity only). `remove_wsba_direct_duplicates()` / `direct_also_on_wsba()` compared WSBA with
   the direct boards only, so a posting on a district site (Paylocity, Apptegy, Edlio, ...) and WSBA counted twice. They
