@@ -80,6 +80,16 @@ carried_surrounding_population <- function(basis, saipe, district_names) {
   pool_saipe_population(saipe[as.character(saipe$LEAID) %in% ids, , drop = FALSE])
 }
 
+# The K-12 board scrape's settings (edjobs scrape_k12(), gap 3 slice 2, 2026-11-28): one group per direct-board row in
+# registry order (the order the Rmd's loop bound them), each platform's expected columns as the loop had them, and
+# SchoolSpring's per-posting details after its fetch.
+WY_K12_CONFIG <- k12_config(
+  expected_cols = list(AppliTrack = c("title", "position", "position2", "date_posted", "location", "closing_date"),
+                       TedK12 = c("title", "date_posted", "position", "location", "url"),
+                       SchoolSpring = c("Title", "Location", "Posted_Date", "Posting_ID", "Link"),
+                       RedRoverK12 = c("Title", "Location", "Posted_Date", "Posting_ID", "Link")),
+  after = list(SchoolSpring = function(df, row) if ("Link" %in% names(df)) add_schoolspring_details(df) else df))
+
 # The college run's settings (edjobs scrape_he() / run_he(), gap 3 slice 1a, 2026-11-28; Mike's option A): one group
 # per registry row in file order (the default), the name corrections, and UW's own salary book for its staff
 # postings after the IPEDS estimates (uw_salary_book.R: the median salary of UW staff with the same title).
@@ -96,7 +106,7 @@ WY_HE_CONFIG <- he_config(canonicalize = function(x) canonicalize_he_institution
                           refresh_extra = wy_uw_salary_book_refresh)
 
 set_state_config(state_config(
-  state = "Wyoming", fips = "56", app_dir = "Wy_Ed_Jobs", he = WY_HE_CONFIG,
+  state = "Wyoming", fips = "56", app_dir = "Wy_Ed_Jobs", he = WY_HE_CONFIG, k12 = WY_K12_CONFIG,
   feed = list(short_name = "WSBA", label = "WSBA statewide vacancies", url = "https://www.wsba-wy.org/vacancies",
               discrepancy_file = "wy_discrepancy_report.csv",
               signature = c("wsba", "wyoming")),   # words the page must show (pre-flight canary, edjobs 0.52.0)

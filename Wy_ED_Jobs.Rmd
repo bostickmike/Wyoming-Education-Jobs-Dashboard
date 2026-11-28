@@ -60,57 +60,12 @@ source("direct_api_scrapers.R")
 # block the rest of the registry.
 registry <- read_direct_board_registry()
 
-all_direct_data <- list()
-
-for (i in seq_len(nrow(registry))) {
-  row <- registry[i, ]
-
-  # Each platform's fetch, then one raw row per posting (edjobs k12_raw_rows(), 0.114.0; Utah phase 0 gap 1): the
-  # posting's own AppliTrack page and job ID, the board's Posting_ID, Close_Date, Job_Status and posted pay,
-  # Posting_Source from the platform (k12_posting_source_label()). An empty or failed fetch gives no rows.
-  df <- switch(row$Platform,
-    AppliTrack = {
-      tenant_path <- applitrack_tenant_path(row$Job_Link)
-      # An empty week is no rows, not a placeholder "No jobs" row (the original loop's, which reached production
-      # as a fake posting: 3 such rows in the 2026-08-28 combinedclean.csv); safe_scrape() logs it.
-      safe_scrape(
-        row$District,
-        scrape_fn = function() fetch_applitrack_postings(tenant_path),
-        expected_cols = c("title", "position", "position2", "date_posted", "location", "closing_date")
-      )
-    },
-    TedK12 = safe_scrape(
-      row$District,
-      scrape_fn = function() fetch_tedk12_postings(row$Job_Link),
-      expected_cols = c("title", "date_posted", "position", "location", "url")
-    ),
-    SchoolSpring = {
-      domain_name <- schoolspring_domain(row$Job_Link)
-      df <- safe_scrape(
-        row$District,
-        scrape_fn = function() fetch_schoolspring_postings(domain_name),
-        expected_cols = c("Title", "Location", "Posted_Date", "Posting_ID", "Link")
-      )
-      # Each posting's own record adds Close_Date (the deadline applicants see; NA for "Posted until filled"),
-      # Job_Status (raw archive only) and posted pay. A failed detail request leaves only that posting's fields NA.
-      if (nrow(df) > 0 && "Link" %in% names(df)) df <- add_schoolspring_details(df)
-      df
-    },
-    RedRoverK12 = {
-      org_slug <- redrover_org_slug(row$Job_Link)
-      safe_scrape(
-        row$District,
-        scrape_fn = function() fetch_redrover_postings(as.character(row$Platform_Key), org_slug),
-        expected_cols = c("Title", "Location", "Posted_Date", "Posting_ID", "Link")
-      )
-    },
-    stop("Unknown Platform in k12_district_registry.csv: ", row$Platform)
-  )
-  district_jobs <- k12_raw_rows(df, row)
-  if (!is.null(district_jobs)) all_direct_data[[length(all_direct_data) + 1]] <- district_jobs
-}
-
-direct_all <- bind_rows(all_direct_data)
+# Since 2026-11-28 through edjobs scrape_k12() (0.121.0, gap 3 slice 2) with state_config.R's WY_K12_CONFIG: each
+# registry row its own group in file order, fetched with its platform's scraper spec (AppliTrack's tenant and
+# SchoolSpring's domain are the registry's Platform_Key, equal to what the loop derived from Job_Link in every row;
+# TedK12 the Job_Link; Red Rover the org id and the link's slug), SchoolSpring's details after the fetch, then
+# k12_raw_rows().
+direct_all <- bind_rows(scrape_k12(registry = registry))
 # The raw file's column order as before k12_raw_rows() (so the archive's layout doesn't change).
 if (nrow(direct_all) > 0) direct_all <- direct_all[c("title", "date_posted", "position", "location", "url", "posting_id", "District", "Close_Date",
                            "Pay_Min", "Pay_Max", "Pay_Unit", "Pay_Text", "Posting_Source", "Job_Status")]
