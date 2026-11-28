@@ -19,7 +19,7 @@ run_of <- function(f) as.Date(sub("^[a-z]+_(\\d{4}-\\d{2}-\\d{2})\\..*$", "\\1",
 k12 <- bind_rows(lapply(recent("Archivek12_Data", "^combined_\\d{4}-\\d{2}-\\d{2}\\.csv$"), function(f) {
   x <- read.csv(f, colClasses = "character")
   data.frame(Run_Date = run_of(f), District = canonicalize_k12_district(spell_text(x$District)),
-             Posting_Source = k12_posting_source(x$url), title = spell_text(x$title), stringsAsFactors = FALSE)
+             Posting_Source = k12_posting_board(x$url, feeds = WY_POSTING_FEEDS), title = spell_text(x$title), stringsAsFactors = FALSE)
 }))
 k12 <- k12[!is.na(k12$title) & !is_placeholder_posting(k12$title), , drop = FALSE]
 he <- bind_rows(lapply(recent("Archived_HE_Data", "^hedata_\\d{4}-\\d{2}-\\d{2}\\.xlsx$"), function(f) {

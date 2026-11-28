@@ -54,36 +54,11 @@ WSBA_FEED_SOURCE <- "WSBA statewide feed"
 WSBA_VACANCIES_URL_SPELLS <- "https://www.wsba-wy.org/vacancies"   # drift_check.R's WSBA_VACANCIES_URL
 WY_SPELL_RULES <- spell_rules(feed_entity = WSBA_FEED_SOURCE)
 
-# The board a K-12 row came from: its host (plus the tenant for AppliTrack,
-# whose host is shared by every district), or the WSBA feed.
-k12_posting_source <- function(url) {
-  u <- tolower(spell_text(url))
-  host <- sub("^https?://(www\\.)?([^/?#]+).*$", "\\2", u)
-  tenant <- ifelse(grepl("applitrack\\.com/[^/]+/", u), sub("^.*applitrack\\.com/([^/]+)/.*$", "/\\1", u), "")
-  out <- ifelse(is.na(u) | !nzchar(u) | !grepl("^https?://", u), "no link", paste0(host, tenant))
-  out[!is.na(u) & u == WSBA_VACANCIES_URL_SPELLS] <- WSBA_FEED_SOURCE
-  out
-}
-
-# k12_link_posting_id() and k12_source_posting_id(): k12_he_classification.R
-# (also used by the WSBA dedup).
-
-# Identity for one run's rows (District, title, url, source, posted, plus the
-# archive's posting_id where present). A link held by two titles in the run is
-# a board page.
-assign_posting_identity <- function(d, link_id) {
-  t <- spell_key(d$title)
-  shared <- !is.na(link_id) & stats::ave(t, d$Run_Date, link_id, FUN = function(x) length(unique(x)) > 1) == "TRUE"
-  link_id[shared] <- NA_character_
-  stable <- !is.na(link_id)
-  base <- paste("fb", spell_key(d$District), d$Posting_Source, t, ifelse(is.na(d$date_posted), "", d$date_posted),
-                sep = "\u001f")
-  occ <- stats::ave(seq_along(base), base, d$Run_Date, FUN = seq_along)
-  d$Posting_ID <- ifelse(stable, link_id, paste0(base, "#", occ))
-  d$Posting_Identity_Method <- ifelse(stable, "Stable per-posting ID",
-                                      "Source fallback: district + board + title + posted date")
-  d
-}
+# The board a K-12 row came from (its host, plus the tenant for AppliTrack, or the WSBA feed): edjobs
+# k12_posting_board() since 0.115.0. A posting's ID (a per-posting link, else district + board + title + posted date,
+# numbered within the run; a link held by two titles in a run is a board page): edjobs k12_posting_identity(),
+# the package's rule for every state since 0.115.0 (it was this file's assign_posting_identity()).
+WY_POSTING_FEEDS <- stats::setNames(WSBA_VACANCIES_URL_SPELLS, WSBA_FEED_SOURCE)
 
 # Every K-12 archive from `from` on, one row per Posting_ID per run, in the
 # shape build_posting_spells() takes. Archive district names are
@@ -113,13 +88,13 @@ k12_posting_panel <- function(archive_dir = "Archivek12_Data", from = as.Date("2
   wsba_label <- current_state_config()$feed$label
   if (is.null(wsba_label)) stop("k12_posting_panel(): source state_config.R first (WSBA's archived label)")
   read_from_wsba <- !is.na(d$Posting_Source) & d$Posting_Source == wsba_label
-  d$Posting_Source <- k12_posting_source(d$url)
+  d$Posting_Source <- k12_posting_board(d$url, feeds = WY_POSTING_FEEDS)
   d$Posting_Source[read_from_wsba] <- WSBA_FEED_SOURCE
   pd <- parse_board_posted_date(d$date_posted, d$Run_Date)
   d$date_posted <- pd$date
   d$Posted_Approx <- pd$approx
   link_id <- dplyr::coalesce(k12_link_posting_id(d$url), k12_source_posting_id(d$posting_id))
-  d <- assign_posting_identity(d, link_id)
+  d <- k12_posting_identity(d, run = d$Run_Date, link_id = link_id, board = d$Posting_Source)
   d %>%
     dplyr::distinct(Posting_ID, Run_Date, .keep_all = TRUE) %>%
     dplyr::transmute(Run_Date, Posting_ID, Posting_Identity_Method, District, title, date_posted, Posted_Approx,
@@ -160,7 +135,7 @@ he_posting_panel <- function(archive_dir = "Archived_HE_Data", from = as.Date("2
   d <- d %>% dplyr::transmute(Run_Date, District = Institution, title = Title, date_posted = pd$date,
                               Close_Date = parse_stated_close_date(Close_Date),
                               Posted_Approx = pd$approx, url = Link, Posting_Source = Institution)
-  d <- assign_posting_identity(d, he_link_posting_id(d$url, d$District))
+  d <- k12_posting_identity(d, run = d$Run_Date, link_id = he_link_posting_id(d$url, d$District), board = d$Posting_Source)
   d$Posting_Identity_Method <- sub("district \\+ board \\+ title \\+ posted date", "institution + title",
                                    d$Posting_Identity_Method)
   # HE fallback identity is institution + title: the boards' posted dates are

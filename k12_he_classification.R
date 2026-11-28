@@ -126,11 +126,4 @@ canonicalize_he_institution <- function(institution) {
 # k12_link_posting_id() (a per-posting ID from the link, keyed by platform and number) is in edjobs since
 # 0.13.0, shared with MT and the daily presence check.
 
-# A source posting_id the archive stored ("applitrack:bighorn1:1534",
-# "schoolspring:5569023"), normalized to the same form as the link ID.
-k12_source_posting_id <- function(posting_id) {
-  p <- tolower(trimws(as.character(posting_id)))
-  p[is.na(p) | !nzchar(p) | startsWith(p, "fallback")] <- NA_character_
-  p <- sub("^schoolspring:[^0-9]*?(\\d+)$", "schoolspring:\\1", p)
-  p
-}
+# k12_source_posting_id() (a stored source posting_id in the link ID's form) is in edjobs since 0.115.0.

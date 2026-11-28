@@ -21,7 +21,7 @@ test_that("per-posting links become IDs keyed by platform; board pages and the W
          "https://laramie1.schoolspring.com/", "https://www.wsba-wy.org/vacancies")
   expect_equal(k12_link_posting_id(u), c("applitrack:bighorn1:1534", "schoolspring:5569023", "redrover:jcsd1:12345",
                                          "tedk12:fremont2:77", NA, NA))
-  expect_equal(k12_posting_source(u), c("applitrack.com/bighorn1", "laramie1.schoolspring.com", "jobs.redroverk12.com",
+  expect_equal(k12_posting_board(u, feeds = WY_POSTING_FEEDS), c("applitrack.com/bighorn1", "laramie1.schoolspring.com", "jobs.redroverk12.com",
                                         "fremont2.tedk12.com", "laramie1.schoolspring.com", WSBA_FEED_SOURCE))
   # The archive's own posting_id agrees with the link form.
   expect_equal(k12_source_posting_id(c("schoolspring:5569023", "applitrack:bighorn1:1534", "fallback | x")),
@@ -42,7 +42,7 @@ test_that("an HE requisition keeps its ID across a host rename; board pages fall
 test_that("a link held by two titles in one run is a board page, not an ID", {
   d <- ps_row("2026-10-30", NA, "Cook")[c(1, 1), ]
   d$title <- c("Cook", "Bus Driver")
-  x <- assign_posting_identity(d, c("same-link", "same-link"))
+  x <- k12_posting_identity(d, run = d$Run_Date, link_id = c("same-link", "same-link"), board = d$Posting_Source)
   expect_true(all(grepl("^fb", x$Posting_ID)))
 })
 
