@@ -234,14 +234,17 @@ test_that("the drift report's feed (state_config.R) is the WSBA feed the rest of
   expect_equal(edjobs::current_state_config()$drift_baseline_from, as.Date("2026-08-03"))
 })
 
-test_that("refresh_he_static_columns takes salarymap.csv's place and link columns from the HE registry", {
+test_that("he_salarymap_rows takes salarymap.csv's place and link columns from the HE registry (edjobs 0.120.0)", {
   sm <- read.csv(here::here("Wy_Ed_Jobs", "salarymap.csv"), fileEncoding = "UTF-8")
   he <- read_he_registry()
-  out <- refresh_he_static_columns(sm)
+  source(here::here("ipeds_unitids.R"), local = TRUE)
+  expect_silent(out <- he_salarymap_rows(sm, he, IPEDS_UNITID_MAP))   # every college has a unitid, the lists match
   i <- match(out$Name, he$Institution)
   expect_equal(out$Link, he$Job_Link[i])
   expect_equal(out$Latitude, he$Latitude[i])
   keep <- setdiff(names(sm), c("County", "Latitude", "Longitude", "Link"))
   expect_equal(out[, keep], sm[, keep])
-  expect_error(refresh_he_static_columns(sm[-1, ]), "list different colleges")
+  # A registry college missing from the file comes back as a row, named (the registry is the list, Mike 2026-11-28).
+  expect_message(back <- he_salarymap_rows(sm[-1, ], he, IPEDS_UNITID_MAP), sm$Name[1])
+  expect_setequal(back$Name, sm$Name)
 })

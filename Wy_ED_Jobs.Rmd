@@ -663,99 +663,18 @@ tryCatch(refresh_coverage_calendar(
 log_step("coverage calendar: done")
 ```
 
-### Higher Ed faculty salary data, from IPEDS via the Urban Institute's Education Data Portal API
-```{r ipeds he salary data, message=FALSE, warning=FALSE, echo=TRUE}
-library(dplyr)
+### Higher ed context in salarymap.csv: IPEDS faculty and staff pay, fall enrollment and its trend, the Pell Grant recipient share (Urban Institute's Education Data Portal), UW's salary book, and county context (Census ACS 5-Year)
+```{r he context data, message=FALSE, warning=FALSE, echo=TRUE}
 library(edjobs)
-source("ipeds_unitids.R")   # IPEDS_UNITID_MAP; the fetchers are in edjobs
-
-# IPEDS staff pay by category (edjobs 0.98.0): the labeled fallback for college staff postings that state no pay. The
-# HE munge step reads it on the next run; a failed fetch keeps the existing file.
-refresh_ipeds_staff_pay()
-
-# University of Wyoming salary book (uw_salary_book.R), read by the HE munge
-# step on the next run. Downloaded only when UW links a new book; a failed
-# check keeps the committed file.
-source("uw_salary_book.R")
-uw_book_path <- file.path("Wy_Ed_Jobs", "uw_salary_book.csv")
-tryCatch(refresh_uw_salary_book(uw_book_path),
-         error = function(e) log_reference_result(uw_book_path, "error", conditionMessage(e)))
-
-# Static geo/link fields (Longitude, Latitude, Link, County) come from
-# he_institution_registry.csv each run (refresh_he_static_columns(),
-# state_config.R; 2026-11-16, before that hand-maintained here) -- only the
-# salary figures get refreshed from IPEDS.
-# County (added 2026-08-06) is the join key the census county context
-# chunk below needs; kept here in this early select() so it survives
-# untouched through this chunk the same way Longitude/Latitude/Link do.
-# IPEDS_UNITID is carried through every select() in this chunk: it isn't
-# re-fetched each run, and dropping it here once broke the weekly run (the HE
-# spells generator joins on it).
-# Every other column is kept too (as MT): this chunk replaces only its own
-# salary columns. Keeping just the static fields here dropped the enrollment
-# trend and Pell columns whenever their own fetches failed later in the run
-# (rehearsal 2026-11-13: both got HTTP 524; the schema check stopped the run).
-salarymap <- read.csv(file.path("Wy_Ed_Jobs", "salarymap.csv"), fileEncoding = "UTF-8") %>%
-  refresh_he_static_columns()
-# Written every run, so a failed IPEDS fetch below doesn't hold back a registry change.
-write.csv(salarymap, file.path("Wy_Ed_Jobs", "salarymap.csv"), row.names = FALSE)
-
-# Faculty salaries and the two prior years' averages from IPEDS (edjobs 0.98.0), with Salary_Note from the map. No "last
-# updated" stamp: IPEDS reports once a year and Salary_Year is the real freshness signal. The source line only where IPEDS
-# gave a figure; a failed fetch leaves the columns alone.
-refresh_ipeds_he_salaries(IPEDS_UNITID_MAP)
-```
-
-### Higher ed institution fall enrollment (FTE), from IPEDS via the Urban Institute's Education Data Portal API
-```{r ipeds he enrollment data, message=FALSE, warning=FALSE, echo=TRUE}
-library(dplyr)
-library(edjobs)
-source("ipeds_unitids.R")
-
-# edjobs::refresh_file_columns() (0.48.0): fetch through safe_scrape(); on rows, swap these columns in salarymap.csv
-# by Name; a failed fetch leaves the file (and last week's values) alone.
-refresh_file_columns("salarymap.csv", "IPEDS fall enrollment FTE (WY)",
-                     fetch = function() fetch_ipeds_he_enrollment(IPEDS_UNITID_MAP),
-                     expected_cols = c("Name", "Enrollment", "Enrollment_Year"), by = "Name", retrieved_source = "Urban IPEDS")
-
-# 5-year enrollment trend: its own fetch, so a missing 5-years-back vintage doesn't hold back this week's
-# Enrollment.
-refresh_file_columns("salarymap.csv", "IPEDS fall enrollment 5-year trend (WY)",
-                     fetch = function() fetch_ipeds_he_enrollment_trend(IPEDS_UNITID_MAP),
-                     expected_cols = c("Name", "Enrollment_Change_Pct"), by = "Name", retrieved_source = "Urban IPEDS")
-```
-
-### Higher ed institution Pell Grant recipient share, from the US Dept. of Education's Federal Student Aid office via the Urban Institute's Education Data Portal API
-```{r fsa he pell share data, message=FALSE, warning=FALSE, echo=TRUE}
-library(dplyr)
-library(edjobs)
-source("ipeds_unitids.R")
-
-# edjobs::refresh_file_columns() (0.48.0): fetch through safe_scrape(); on rows, swap these columns in salarymap.csv
-# by Name; a failed fetch leaves the file (and last week's values) alone.
-refresh_file_columns("salarymap.csv", "FSA Pell Grant recipient share (WY)",
-                     fetch = function() fetch_ipeds_he_pell_share(IPEDS_UNITID_MAP),
-                     expected_cols = c("Name", "Pell_Recipient_Share", "Pell_Year"), by = "Name", retrieved_source = "Urban FSA")
-```
-
-### Higher ed institution county-level context (income, rent, mining/energy employment share, population trend), from the Census Bureau's ACS 5-Year Estimates
-```{r census county context data he, message=FALSE, warning=FALSE, echo=TRUE}
-library(dplyr)
-library(edjobs)
-
-# Reuses the exact same fetch_census_county_context() pipeline as the K-12
-# chunk earlier in this file -- salarymap.csv's County column (hand-
-# maintained the same way Latitude/Longitude already are, added
-# 2026-08-06 -- each of Wyoming's 9 public HE institutions is a single
-# campus with one real home county) was the only thing missing to make
-# this join possible; no new scraper needed. Fetched independently rather
-# than reusing the K-12 chunk's `county_context` variable, matching every
-# other chunk in this file being self-contained and re-runnable on its
-# own -- this data changes at most once a year, so a second cheap fetch
-# costs nothing.
-# edjobs::refresh_county_context() (0.47.0): fetch through safe_scrape(), then swap the ACS columns in the file;
-# a failed fetch leaves the file untouched. County names follow state_config(county_suffix = ).
-county_context_he <- refresh_county_context("salarymap.csv", "Census ACS county context for HE institutions (WY)")
+source("ipeds_unitids.R")   # IPEDS_UNITID_MAP (Sheridan and Gillette share unitid 240666; see its Salary_Note)
+source("uw_salary_book.R")  # refresh_uw_salary_book(), WY_HE_CONFIG's refresh_extra step
+# edjobs refresh_he_context() (0.120.0, gap 3 slice 1b, 2026-11-28), in this order: IPEDS staff pay by category
+# (ipeds_staff_salaries.csv, next run's estimates for staff postings), UW's salary book (WY_HE_CONFIG$refresh_extra),
+# salarymap.csv's rows and fixed columns from he_institution_registry.csv (the registry is the list: a new college gets
+# a row, a removed one goes, both named; a college with no IPEDS unitid is named too), IPEDS instructional salaries,
+# fall enrollment FTE and its 5-year change, the FSA Pell Grant recipient share, and the county context (median income,
+# rent, mining/energy share, population trend). Each keeps last run's columns when its fetch fails.
+county_context_he <- refresh_he_context(IPEDS_UNITID_MAP)
 ```
 
 ### A link to each district's and college's page at its source

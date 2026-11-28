@@ -64,21 +64,9 @@ WY_HE_SCRAPER_SPECS <- list(
 )
 # The colleges' pages by name.
 he_institution_urls <- local({ he <- read_he_registry(); stats::setNames(he$Job_Link, he$Institution) })
-# salarymap.csv's fixed columns from he_institution_registry.csv each run
-# (2026-11-16, as MT): County, Latitude, Longitude, and the map's Link = the
-# registry's Job_Link (the page postings are read from). Rows and every other
-# column are left as they are; a college missing from either file stops the run.
-refresh_he_static_columns <- function(salarymap, registry = read_he_registry()) {
-  i <- match(salarymap$Name, registry$Institution)
-  if (anyNA(i) || length(setdiff(registry$Institution, salarymap$Name)) > 0)
-    stop("salarymap.csv and he_institution_registry.csv list different colleges: ",
-         paste(c(salarymap$Name[is.na(i)], setdiff(registry$Institution, salarymap$Name)), collapse = ", "))
-  salarymap$County <- registry$County[i]
-  salarymap$Latitude <- registry$Latitude[i]
-  salarymap$Longitude <- registry$Longitude[i]
-  salarymap$Link <- registry$Job_Link[i]
-  salarymap
-}
+# salarymap.csv's rows and fixed columns from he_institution_registry.csv: edjobs he_salarymap_rows() since 0.120.0
+# (refresh_he_context(); the registry is the list, Mike 2026-11-28; this file's refresh_he_static_columns() stopped the
+# run when the two lists differed).
 
 # A school's SAIPE population when the Census geocoder failed and last run's file has none (2026-11-19). The
 # carried-over Child_Poverty_Basis ("Surrounding district: A / B") names the host district(s); their population comes
@@ -100,7 +88,12 @@ wy_uw_salary_book_step <- function(hedata) {
   if (!file.exists(path) || !"Est_Pay" %in% names(hedata)) return(hedata)
   attach_uw_salary_book_estimates(hedata, utils::read.csv(path, stringsAsFactors = FALSE))
 }
-WY_HE_CONFIG <- he_config(canonicalize = function(x) canonicalize_he_institution(x), after_finish = wy_uw_salary_book_step)
+wy_uw_salary_book_refresh <- function() {
+  path <- file.path("Wy_Ed_Jobs", "uw_salary_book.csv")
+  tryCatch(refresh_uw_salary_book(path), error = function(e) log_reference_result(path, "error", conditionMessage(e)))
+}
+WY_HE_CONFIG <- he_config(canonicalize = function(x) canonicalize_he_institution(x), after_finish = wy_uw_salary_book_step,
+                          refresh_extra = wy_uw_salary_book_refresh)
 
 set_state_config(state_config(
   state = "Wyoming", fips = "56", app_dir = "Wy_Ed_Jobs", he = WY_HE_CONFIG,
