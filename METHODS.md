@@ -31,10 +31,12 @@ websites, WSBA), the ID is built from the district, link, title, location and po
 
 ## WSBA postings: when they count
 
-Many districts list the same job on their own board and on WSBA's list. The dashboard counts it once, from the
-district's board: a WSBA posting doesn't count when the district's board has a posting with the same district,
-title and posted date, or when WSBA's link names the board posting's job number. That district posting is marked
-`Also_On_Feed`. Every other WSBA posting counts: many jobs, especially at districts without a platform board, are
+Many districts list the same job on their own board or website and on WSBA's list. The dashboard counts it once,
+from the district: a WSBA posting doesn't count when the district's board or website has a posting with the same
+district, title and posted date, or when WSBA's link names the district posting's job number. That district posting
+is marked `Also_On_Feed`. Until the December 1, 2026 update only the platform boards (AppliTrack, SchoolSpring,
+TedK12, Red Rover) were compared, so one job WSBA also listed from a district website (Laramie Montessori's school
+counselor, November 13-27) counted twice in those weeks. Every other WSBA posting counts: many jobs, especially at districts without a platform board, are
 listed only there. WSBA is an association's list, not a census of vacancies, and a job missing from the dashboard
 is not evidence that no vacancy exists.
 

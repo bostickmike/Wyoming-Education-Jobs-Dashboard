@@ -265,10 +265,16 @@ wsba_stale_rows <- stale$wsba_stale
 message(sprintf("Stale board ads: %d of %d board posting(s) flagged, and %d WSBA row(s) that are the same ads (not counted).",
                 sum(is_stale_flagged(direct$Stale_Reason)) + sum(is_stale_flagged(other$Stale_Reason[!is_wsba])),
                 nrow(direct) + sum(!is_wsba), nrow(wsba_stale_rows)))
+# A WSBA row that is the same ad as a posting read from the district's own board or website counts once, from the
+# district (Mike, 2026-11-28: every district site, not only the direct boards; before, Laramie Montessori's Paylocity
+# counselor also counted through WSBA. claude-notes/2026-11-28_wy-paylocity-duplicate/README.md). The discrepancy
+# report still compares the direct boards only (district-site scrapes are partial, so a WSBA row missing there is no
+# sign of drift).
+write.csv(generate_wsba_discrepancy_report(wsba_all, drop_stale_rows(direct)), "wy_discrepancy_report.csv",
+          row.names = FALSE)
 wsba_rows <- remove_wsba_direct_duplicates(
   wsba_all,
-  drop_stale_rows(direct),
-  report_path = "wy_discrepancy_report.csv"
+  wsba_match_rows(drop_stale_rows(direct), drop_stale_rows(other[!is_wsba, , drop = FALSE]))
 )
 # WSBA keeps listing postings the district has closed (20 of 23 checked on
 # 2026-11-05). Each kept WSBA row that links a district posting is checked on
@@ -290,10 +296,10 @@ if (!is.null(wsba_checks) && nrow(wsba_checks) > 0) {
   wsba_checks$Last_Listed <- format(Sys.Date())
 }
 other_rows <- other[!is_wsba, , drop = FALSE]
-# A direct posting WSBA also lists counts once, from the district's board
+# A district posting WSBA also lists counts once, from the district's board or website
 # (its WSBA row was dropped above); Also_On_Feed keeps that WSBA lists it.
 direct$Also_On_Feed <- direct_also_on_wsba(direct, other[is_wsba, , drop = FALSE])
-if (nrow(other_rows) > 0) other_rows$Also_On_Feed <- FALSE
+if (nrow(other_rows) > 0) other_rows$Also_On_Feed <- direct_also_on_wsba(other_rows, other[is_wsba, , drop = FALSE])
 if (nrow(wsba_rows) > 0) wsba_rows$Also_On_Feed <- FALSE
 if (nrow(wsba_stale_rows) > 0) wsba_stale_rows$Also_On_Feed <- FALSE
 

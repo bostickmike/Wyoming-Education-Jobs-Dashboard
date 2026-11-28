@@ -993,10 +993,21 @@ wsba_feed_rows <- function(other) {
   (!is.na(src) & src == WSBA_POSTING_SOURCE) | (!is.na(other$url) & other$url == WSBA_VACANCIES_URL)
 }
 
+# The columns wsba_duplicates_direct() reads (title, date_posted, District, url, posting_id), as text, from several
+# tables of postings, so direct-board and district-site rows bind whatever their other columns' types (2026-11-28).
+wsba_match_rows <- function(...) {
+  cols <- c("title", "date_posted", "District", "url", "posting_id")
+  dplyr::bind_rows(lapply(list(...), function(d) {
+    as.data.frame(lapply(d[intersect(cols, names(d))], as.character), stringsAsFactors = FALSE)
+  }))
+}
+
 flag_stale_k12_rows <- function(direct, other, is_wsba, run_date) {
   direct <- flag_stale_board_postings(direct, run_date)
   other <- flag_stale_board_postings(other, run_date, board = !is_wsba)
-  stale_direct <- direct[is_stale_flagged(direct$Stale_Reason), , drop = FALSE]
+  # Flagged district-site rows too (2026-11-28, as remove_wsba_direct_duplicates() now compares them).
+  stale_direct <- wsba_match_rows(direct[is_stale_flagged(direct$Stale_Reason), , drop = FALSE],
+                                  other[!is_wsba & is_stale_flagged(other$Stale_Reason), , drop = FALSE])
   wsba <- other[is_wsba, , drop = FALSE]
   same <- if (nrow(stale_direct) > 0 && nrow(wsba) > 0) wsba_duplicates_direct(wsba, stale_direct) else rep(FALSE, nrow(wsba))
   list(direct = direct, other = other, wsba_keep = wsba[!same, , drop = FALSE],
