@@ -1418,6 +1418,13 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] A posting's own page or file is its ID (gap 2 decision 2, Mike 2026-11-28; branch `page-posting-id`; edjobs
+  0.118.0, bostickmike/edjobs#124 `k12_page_posting_id()`). History restated by the rebuild: weekly totals unchanged in
+  all 126 updates; 12 of 13,305 k12jobanalysis rows change ID text (fallback -> `url:`: Northeast Wyoming BOCES's
+  `show_job.jsp?rec_id=`, Wyoming Boys School's governmentjobs posting, a Fremont #1 AppliTrack attachment);
+  Listing Duration unchanged from 0.117.0. Pin 0.118.0. Rehearsed 2026-11-28
+  (`claude-notes/logs/2026-11-28_rehearsal-wy-page-posting-id.log`): every step ok, parity 11 of 11, suites 1514
+  passed, 0 failed; 723 raw rows -> combinedclean 713 (14 `url:` IDs); "new this week" vs 11-20 29, as before.
 - [x] Weekly `posting_id` through edjobs `k12_posting_identity()`, history restated (Utah phase 0, gap 2 slice 2;
   branch `posting-identity-weekly`; edjobs 0.117.0, bostickmike/edjobs#121-#123; `claude-notes/2026-11-28_gap2-wy-weekly/`).
   `wy_k12_posting_id()` replaces `build_k12_posting_id()`: the posting's own link or source ID, else district + board +
