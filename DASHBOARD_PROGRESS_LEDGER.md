@@ -1418,6 +1418,16 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] WSBA dedupe compares district-site rows too (branch `wsba-district-sites`, 6a83683; Mike's call 11-28: every
+  district site, not Paylocity only). `remove_wsba_direct_duplicates()` / `direct_also_on_wsba()` compared WSBA with
+  the direct boards only, so a posting on a district site (Paylocity, Apptegy, Edlio, ...) and WSBA counted twice. They
+  now take `wsba_match_rows(direct, district-site rows)`; same matcher. Archive replay (15 weeks with WSBA rows,
+  `claude-notes/2026-11-28_wy-paylocity-duplicate/`): 4 WSBA rows dropped, all one posting (Laramie Montessori's
+  school counselor, Paylocity job 4552362, weeks 11-13 to 11-27). Rehearsed 2026-11-28
+  (`claude-notes/logs/2026-11-28_rehearsal-wy-wsba-district-sites.log`): every step ok, rebuild parity 11 of 11, pre-
+  and post-run suites 1511 passed, 0 failed; K-12 713 (WSBA 43) vs 714 (WSBA 44) in the registry-reader rehearsal the
+  same day, the counselor once (the Paylocity row, `Also_On_Feed` TRUE). Run expectation
+  `wsba_district_site_counted_once` (12-01 to 12-15).
 - [x] Run expectation `wsba_schoolspring_counted_once` (2026-12-01 to 12-15): no WSBA row whose SchoolSpring job number
   is a SchoolSpring board posting (the six pairs counted twice in the 11-27 data). Measured with
   `measure_expectation()`: 6 on main's 11-27 `combinedclean.csv`, 0 on the 11-28 rehearsal's; validates (34 rows).
