@@ -23,12 +23,13 @@ suppressMessages(library(dplyr))
 # accumulated files use the shared name, Posting_ID. The values are the same.
 WY_K12_COLUMNS <- c(Posting_ID = "posting_id")
 
-# How a posting_id was made (build_k12_posting_id(), k12_he_classification.R):
-# the board's own id for the posting, or a fingerprint of its fields.
+# How a posting_id was made (wy_k12_posting_id(), k12_he_classification.R):
+# the board's own id for the posting, or a fingerprint of its fields ("fb | ...";
+# "fallback | ..." in the archives before 2026-11-28).
 WY_ID_FROM_SOURCE <- "Source posting ID"
-WY_ID_FROM_FIELDS <- "Source fallback: district + link + title + location + posted date (no source posting ID)"
+WY_ID_FROM_FIELDS <- "Source fallback: district + board + title + posted date, numbered (no source posting ID)"
 k12_posting_identity_method <- function(posting_id) {
-  ifelse(is.na(posting_id), NA_character_, ifelse(startsWith(as.character(posting_id), "fallback"), WY_ID_FROM_FIELDS, WY_ID_FROM_SOURCE))
+  ifelse(is.na(posting_id), NA_character_, ifelse(startsWith(as.character(posting_id), "fallback") | startsWith(as.character(posting_id), "fb | "), WY_ID_FROM_FIELDS, WY_ID_FROM_SOURCE))
 }
 
 # The board a row came from, for runs archived before Posting_Source was

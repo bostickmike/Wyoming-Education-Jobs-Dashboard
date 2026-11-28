@@ -279,17 +279,8 @@ message(sprintf("Places from district towns: %d filled, %d WSBA town(s) correcte
 # posting_id, so the ID is built from the cleaned title.
 combined <- combined %>%
   mutate(title = fix_title_encoding(title)) %>%
-  move_title_detail() %>%
-  mutate(
-    posting_id = build_k12_posting_id(
-      source_id = posting_id,
-      title = title,
-      location = location,
-      date_posted = date_posted,
-      url = url,
-      district = canonicalize_k12_district(District)
-    )
-  )
+  move_title_detail()
+combined$posting_id <- wy_k12_posting_id(combined)   # every row, before anything is dropped (k12_he_classification.R)
 
 file_name <- paste0("combined_", Sys.Date(), ".csv")
 
@@ -319,8 +310,8 @@ district_county <- read.csv(file.path("Wy_Ed_Jobs", "salarymap2.csv"), stringsAs
 # overwrites the raw `position` column. Some direct-platform pages (e.g.
 # Sweetwater County SD1's Applitrack "?all=1" listing) render the same
 # opening once per building it applies to and the modern scraper emits N
-# identical rows for it -- build_k12_posting_id() already collapses those to
-# one posting_id, but k12_district_weekly_totals below is a raw count() of
+# identical rows for it -- wy_k12_posting_id() gives those one
+# posting_id, but k12_district_weekly_totals below is a raw count() of
 # rows, so the duplicates inflated a handful of districts' weekly totals
 # (Sweetwater SD1: 96 rows for 80 real openings). This must happen on the
 # raw row: older SchoolSpring snapshots carry the building name in `position`

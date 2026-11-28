@@ -34,57 +34,32 @@ canonicalize_k12_district <- function(district) {
   )
 }
 
-# Returns a snapshot-stable K-12 posting identity. Platforms that expose a
-# durable source ID supply it directly; older sources fall back to a
-# normalized fingerprint of the information they do expose. Archive_Date is
-# deliberately excluded so one posting keeps the same identity across weeks.
-# Fallback parts are joined with " | ": the "\r" used until 2026-11 landed in
-# the CSVs as a line break inside the field.
-build_k12_posting_id <- function(source_id = NULL, title, location,
-                                 date_posted, url, district) {
-  values <- list(source_id, title, location, date_posted, url, district)
-  lengths <- lengths(values)
-  n <- max(c(lengths, 1L))
-
-  recycle <- function(x) {
-    if (length(x) == 0) return(rep(NA_character_, n))
-    if (length(x) == 1) return(rep(as.character(x), n))
-    if (length(x) != n) {
-      stop("build_k12_posting_id(): inputs must have length 1 or a shared length")
-    }
-    as.character(x)
-  }
-
-  normalize <- function(x) {
-    x <- trimws(tolower(fix_title_encoding(recycle(x))))
-    x[is.na(x) | !nzchar(x)] <- "<missing>"
-    x
-  }
-
-  source_id <- normalize(source_id)
-  # A rebuild from the raw archive passes each week's stored ID back in as
-  # source_id. A stored fallback fingerprint is rebuilt from the fields, so
-  # a rebuild gives the same ID the weekly run did.
-  source_id[startsWith(source_id, "fallback")] <- "<missing>"
-  fallback <- paste(
-    "fallback",
-    normalize(district),
-    normalize(url),
-    normalize(title),
-    normalize(location),
-    normalize(date_posted),
-    sep = " | "
-  )
-
-  ifelse(source_id == "<missing>", fallback, source_id)
+# A run's K-12 posting_id: edjobs k12_posting_identity() (since 0.115.0; the rule for every state, Mike 2026-11-28:
+# a posting's own link, else district + board + title + posted date, numbered within the run), with the district
+# canonicalized for the ID only. Rows identical in every column are one posting and share one ID (the distinct()
+# after it drops the copies: Sweetwater SD1's AppliTrack listing repeats an opening once per building). Called on
+# every row of the run before anything is dropped, in the Rmd before the archive is written and in the rebuild on
+# the archive as read, so both number the same rows in the same order. A rebuild passes each stored ID back in
+# (`posting_id`): a link or source ID is kept, a stored fallback ("fb | ...", or "fallback | ..." from before
+# 2026-11-28) is built again from the fields. Replaced build_k12_posting_id() (district + url + title + location +
+# posted date, unnumbered) on 2026-11-28: claude-notes/2026-11-28_gap2-wy-weekly/README.md.
+wy_k12_posting_id <- function(rows) {
+  if (!nrow(rows)) return(character(0))
+  for (col in c("posting_id", "date_posted", "location")) if (!col %in% names(rows)) rows[[col]] <- NA_character_
+  key <- do.call(paste, c(lapply(rows, as.character), sep = "\r"))
+  first <- !duplicated(key)
+  u <- rows[first, , drop = FALSE]
+  u$District <- canonicalize_k12_district(u$District)
+  id <- k12_posting_identity(u)$Posting_ID
+  id[match(key, key[first])]
 }
 
 # Keeps the first row per posting_id. Runs right after the byte-identical
-# distinct(), to catch rows that build_k12_posting_id() already treats as
-# one posting but distinct() doesn't: the same source ID emitted twice with
-# differing text, or fallback-keyed rows differing only in case, surrounding
-# whitespace, a mis-encoded byte, or NA vs "" (all normalized away in the
-# ID). Left in, those inflate k12_district_weekly_totals (a raw count()) and
+# distinct(), to catch rows that wy_k12_posting_id() treats as one posting but
+# distinct() doesn't: one posting's link or source ID on two rows with
+# differing text (a board's link and a WSBA copy of it, 2026-11-27). Until
+# 2026-11-28 also fallback rows differing only in case or whitespace; the
+# numbered fallback keeps those apart. Left in, those inflate k12_district_weekly_totals (a raw count()) and
 # fail test-weekly-data-quality.R's posting_id-uniqueness gate, which
 # blocked the 2026-09-25 weekly run. The dropped rows are written to stderr
 # so the CI log shows which source produced them.
@@ -94,8 +69,11 @@ collapse_duplicate_posting_ids <- function(df, label = "K-12 postings") {
     ids <- unique(df$posting_id[dup])
     cat(sprintf("%s: collapsing %d row(s) that share a posting_id with an earlier row:\n",
                 label, sum(dup)), file = stderr())
-    cat(utils::capture.output(print(df[df$posting_id %in% ids, , drop = FALSE])),
-        sep = "\n", file = stderr())
+    # One line per dropped row (district | title | posting_id), at most 20: whole rows ran to hundreds of lines in a
+    # rebuild, and a test worker blocked writing them (2026-11-28).
+    shown <- utils::head(which(dup), 20)
+    cat(sprintf("  %s | %s | %s\n", df$District[shown], df$title[shown], df$posting_id[shown]), sep = "", file = stderr())
+    if (sum(dup) > 20) cat(sprintf("  ... and %d more\n", sum(dup) - 20), file = stderr())
   }
   df[!dup, , drop = FALSE]
 }

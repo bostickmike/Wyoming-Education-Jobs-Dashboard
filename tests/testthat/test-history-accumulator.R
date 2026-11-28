@@ -63,25 +63,17 @@ test_that("incrementally appending the latest week reproduces a full rebuild thr
   # mirror Wy_ED_Jobs.Rmd / rebuild_k12_history_from_archive(): drop
   # byte-identical RAW rows (before classify_k12_position() overwrites the
   # raw `position` column) so a job listed once per building counts once
+  has_source_ids <- "posting_id" %in% names(raw_latest)
+  raw_latest$posting_id <- wy_k12_posting_id(raw_latest)   # every archived row, in order, as the run numbered them
   raw_latest <- distinct(drop_stale_rows(wy_archive_stale_flags(raw_latest)))   # stale board ads aren't counted (restated)
   raw_latest$Archive_Date <- as.character(as.Date(raw_latest$Archive_Date))
-  has_source_ids <- "posting_id" %in% names(raw_latest)
-  if (!has_source_ids) raw_latest$posting_id <- NA_character_
 
   # Then the pipeline's own steps: posting_id, collapse_duplicate_posting_ids()
   # (snapshots that carry posting_id), and the shared builders.
   this_week_raw <- raw_latest %>%
     mutate(
       District = canonicalize_k12_district(District),
-      title = fix_title_encoding(title),
-      posting_id = build_k12_posting_id(
-        source_id = posting_id,
-        title = title,
-        location = location,
-        date_posted = date_posted,
-        url = url,
-        district = District
-      )
+      title = fix_title_encoding(title)
     )
   if (has_source_ids) this_week_raw <- collapse_duplicate_posting_ids(this_week_raw, "latest")
   oews <- read.csv(here::here("Wy_Ed_Jobs", "oews_role_wages.csv"), stringsAsFactors = FALSE,

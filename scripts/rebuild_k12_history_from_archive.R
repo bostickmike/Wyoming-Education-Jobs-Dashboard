@@ -37,8 +37,8 @@ rebuild_k12_history_from_archive <- function(archive_dir = "Archivek12_Data",
   # run's `combined` before classify_k12_position() overwrites the raw
   # `position` column. A modern direct-platform page that lists the same
   # opening once per building it applies to (e.g. Sweetwater County SD1's
-  # Applitrack "?all=1" listing) arrives as N identical rows; build_k12_
-  # posting_id() collapses them to one posting_id, but k12_district_weekly_
+  # Applitrack "?all=1" listing) arrives as N identical rows;
+  # wy_k12_posting_id() gives them one posting_id, but k12_district_weekly_
   # totals below is a raw count() of rows, so the duplicates inflated a
   # handful of districts' weekly totals. This has to run on the raw row:
   # older SchoolSpring snapshots put the building name in `position`, which
@@ -55,15 +55,16 @@ rebuild_k12_history_from_archive <- function(archive_dir = "Archivek12_Data",
       # Board ads flagged as stale (Stale_Reason, edjobs flag_stale_board_postings()) aren't counted: the run's own
       # flags from 2026-11-27, and archives written before then judged now with their run's date
       # (wy_archive_stale_flags(), history_accumulator.R; restated 2026-11-26).
+      # The posting_id first, on every archived row in file order, as the run built it (wy_k12_posting_id(),
+      # k12_he_classification.R): the run numbered its rows before dropping any.
       df <- read.csv(file, colClasses = c("Archive_Date" = "character")) %>%
-        select(-any_of("X")) %>%
+        select(-any_of("X"))
+      has_source_ids <- "posting_id" %in% names(df)
+      df$posting_id <- wy_k12_posting_id(df)
+      df <- df %>%
         wy_archive_stale_flags() %>%
         drop_stale_rows() %>%
         distinct()
-      has_source_ids <- "posting_id" %in% names(df)
-      if (!has_source_ids) {
-        df$posting_id <- NA_character_
-      }
       if (!"date_posted" %in% names(df)) {
         df$date_posted <- NA_character_
       }
@@ -75,15 +76,7 @@ rebuild_k12_history_from_archive <- function(archive_dir = "Archivek12_Data",
             grepl("-", Archive_Date) ~ as.Date(Archive_Date, format = "%Y-%m-%d"),
             TRUE ~ as.Date(NA)
           ),
-          District = canonicalize_k12_district(District),
-          posting_id = build_k12_posting_id(
-            source_id = posting_id,
-            title = title,
-            location = location,
-            date_posted = date_posted,
-            url = url,
-            district = District
-          )
+          District = canonicalize_k12_district(District)
         )
       # Mirrors Wy_ED_Jobs.Rmd's collapse_duplicate_posting_ids() -- only for
       # snapshots the modern pipeline wrote (they carry posting_id), since

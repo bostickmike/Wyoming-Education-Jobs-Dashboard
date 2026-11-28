@@ -53,49 +53,51 @@ test_that("drop_surplus_rows is a no-op when committed already matches the targe
 })
 
 test_that("collapse_duplicate_posting_ids keeps the first row per posting_id", {
-  # 2026-09-25: rows distinct() kept (they differ only in case/whitespace or
-  # NA vs "", which build_k12_posting_id() normalizes away) shared one
-  # posting_id and failed the weekly data-quality gate.
+  # One posting's link on two rows distinct() kept (a board's own row and a WSBA copy of it with another town and
+  # posted date; Campbell #1, 2026-11-27): one posting_id, one row.
   df <- data.frame(
-    title = c("Custodian", "custodian ", "Aide", "Aide"),
-    location = c("Main", "Main", NA, ""),
-    date_posted = "2026-09-20",
-    url = "https://example.org/jobs",
-    District = "Park County School District 16",
+    title = c("Teacher of the Visually Impaired", "Teacher of the Visually Impaired", "Aide"),
+    location = c("Gillette, Wyoming", "Gillette", ""),
+    date_posted = c("2026-03-05", "2026-09-22", "2026-09-20"),
+    url = c("https://campbell.schoolspring.com/jobs/5567921", "https://campbell.schoolspring.com/?jobid=5567921",
+            "https://example.org/jobs"),
+    District = "Campbell County School District 1",
+    posting_id = c("schoolspring:campbell.schoolspring.com:5567921", NA, NA),
     stringsAsFactors = FALSE
   )
-  df$posting_id <- build_k12_posting_id(NULL, df$title, df$location,
-                                        df$date_posted, df$url, df$District)
-  expect_equal(nrow(dplyr::distinct(df)), 4)
+  df$posting_id <- wy_k12_posting_id(df)
+  expect_equal(df$posting_id[1:2], rep("schoolspring:5567921", 2))
   res <- collapse_duplicate_posting_ids(df, "test")
-  expect_equal(res$title, c("Custodian", "Aide"))
+  expect_equal(res$location, c("Gillette, Wyoming", ""))
   expect_equal(anyDuplicated(res$posting_id), 0)
 
   # no-op (and silent) when every posting_id is already unique
   expect_identical(collapse_duplicate_posting_ids(res), res)
 })
 
-test_that("build_k12_posting_id gives printable fallback IDs that a rebuild reproduces", {
-  # Until 2026-11 the fallback parts were joined with "\r", which landed in
-  # the CSVs as a line break inside the field; and a rebuild from the raw
-  # archive (which stores each week's built ID) passed that stored ID back
-  # as source_id, where normalizing turned the "\r" into a space -- so the
-  # weekly run and a rebuild gave the same posting different IDs.
-  # Real Big Horn SD1 posting from Archivek12_Data/combined_2026-10-30.csv.
-  args <- list(title = "Career and Technical Education Teacher (Grades 6-12)",
-               location = "Rocky Mountain Middle/High School", date_posted = "2026-10-14",
-               url = "https://www.applitrack.com/bighorn1/onlineapp/jobpostings/view.asp?all=1",
-               district = "Big Horn School District 1")
-  id <- do.call(build_k12_posting_id, c(list(source_id = NA), args))
-  expect_false(grepl("[[:cntrl:]]", id))
-  expect_match(id, "^fallback \\| big horn school district 1 \\| ")
-  # Rebuild path: the stored ID comes back as source_id, old or new form.
-  stored_old <- paste("fallback", "big horn school district 1", tolower(args$url),
-                      "career and technical education teacher (grades 6-12)",
-                      "rocky mountain middle/high school", "2026-10-14", sep = "\r")
-  expect_equal(do.call(build_k12_posting_id, c(list(source_id = stored_old), args)), id)
-  expect_equal(do.call(build_k12_posting_id, c(list(source_id = id), args)), id)
+test_that("wy_k12_posting_id gives printable fallback IDs that a rebuild reproduces", {
+  # Until 2026-11 the fallback parts were joined with "\r", which landed in the CSVs as a line break inside the
+  # field. Real Big Horn SD1 posting from Archivek12_Data/combined_2026-10-30.csv, listed twice per building.
+  row <- data.frame(title = "Career and Technical Education Teacher (Grades 6-12)",
+                    location = "Rocky Mountain Middle/High School", date_posted = "2026-10-14",
+                    url = "https://www.applitrack.com/bighorn1/onlineapp/jobpostings/view.asp?all=1",
+                    District = "Big Horn School District 1", posting_id = NA_character_, stringsAsFactors = FALSE)
+  other <- transform(row, location = "Rocky Mountain Elementary")
+  rows <- rbind(row, row, other)
+  id <- wy_k12_posting_id(rows)
+  expect_false(any(grepl("[[:cntrl:]]", id)))
+  expect_match(id[1], "^fb \\| big horn school district 1 \\| applitrack.com/bighorn1 \\| ")
+  expect_equal(id[1], id[2])                       # identical rows: one posting (the distinct() drops the copy)
+  expect_equal(sub("^.*#", "", id[c(1, 3)]), c("1", "2"))   # same title and date, another school: numbered
+  # Rebuild path: the stored ID comes back in posting_id, new form or the old "fallback | ..." one.
+  stored <- transform(rows, posting_id = id)
+  expect_equal(wy_k12_posting_id(stored), id)
+  old <- transform(rows, posting_id = paste("fallback", "big horn school district 1", tolower(url), sep = " | "))
+  expect_equal(wy_k12_posting_id(old), id)
+  # A misspelled district name gets the canonical one's ID.
+  albany <- transform(row, District = "Albany County School District 1")
+  expect_equal(wy_k12_posting_id(transform(row, District = "Albany Count School District 1")), wy_k12_posting_id(albany))
   # A real source ID still passes through.
-  expect_equal(do.call(build_k12_posting_id, c(list(source_id = "schoolspring:laramie1.schoolspring.com:5857967"), args)),
+  expect_equal(wy_k12_posting_id(transform(row, posting_id = "schoolspring:laramie1.schoolspring.com:5857967")),
                "schoolspring:laramie1.schoolspring.com:5857967")
 })
