@@ -330,6 +330,32 @@ test_that("refresh_k12_static_columns takes the map's fixed columns from the reg
   expect_equal(r$Teacher_Base_Salary, c(50000, NA))
 })
 
+# A district site's posting WSBA also lists counts once (Mike, 2026-11-28). The real pair from the 11-27 archive:
+# Laramie Montessori's School Counselor, Paylocity job 4552362, on its Paylocity board and on WSBA (posted dates differ,
+# so it matches by the job ID in both links). The Rmd passes the direct-board and district-site rows together.
+test_that("a WSBA row that is a district site's posting is dropped, and the site's row keeps Also_On_Feed", {
+  a <- read.csv(here::here("Archivek12_Data", "combined_2026-11-27.csv"), colClasses = "character")
+  lm <- a[a$District == "Laramie Montessori Charter School", setdiff(names(a), "Also_On_Feed"), drop = FALSE]
+  wsba <- lm[wsba_feed_rows(lm), , drop = FALSE]
+  site <- lm[!wsba_feed_rows(lm), , drop = FALSE]
+  expect_equal(nrow(wsba), 1)
+  expect_equal(nrow(site), 2)
+  expect_true(all(grepl("^Paylocity", site$Posting_Source)))
+  expect_equal(nrow(remove_wsba_direct_duplicates(wsba, site)), 0)
+  expect_equal(direct_also_on_wsba(site, wsba), site$title == "School Counselor")
+  # Every other WSBA row that week matches no district-site row.
+  w <- wsba_feed_rows(a)
+  sites <- a[!w & !grepl("(direct district board)", a$Posting_Source, fixed = TRUE), , drop = FALSE]
+  expect_equal(sum(w) - nrow(remove_wsba_direct_duplicates(a[w, , drop = FALSE], sites)), 1)
+  # As the Rmd passes them: the matching columns as text, so a numeric column in one table and text in the other binds.
+  direct <- a[grepl("(direct district board)", a$Posting_Source, fixed = TRUE), , drop = FALSE]
+  direct$Pay_Min <- suppressWarnings(as.numeric(direct$Pay_Min))
+  both <- wsba_match_rows(direct, sites)
+  expect_equal(names(both), c("title", "date_posted", "District", "url", "posting_id"))
+  expect_equal(nrow(both), nrow(direct) + nrow(sites))
+  expect_equal(nrow(remove_wsba_direct_duplicates(wsba, wsba_match_rows(direct, site))), 0)
+})
+
 # Stale board ads (edjobs flag_stale_board_postings(), 2026-11-24): flag_stale_k12_rows() on the real 11-20 archive.
 # Its Carbon #2 "Occupational Therapist(s)" (AppliTrack job 546, posted 2023-12-22) was also on WSBA (Also_On_Feed);
 # that run dropped the WSBA copy as a duplicate, so it is rebuilt here from the board row's link.
