@@ -1418,6 +1418,14 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] College run through edjobs `scrape_he()` / `run_he()` (Utah phase 0, gap 3 slice 1a; branch `run-he`; edjobs
+  0.119.0, bostickmike/edjobs#125; Mike's option A 2026-11-28). `WY_HE_CONFIG`: the name corrections and UW's salary
+  book as `after_finish`. Posting status and the coverage calendar run after it. The root-level second copy of
+  hedata_<date>.xlsx (read by nothing) is no longer written. Checked on one live scrape
+  (`claude-notes/2026-11-28_gap3-plan/run_he_equivalence.R`): raw archive, hedata.xlsx and the four history files
+  identical to the old chunk (460 postings). Pin 0.119.0. Rehearsed 2026-11-28
+  (`claude-notes/logs/2026-11-28_rehearsal-wy-run-he.log`): every step ok, parity 11 of 11, suites 1515 passed, 0
+  failed; 460 college postings, 9 institutions; UW's estimates 40 from the salary book, 13 IPEDS (as committed).
 - [x] A posting's own page or file is its ID (gap 2 decision 2, Mike 2026-11-28; branch `page-posting-id`; edjobs
   0.118.0, bostickmike/edjobs#124 `k12_page_posting_id()`). History restated by the rebuild: weekly totals unchanged in
   all 126 updates; 12 of 13,305 k12jobanalysis rows change ID text (fallback -> `url:`: Northeast Wyoming BOCES's
