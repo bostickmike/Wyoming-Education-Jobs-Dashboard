@@ -25,8 +25,8 @@ covers the choices behind them and their limits.
 
 Each posting gets a `Posting_ID` that stays the same in every update it appears in, so counts, "new this week" and
 listing durations follow the posting rather than the row. Where a board gives each posting its own address or job
-number (AppliTrack, SchoolSpring, Red Rover, TedK12), the ID is built from that. Where it doesn't (district
-websites, WSBA), the ID is built from the district, the board (the link's site), the title and the posted date
+number (AppliTrack, SchoolSpring, Red Rover, TedK12), the ID is built from that; where a posting has its own page or file (a district's job page or a PDF on
+its website), that link is the ID. Otherwise (WSBA, most district websites), the ID is built from the district, the board (the link's site), the title and the posted date
 (`Posting_Identity_Method` says which). Two postings alike in all four are kept as two rows, numbered in the order the
 board lists them; a row repeated exactly (a board listing one opening once per school) counts once. The place and the
 source's name are left out because the dashboard's own improvements to them (towns filled from the district, a
