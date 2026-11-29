@@ -357,7 +357,7 @@ if (nrow(teacher_salary) > 0 && nrow(superintendent_salary) > 0) {
 
 # The map's fixed columns (NCES_LEAID, County, Latitude, Longitude, Job_Link)
 # come from k12_district_registry.csv and k12_feed_only_entities.csv
-# (refresh_k12_static_columns(), misc_district_scrapers.R; 2026-11-16), and
+# (wy_salarymap2_rows(), misc_district_scrapers.R: edjobs k12_salarymap2_rows() since 2026-11-29), and
 # district-level data-completeness classification
 # -- both refreshed unconditionally every run, not gated on the salary fetch
 # above, since it's a static structural fact about which platform each
@@ -365,7 +365,7 @@ if (nrow(teacher_salary) > 0 && nrow(superintendent_salary) > 0) {
 # Every district not in misc_district_coverage_tiers() is scraped from a
 # genuine structured job-board platform, hence the coalesce to "Full".
 source("misc_district_scrapers.R")
-refresh_data_coverage(misc_district_coverage_tiers(), before = refresh_k12_static_columns)
+refresh_data_coverage(misc_district_coverage_tiers(), before = wy_salarymap2_rows)
 ```
 
 ### K-12 teacher FTE (staff headcount), from NCES's Common Core of Data via the Urban Institute API

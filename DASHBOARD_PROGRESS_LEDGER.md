@@ -1418,6 +1418,11 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] salarymap2.csv's fixed columns through edjobs `k12_salarymap2_rows()` (Utah phase 0, gap 3 slice 3; branch
+  `salarymap2-rows`; edjobs 0.122.0, bostickmike/edjobs#128): replaces `k12_static_columns()` / `refresh_k12_static_columns()` (moved to edjobs; `wy_salarymap2_rows()` passes the registry and k12_feed_only_entities.csv); the list (registry + feed-only entities) is
+  the list, additions and removals named. Pin 0.122.0. Rehearsed 2026-11-29
+  (`claude-notes/logs/2026-11-29_rehearsal-wy-salarymap2-rows.log`): every step ok, parity 11 of 11, suites 1514
+  passed, 0 failed; salarymap2.csv identical in every cell and column order to the previous rehearsal's (57 rows).
 - [x] Direct boards through edjobs `scrape_k12()` (Utah phase 0, gap 3 slice 2; branch `scrape-k12`; edjobs 0.121.0,
   bostickmike/edjobs#127). `WY_K12_CONFIG`: one group per direct-board row in registry order, the loop's expected
   columns, SchoolSpring's details; the Rmd's per-row `switch()` is one call (the specs read `Platform_Key`, equal to
