@@ -80,15 +80,76 @@ carried_surrounding_population <- function(basis, saipe, district_names) {
   pool_saipe_population(saipe[as.character(saipe$LEAID) %in% ids, , drop = FALSE])
 }
 
-# The K-12 board scrape's settings (edjobs scrape_k12(), gap 3 slice 2, 2026-11-28): one group per direct-board row in
-# registry order (the order the Rmd's loop bound them), each platform's expected columns as the loop had them, and
-# SchoolSpring's per-posting details after its fetch.
+# The K-12 board scrape and build settings (edjobs scrape_k12() + build_k12(), gap 3 slices 2 & 4, 2026-11-28):
+# one group per direct-board row in registry order (the order the Rmd's loop bound them), each platform's expected
+# columns as the loop had them, SchoolSpring's per-posting details after its fetch, and the state's
+# feed/identity/combinedclean hooks for build_k12().
+wy_k12_feed_step <- function(frames, run_date, registry) {
+  direct <- frames$direct
+  other <- frames$other
+  is_wsba <- wsba_feed_rows(other)
+  stale <- flag_stale_k12_rows(direct, other, is_wsba, run_date)
+  direct <- stale$direct
+  other <- stale$other
+  wsba_all <- stale$wsba_keep
+  wsba_stale_rows <- stale$wsba_stale
+  message(sprintf("Stale board ads: %d of %d board posting(s) flagged, and %d WSBA row(s) that are the same ads (not counted).",
+                  sum(is_stale_flagged(direct$Stale_Reason)) + sum(is_stale_flagged(other$Stale_Reason[!is_wsba])),
+                  nrow(direct) + sum(!is_wsba), nrow(wsba_stale_rows)))
+  utils::write.csv(generate_wsba_discrepancy_report(wsba_all, drop_stale_rows(direct)),
+                   "wy_discrepancy_report.csv", row.names = FALSE)
+  wsba_rows <- remove_wsba_direct_duplicates(
+    wsba_all,
+    wsba_match_rows(drop_stale_rows(direct), drop_stale_rows(other[!is_wsba, , drop = FALSE]))
+  )
+  wsba_checks <- tryCatch(
+    check_posting_pages(wsba_rows$url, run_date, session_factory = function() chromote::ChromoteSession$new()),
+    error = function(e) { message("WSBA posting checks skipped: ", conditionMessage(e)); NULL })
+  if (!is.null(wsba_checks) && nrow(wsba_checks) > 0) {
+    n_before <- nrow(wsba_rows)
+    wsba_rows <- drop_closed_wsba_rows(wsba_rows, wsba_checks)
+    message(sprintf("WSBA posting checks: %d page(s) checked, %d closed WSBA row(s) dropped.",
+                    nrow(wsba_checks), n_before - nrow(wsba_rows)))
+    k <- match(wsba_checks$Check_URL, posting_status_check_url(other$url))
+    wsba_checks$Segment <- "K-12"
+    wsba_checks$District <- other$District[k]
+    wsba_checks$Title <- other$title[k]
+    wsba_checks$Last_Listed <- format(run_date)
+  }
+  other_rows <- other[!is_wsba, , drop = FALSE]
+  direct$Also_On_Feed <- direct_also_on_wsba(direct, other[is_wsba, , drop = FALSE])
+  if (nrow(other_rows) > 0) other_rows$Also_On_Feed <- direct_also_on_wsba(other_rows, other[is_wsba, , drop = FALSE])
+  if (nrow(wsba_rows) > 0) wsba_rows$Also_On_Feed <- FALSE
+  if (nrow(wsba_stale_rows) > 0) wsba_stale_rows$Also_On_Feed <- FALSE
+  list(rows = dplyr::bind_rows(direct, other_rows, wsba_rows, wsba_stale_rows),
+       extras = list(wsba_checks = wsba_checks))
+}
+wy_k12_identity <- function(df) {
+  df$posting_id <- wy_k12_posting_id(df)
+  df
+}
+wy_k12_combinedclean_step <- function(archived, oews_wages, registry, config) {
+  district_county <- utils::read.csv(file.path(config$app_dir, "salarymap2.csv"),
+                                     stringsAsFactors = FALSE)[, c("District", "County")]
+  counted <- archived %>%
+    drop_stale_rows() %>%
+    dplyr::distinct() %>%
+    collapse_duplicate_posting_ids("combinedclean")
+  wy_k12_combinedclean(counted, oews_wages, district_county)
+}
 WY_K12_CONFIG <- k12_config(
   expected_cols = list(AppliTrack = c("title", "position", "position2", "date_posted", "location", "closing_date"),
                        TedK12 = c("title", "date_posted", "position", "location", "url"),
                        SchoolSpring = c("Title", "Location", "Posted_Date", "Posting_ID", "Link"),
                        RedRoverK12 = c("Title", "Location", "Posted_Date", "Posting_ID", "Link")),
-  after = list(SchoolSpring = function(df, row) if ("Link" %in% names(df)) add_schoolspring_details(df) else df))
+  after = list(SchoolSpring = function(df, row) if ("Link" %in% names(df)) add_schoolspring_details(df) else df),
+  feed_step = wy_k12_feed_step,
+  text_cols = "title",
+  fill_locations = TRUE,
+  correct_feed_locations = TRUE,
+  identity = wy_k12_identity,
+  combinedclean = wy_k12_combinedclean_step,
+  history_id_col = NULL)
 
 # The college run's settings (edjobs scrape_he() / run_he(), gap 3 slice 1a, 2026-11-28; Mike's option A): one group
 # per registry row in file order (the default), the name corrections, and UW's own salary book for its staff

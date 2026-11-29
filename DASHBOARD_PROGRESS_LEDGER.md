@@ -1418,6 +1418,13 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [ ] K-12 build through edjobs `build_k12()` (Utah phase 0, gap 3 slice 4; branch `k12-build`; edjobs `0.123.0`,
+  pending `v0.123.0` tag, `manifest.json` SHA refresh, and live `dryrun.sh` rehearsal). `WY_K12_CONFIG` adds
+  `wy_k12_feed_step()`, `text_cols = "title"`, `correct_feed_locations = TRUE`, `wy_k12_identity()`, and
+  `wy_k12_combinedclean_step()`; `Wy_ED_Jobs.Rmd` `combine` chunk replaced with `build_k12()`.
+  Recorded-archive replay on `combined_2026-11-27.csv` (`claude-notes/2026-11-28_gap3-plan/build_k12_equivalence.R`):
+  all 9 files identical cell by cell; targeted suite 629 passed / 0 failed, `test-app-reactives.R` 337/0,
+  `verify_schema.R` passed, `check_rebuild_parity.R` 11/11.
 - [x] salarymap2.csv's fixed columns through edjobs `k12_salarymap2_rows()` (Utah phase 0, gap 3 slice 3; branch
   `salarymap2-rows`; edjobs 0.122.0, bostickmike/edjobs#128): replaces `k12_static_columns()` / `refresh_k12_static_columns()` (moved to edjobs; `wy_salarymap2_rows()` passes the registry and k12_feed_only_entities.csv); the list (registry + feed-only entities) is
   the list, additions and removals named. Pin 0.122.0. Rehearsed 2026-11-29
