@@ -644,34 +644,11 @@ read_feed_only_entities <- function() {
 }
 WSBA_ONLY_ORGS <- read_feed_only_entities()$District
 
-# The map's fixed columns for every K-12 entity in salarymap2.csv: from
-# k12_district_registry.csv for the scrape targets (one registry schema,
-# 2026-11-16; MT's salarymap2 has always taken them from its registry) and
-# from k12_feed_only_entities.csv for the WSBA-only orgs. Until 2026-11-16
-# they were typed into salarymap2.csv, and 10 districts' Job_Link had fallen
-# behind the board they're scraped from.
-K12_STATIC_COLUMNS <- c("NCES_LEAID", "County", "Latitude", "Longitude", "Job_Link")
-k12_static_columns <- function(registry = read_k12_registry(), feed_only = read_feed_only_entities()) {
-  cols <- c("District", K12_STATIC_COLUMNS)
-  out <- rbind(registry[, cols], feed_only[, cols])
-  stopifnot(!anyDuplicated(out$District))
-  # A 7-digit NCES id, numeric as salarymap2.csv has always stored it (blank = NA).
-  out$NCES_LEAID <- suppressWarnings(as.integer(out$NCES_LEAID))
-  out
-}
-# Overwrites salarymap2's fixed columns from `static`, keeping its rows' order
-# and every other column; an entity in `static` with no salarymap2 row yet is
-# added (its data columns NA until their steps fill them), and a salarymap2
-# row with no entity is dropped (as MT's right join does).
-refresh_k12_static_columns <- function(salarymap2, static = k12_static_columns()) {
-  salarymap2 <- salarymap2[salarymap2$District %in% static$District, , drop = FALSE]
-  new <- setdiff(static$District, salarymap2$District)
-  if (length(new) > 0) salarymap2 <- dplyr::bind_rows(salarymap2, data.frame(District = new, stringsAsFactors = FALSE))
-  i <- match(salarymap2$District, static$District)
-  for (col in K12_STATIC_COLUMNS) salarymap2[[col]] <- static[[col]][i]
-  rownames(salarymap2) <- NULL
-  salarymap2
-}
+# The map's fixed columns for every K-12 entity in salarymap2.csv (NCES_LEAID, County, Latitude, Longitude, Job_Link):
+# from k12_district_registry.csv for the scrape targets and k12_feed_only_entities.csv for the WSBA-only orgs, through
+# edjobs k12_salarymap2_rows() since 0.122.0 (this file's k12_static_columns() / refresh_k12_static_columns() moved
+# there; the registry + those orgs is the list: a new entity gets a row, one in neither goes, each named).
+wy_salarymap2_rows <- function(salarymap2) k12_salarymap2_rows(salarymap2, read_k12_registry(), read_feed_only_entities())
 
 # District-level data-completeness classification -- used by app.R to show
 # a real, visible badge on any district whose current-openings count is

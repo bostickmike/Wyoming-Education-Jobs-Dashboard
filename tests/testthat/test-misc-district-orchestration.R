@@ -307,27 +307,19 @@ test_that("generate_wsba_discrepancy_report categorizes ghosts, unmatched jobs, 
   unlink(tmp)
 })
 
-test_that("refresh_k12_static_columns takes the map's fixed columns from the registries, nothing else", {
+test_that("wy_salarymap2_rows takes the map's fixed columns from the registries, nothing else (edjobs 0.122.0)", {
   # The committed salarymap2: every other column is left as it is.
   sm <- read.csv(here::here("Wy_Ed_Jobs", "salarymap2.csv"), fileEncoding = "UTF-8")
-  out <- refresh_k12_static_columns(sm)
+  expect_silent(out <- wy_salarymap2_rows(sm))   # the list and the file match: nothing added or removed
+  fixed <- c("NCES_LEAID", "County", "Latitude", "Longitude", "Job_Link")
   expect_equal(out$District, sm$District)
-  expect_equal(out[, setdiff(names(sm), K12_STATIC_COLUMNS)], sm[, setdiff(names(sm), K12_STATIC_COLUMNS)])
-  static <- k12_static_columns()
-  expect_equal(out$Job_Link, static$Job_Link[match(out$District, static$District)])
-  expect_true(is.integer(static$NCES_LEAID))
+  expect_equal(out[, setdiff(names(sm), fixed)], sm[, setdiff(names(sm), fixed)])
+  listed <- rbind(read_k12_registry()[, c("District", fixed)], read_feed_only_entities()[, c("District", fixed)])
+  expect_equal(out$Job_Link, listed$Job_Link[match(out$District, listed$District)])
+  expect_true(is.integer(out$NCES_LEAID))
   # Every salarymap2 entity is a scrape target or a WSBA-only org, and the orgs match the feed-only file.
-  expect_setequal(sm$District, static$District)
+  expect_setequal(sm$District, listed$District)
   expect_equal(WSBA_ONLY_ORGS, read_feed_only_entities()$District)
-  # A new entity gets a row; a row with no entity is dropped.
-  toy <- data.frame(District = c("A", "Gone"), NCES_LEAID = c(1L, 2L), County = "x", Latitude = 0, Longitude = 0,
-                    Job_Link = "old", Teacher_Base_Salary = c(50000, 1), stringsAsFactors = FALSE)
-  st <- data.frame(District = c("A", "New"), NCES_LEAID = c(1L, NA), County = c("Albany County, Wyoming", "y"),
-                   Latitude = c(41.3, 42), Longitude = c(-105.6, -106), Job_Link = c("new", "n"), stringsAsFactors = FALSE)
-  r <- refresh_k12_static_columns(toy, st)
-  expect_equal(r$District, c("A", "New"))
-  expect_equal(r$Job_Link, c("new", "n"))
-  expect_equal(r$Teacher_Base_Salary, c(50000, NA))
 })
 
 # A district site's posting WSBA also lists counts once (Mike, 2026-11-28). The real pair from the 11-27 archive:
