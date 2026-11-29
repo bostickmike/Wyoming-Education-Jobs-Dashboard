@@ -143,162 +143,18 @@ if (nrow(laramie_montessori) > 0) {
   other <- dplyr::bind_rows(other, laramie_montessori)
 }
 
-direct <- direct %>%
-  mutate(date_posted = standardize_date(date_posted))
-
-other <- other %>%
-  mutate(date_posted = standardize_date(date_posted))
-
-is_wsba <- wsba_feed_rows(other)   # by source label, as the rebuild does (misc_district_scrapers.R; 2026-11-26)
-# Stale board ads (edjobs flag_stale_board_postings(); Mike, 2026-11-24): a
-# board posting whose posted date, or stated closing date, is before the July 1
-# that began the previous school year is flagged in Stale_Reason and not
-# counted, except standing pools and ongoing roles (bus, para, custodial, food
-# service, athletic coaches). The raw archive keeps it. Flagged before the WSBA
-# dedup: a WSBA row that is the same ad as a flagged posting (its link names the
-# posting's job, or the same district, title and posted date) is marked stale
-# too, instead of coming back through WSBA when its own page check finds the
-# ad still listed. WSBA rows themselves are the feed, not judged by the rule.
-stale <- flag_stale_k12_rows(direct, other, is_wsba, Sys.Date())
-direct <- stale$direct
-other <- stale$other
-wsba_all <- stale$wsba_keep
-wsba_stale_rows <- stale$wsba_stale
-message(sprintf("Stale board ads: %d of %d board posting(s) flagged, and %d WSBA row(s) that are the same ads (not counted).",
-                sum(is_stale_flagged(direct$Stale_Reason)) + sum(is_stale_flagged(other$Stale_Reason[!is_wsba])),
-                nrow(direct) + sum(!is_wsba), nrow(wsba_stale_rows)))
-# A WSBA row that is the same ad as a posting read from the district's own board or website counts once, from the
-# district (Mike, 2026-11-28: every district site, not only the direct boards; before, Laramie Montessori's Paylocity
-# counselor also counted through WSBA. claude-notes/2026-11-28_wy-paylocity-duplicate/README.md). The discrepancy
-# report still compares the direct boards only (district-site scrapes are partial, so a WSBA row missing there is no
-# sign of drift).
-write.csv(generate_wsba_discrepancy_report(wsba_all, drop_stale_rows(direct)), "wy_discrepancy_report.csv",
-          row.names = FALSE)
-wsba_rows <- remove_wsba_direct_duplicates(
-  wsba_all,
-  wsba_match_rows(drop_stale_rows(direct), drop_stale_rows(other[!is_wsba, , drop = FALSE]))
-)
-# WSBA keeps listing postings the district has closed (20 of 23 checked on
-# 2026-11-05). Each kept WSBA row that links a district posting is checked on
-# its platform, and the closed ones are dropped (posting_status.R). A failed
-# check keeps the row; a failure of the whole step keeps them all.
-library(edjobs)
-wsba_checks <- tryCatch(
-  check_posting_pages(wsba_rows$url, Sys.Date(), session_factory = function() chromote::ChromoteSession$new()),
-  error = function(e) { message("WSBA posting checks skipped: ", conditionMessage(e)); NULL })
-if (!is.null(wsba_checks) && nrow(wsba_checks) > 0) {
-  n_before <- nrow(wsba_rows)
-  wsba_rows <- drop_closed_wsba_rows(wsba_rows, wsba_checks)
-  message(sprintf("WSBA posting checks: %d page(s) checked, %d closed WSBA row(s) dropped.",
-                  nrow(wsba_checks), n_before - nrow(wsba_rows)))
-  k <- match(wsba_checks$Check_URL, posting_status_check_url(other$url))
-  wsba_checks$Segment <- "K-12"
-  wsba_checks$District <- other$District[k]
-  wsba_checks$Title <- other$title[k]
-  wsba_checks$Last_Listed <- format(Sys.Date())
-}
-other_rows <- other[!is_wsba, , drop = FALSE]
-# A district posting WSBA also lists counts once, from the district's board or website
-# (its WSBA row was dropped above); Also_On_Feed keeps that WSBA lists it.
-direct$Also_On_Feed <- direct_also_on_wsba(direct, other[is_wsba, , drop = FALSE])
-if (nrow(other_rows) > 0) other_rows$Also_On_Feed <- direct_also_on_wsba(other_rows, other[is_wsba, , drop = FALSE])
-if (nrow(wsba_rows) > 0) wsba_rows$Also_On_Feed <- FALSE
-if (nrow(wsba_stale_rows) > 0) wsba_stale_rows$Also_On_Feed <- FALSE
-
-combined <- dplyr::bind_rows(direct, other_rows, wsba_rows, wsba_stale_rows) %>%
-  mutate(Archive_Date = Sys.Date())
-
-# A posting's place from its district's CCD towns (edjobs 0.100.0; Mike, 2026-11-26): a row with no place takes the
-# district's town when all its schools are in one town, and a WSBA town that is none of the district's (WSBA's text
-# says "Laramie" for Laramie County SD 1, whose schools are in Cheyenne) becomes its office town. A board's place is
-# kept; districts with schools in several towns keep a blank. Before the posting_id, which includes the place.
-# claude-notes/2026-11-26_wy-location/README.md.
-district_towns <- refresh_district_towns()
-registry_ids <- setNames(read_k12_registry()$NCES_LEAID, read_k12_registry()$District)
-combined <- fill_k12_locations(combined, district_towns, registry_ids,
-                               feed_rows = combined$Posting_Source %in% WSBA_POSTING_SOURCE)
-message(sprintf("Places from district towns: %d filled, %d WSBA town(s) corrected.",
-                attr(combined, "location_changes")[["filled"]], attr(combined, "location_changes")[["corrected"]]))
-
-# fix_title_encoding() (edjobs) is applied here, once, at
-# the point titles first enter the pipeline -- not just inside
-# classify_k12_position()/classify_k12_subject() below, which only fixed a
-# private copy used for regex matching and discarded it. Without this, a
-# title with a raw Windows-1252 byte (an en dash in a time range, etc.) from
-# any non-Applitrack source (TedK12/SchoolSpring/RedRover/misc-district) would
-# classify correctly but still archive and display with the mangled byte,
-# since the archived CSV below and combinedclean's `title` column both come
-# from this same `combined` object. move_title_detail() then cuts detail a
-# board put in the title (a requirement, the pay, "Open Until Filled", a
-# file name) and fills Posted Pay from it where the row has none; before the
-# posting_id, so the ID is built from the cleaned title.
-combined <- combined %>%
-  mutate(title = fix_title_encoding(title)) %>%
-  move_title_detail()
-combined$posting_id <- wy_k12_posting_id(combined)   # every row, before anything is dropped (k12_he_classification.R)
-
-file_name <- paste0("combined_", Sys.Date(), ".csv")
-
-# Write the data to a CSV file with the new file name
-write.csv(combined, file=file.path('Archivek12_Data',file_name), row.names = FALSE)
-
-# How SchoolSpring postings that left the board ended (filled / canceled /
-# review), from each posting's own record; posting-dates plan step 4. Reads
-# the raw archives just written; a failure here never stops the run.
-tryCatch(refresh_schoolspring_endings("Archivek12_Data", "schoolspring_endings.csv"),
-         error = function(e) message("SchoolSpring endings not updated: ", conditionMessage(e)))
-
-# The labeled fallbacks for postings that state no pay (edjobs 0.98.0): BLS OEWS regional pay by role, fetched only
-# when BLS publishes a new year, and QCEW average pay of public school employees by county (the map popup's county
-# context). A failed, partial or implausible refresh keeps the committed file and is logged.
-# Counties come from last run's salarymap2.csv (district -> "Albany County, Wyoming").
-library(edjobs)
-oews_wages <- refresh_pay_benchmarks()
-district_county <- read.csv(file.path("Wy_Ed_Jobs", "salarymap2.csv"), stringsAsFactors = FALSE)[, c("District", "County")]
-
-# Categorize positions in the "position" column of the "combinedclean" dataset.
-# classify_k12_position() lives in edjobs (attached by k12_he_classification.R above) so
-# this week's raw jobs-table classification and the accumulated-history
-# append below can't silently drift apart.
-
-# Drop byte-identical duplicate rows BEFORE classify_k12_position() below
-# overwrites the raw `position` column. Some direct-platform pages (e.g.
-# Sweetwater County SD1's Applitrack "?all=1" listing) render the same
-# opening once per building it applies to and the modern scraper emits N
-# identical rows for it -- wy_k12_posting_id() gives those one
-# posting_id, but k12_district_weekly_totals below is a raw count() of
-# rows, so the duplicates inflated a handful of districts' weekly totals
-# (Sweetwater SD1: 96 rows for 80 real openings). This must happen on the
-# raw row: older SchoolSpring snapshots carry the building name in `position`
-# (distinguishing 26 genuinely separate "one coach per school" postings that
-# share a title), and once classify_k12_position() replaces that with a
-# bucket they would collapse wrongly. The distinct key is the full row,
-# date_posted included -- two rows differing only by a re-dated date_posted
-# may be a real re-posting, which the WSBA dedup step deliberately keeps too.
-# rebuild_k12_history_from_archive() dedupes at the identical point so the
-# from-archive rebuild stays equivalent (test-history-accumulator.R).
-# Then (wy_k12_combinedclean(), history_accumulator.R, shared with the
-# from-archive rebuild): placeholder board entries ("Sample Certified
-# Position", account-creation templates) are kept in the raw archive above but
-# never counted as jobs; Pay_* is the pay the posting itself states
-# (extract_posted_pay()), NA where the source states none or the amount is
-# implausible for its unit (drop_implausible_pay(); the raw archive keeps it
-# as scraped); Est_* is the BLS regional median for the posting's role,
-# matched to its district's county (statewide where the county is unknown).
 source("history_accumulator.R")
-combinedclean <- combined %>%
-  drop_stale_rows() %>%   # flagged stale board ads stay in the raw archive above, not counted
-  dplyr::distinct() %>%
-  collapse_duplicate_posting_ids("combinedclean") %>%
-  wy_k12_combinedclean(oews_wages, district_county)
 
-write.csv(combinedclean, file=file.path('Wy_Ed_Jobs','combinedclean.csv'), row.names = FALSE)
-
-# The K-12 history files (teacher rows, district and job-type weekly totals, allsum, allnow), appended in one
-# call (edjobs 0.96.0): only this run's rows are classified and appended, a same-day re-run replaces that day's rows,
-# and the Total is the sum of the districts. scripts/rebuild_k12_history_from_archive.R builds them from the archive
-# with the same build_k12_history().
-write_k12_history(combinedclean, "Wy_Ed_Jobs")
+# The K-12 build (edjobs build_k12(), gap 3 slice 4, 2026-11-28) with WY_K12_CONFIG: standardizes dates per frame,
+# runs wy_k12_feed_step() (stale board + WSBA copy flagging, discrepancy report, WSBA dedupe, WSBA page checks,
+# Also_On_Feed), fills and corrects district towns, repairs title encoding and trims title detail, assigns posting_id
+# (wy_k12_posting_id()), writes Archivek12_Data/combined_<date>.csv, refreshes SchoolSpring endings, builds
+# combinedclean.csv (distinct, collapse_duplicate_posting_ids(), wy_k12_combinedclean() with OEWS benchmarks and
+# salarymap2.csv counties), and appends the K-12 history files.
+k12_run <- build_k12(list(direct = direct, other = other), registry = read_k12_registry())
+combined <- k12_run$archived
+combinedclean <- k12_run$combinedclean
+wsba_checks <- k12_run$feed_extras$wsba_checks
 ```
 
 ### K-12 salary data, from WSBA's publicly shared PDFs

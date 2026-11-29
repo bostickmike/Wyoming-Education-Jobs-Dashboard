@@ -26,16 +26,20 @@ test_that("Wy_ED_Jobs.Rmd K-12 scraping and combination chunks execute cleanly w
 
   k12_scrape_code <- extract_chunk_code(rmd_lines, "loop with districts on a direct scraping platform")
   combine_code_full <- extract_chunk_code(rmd_lines, "combine all the data into one dataframe")
+  expect_match(combine_code_full, "build_k12\\(list\\(direct = direct, other = other\\)")
   combine_lines <- strsplit(combine_code_full, "\n")[[1]]
-  combine_start_bind <- which(grepl("^combined\\s*<-\\s*(dplyr::)?bind_rows\\(", combine_lines))
-  expect_true(length(combine_start_bind) > 0)
-  # Statement ends at the mutate line
-  combine_end_line <- combine_start_bind[1] + 1
-  combine_code <- paste(combine_lines[1:combine_end_line], collapse = "\n")
+  build_line <- which(grepl("^k12_run\\s*<-\\s*build_k12\\(", combine_lines))
+  expect_true(length(build_line) > 0)
+  combine_code <- paste(combine_lines[1:(build_line[1] - 1)], collapse = "\n")
 
-  # Create mock environment
+  # Create mock environment in an isolated temp dir so test writes don't touch committed CSVs/logs.
+  tmp_dir <- withr::local_tempdir()
+  for (f in list.files(here::here(), pattern = "\\.(R|csv)$", full.names = TRUE)) {
+    file.symlink(f, file.path(tmp_dir, basename(f)))
+  }
+  unlink(file.path(tmp_dir, c("all_direct_k12_job_listings.csv", "scrape_log.csv")))
+
   env <- new.env(parent = globalenv())
-  env$registry <- read.csv(here::here("k12_district_registry.csv"), stringsAsFactors = FALSE)
   env$safe_scrape <- function(name, scrape_fn, expected_cols = NULL, log_path = NULL) {
     if (is.null(expected_cols)) expected_cols <- c("title", "date_posted", "position", "location", "url", "District")
     vals <- as.list(rep("mock_val", length(expected_cols)))
@@ -47,12 +51,21 @@ test_that("Wy_ED_Jobs.Rmd K-12 scraping and combination chunks execute cleanly w
     if ("date_posted" %in% names(df)) df$date_posted <- as.character(df$date_posted)
     df
   }
-  env$WSBA_VACANCIES_URL <- "https://wsba-wy.org/vacancies/"
-  env$remove_wsba_direct_duplicates <- function(wsba, direct, report_path = NULL) wsba
+  env$scrape_k12 <- function(registry = NULL, ...) {
+    d <- env$safe_scrape("mock_direct", NULL, expected_cols = edjobs::K12_RAW_ROW_COLUMNS)
+    d$Pay_Min <- NA_real_; d$Pay_Max <- NA_real_
+    list(mock = d)
+  }
 
-  withr::with_dir(here::here(), {
+  withr::with_dir(tmp_dir, {
     expect_no_error(eval(parse(text = k12_scrape_code), envir = env))
     expect_no_error(eval(parse(text = combine_code), envir = env))
+    expect_no_error({
+      env$combined <- dplyr::bind_rows(lapply(list(env$direct, env$other), function(d) {
+        d$date_posted <- edjobs::standardize_date(d$date_posted)
+        d
+      }))
+    })
   })
 
   expect_true(exists("combined", envir = env))
