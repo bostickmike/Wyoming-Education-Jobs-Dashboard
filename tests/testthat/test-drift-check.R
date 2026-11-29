@@ -71,10 +71,11 @@ test_that("registry-backed calls derive their arguments with the Rmd's own helpe
   expect_identical(as.character(ap$Platform_Key), applitrack_tenant_path(ap$Job_Link))
   ss <- k12[k12$Platform == "SchoolSpring", ]
   expect_identical(as.character(ss$Platform_Key), schoolspring_domain(ss$Job_Link))
+  # Since 2026-11-28 the Rmd scrapes the boards with edjobs::scrape_k12(), each row through its spec: the spec IS the
+  # call (the equalities above are why that changed nothing).
   rmd <- paste(readLines(here::here("Wy_ED_Jobs.Rmd"), warn = FALSE), collapse = "\n")
-  for (helper in c("applitrack_tenant_path(row$Job_Link)", "schoolspring_domain(row$Job_Link)", "redrover_org_slug(row$Job_Link)")) {
-    expect_true(grepl(helper, rmd, fixed = TRUE), info = helper)
-  }
+  expect_match(rmd, "direct_all <- bind_rows(scrape_k12(registry = registry))", fixed = TRUE)
+  expect_null(edjobs::current_state_config()$k12$platforms)   # one group per row, in registry order
 })
 
 test_that("every misc_district_registry district resolves to a fetch_* with the session it needs", {

@@ -1418,6 +1418,14 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Direct boards through edjobs `scrape_k12()` (Utah phase 0, gap 3 slice 2; branch `scrape-k12`; edjobs 0.121.0,
+  bostickmike/edjobs#127). `WY_K12_CONFIG`: one group per direct-board row in registry order, the loop's expected
+  columns, SchoolSpring's details; the Rmd's per-row `switch()` is one call (the specs read `Platform_Key`, equal to
+  what the loop derived from `Job_Link` in every row). One live pass replayed through the old loop
+  (`claude-notes/2026-11-28_gap3-plan/scrape_k12_equivalence_wy.R`): 602 rows from 38 fetches identical in every cell
+  and order. Pin 0.121.0. Rehearsed 2026-11-28 (`claude-notes/logs/2026-11-28_rehearsal-wy-scrape-k12.log`): every
+  step ok, parity 11 of 11, suites 1516 passed, 0 failed; raw archive 723 rows in the same 17 columns (AppliTrack 266,
+  SchoolSpring 239, Red Rover 78, TedK12 19, WSBA 44).
 - [x] College context through edjobs `refresh_he_context()` (Utah phase 0, gap 3 slice 1b; branch `he-context`; edjobs
   0.120.0, bostickmike/edjobs#126). The four context chunks are one call: IPEDS staff pay, UW's salary book
   (`WY_HE_CONFIG`'s `refresh_extra`), salarymap.csv's rows and fixed columns, IPEDS salaries, enrollment and its
