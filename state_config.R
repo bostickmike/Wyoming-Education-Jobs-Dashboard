@@ -131,6 +131,9 @@ wy_k12_identity <- function(df) {
 wy_k12_combinedclean_step <- function(archived, oews_wages, registry, config) {
   district_county <- utils::read.csv(file.path(config$app_dir, "salarymap2.csv"),
                                      stringsAsFactors = FALSE)[, c("District", "County")]
+  # distinct() drops identical rows (Sweetwater SD1's Applitrack "?all=1" lists one opening once per building:
+  # 96 rows for 80 openings). It must run here, before classify_k12_position() replaces the raw `position`:
+  # older SchoolSpring rows carry the building name there, which keeps 26 "one coach per school" postings apart.
   counted <- archived %>%
     drop_stale_rows() %>%
     dplyr::distinct() %>%
