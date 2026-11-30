@@ -1418,6 +1418,9 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Why-comment restored in `state_config.R` (phase 0 follow-up, branch `restore-k12-why-comments`, comment only):
+  `wy_k12_combinedclean_step()` says why `distinct()` runs before `classify_k12_position()` (Sweetwater SD1's
+  per-building rows; older SchoolSpring rows' building name in `position`), as the removed Rmd chunk did.
 - [x] K-12 build through edjobs `build_k12()` (Utah phase 0, gap 3 slice 4; branch `k12-build`; edjobs `0.123.0`,
   `bostickmike/edjobs#129`, `v0.123.0`). `WY_K12_CONFIG` adds `wy_k12_feed_step()`, `text_cols = "title"`,
   `correct_feed_locations = TRUE`, `wy_k12_identity()`, and `wy_k12_combinedclean_step()`; `Wy_ED_Jobs.Rmd`
