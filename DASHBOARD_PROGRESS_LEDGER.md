@@ -1418,6 +1418,10 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Pin edjobs 0.126.0 (branch `edjobs-0.126.0`; `bostickmike/edjobs#132`, `v0.126.0`): `NOT_READ_COVERAGE` for
+  districts whose boards aren't read (Utah Decision 3); WY sets no such tier, so nothing it shows changes. Rehearsed
+  2026-12-01 (`claude-notes/logs/2026-12-01_rehearsal-wy-edjobs-0.126.0.log`): `REHEARSAL: all steps passed`,
+  pre-run suite 1,516 / post-run 1,513 passed, 0 failed, data quality 135 passed, rebuild parity 11/11.
 - [x] Pin edjobs 0.125.0 (branch `edjobs-0.125.0`; `bostickmike/edjobs#131`, `v0.125.0`): picks up 0.124.0 (toy-state
   college and `feed = NULL` guards; `pad_nces_id()` in `ccd_district_towns()` / `fill_k12_locations()`) and 0.125.0
   (Tyler Portico reader moved from MT, unused here; `evaluate_run_expectations()` takes a 0-row table). No WY code
