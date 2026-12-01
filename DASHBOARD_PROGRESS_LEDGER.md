@@ -1418,6 +1418,11 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Pin edjobs 0.125.0 (branch `edjobs-0.125.0`; `bostickmike/edjobs#131`, `v0.125.0`): picks up 0.124.0 (toy-state
+  college and `feed = NULL` guards; `pad_nces_id()` in `ccd_district_towns()` / `fill_k12_locations()`) and 0.125.0
+  (Tyler Portico reader moved from MT, unused here; `evaluate_run_expectations()` takes a 0-row table). No WY code
+  change. Rehearsed 2026-11-30 (`claude-notes/logs/2026-11-30_rehearsal-wy-edjobs-0.125.0.log`):
+  `REHEARSAL: all steps passed`, data quality 135 passed, rebuild parity 11/11, post-run suite 1,516 passed / 0 failed.
 - [x] Why-comment restored in `state_config.R` (phase 0 follow-up, branch `restore-k12-why-comments`, comment only):
   `wy_k12_combinedclean_step()` says why `distinct()` runs before `classify_k12_position()` (Sweetwater SD1's
   per-building rows; older SchoolSpring rows' building name in `position`), as the removed Rmd chunk did.
