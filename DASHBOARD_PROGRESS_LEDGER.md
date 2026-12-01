@@ -1418,6 +1418,12 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Pin edjobs 0.127.0 (branch `edjobs-0.127.0`; `bostickmike/edjobs#133`, `v0.127.0`): the drift and pay-coverage
+  checks read the K-12 archive history through `counted_archive_rows()` (stale and uncounted rows dropped, as in
+  `combinedclean.csv`). Replay on WY's 11-27 data: 0 pay flags and 0 drift flags before and after
+  (`claude-notes/2026-12-01_pay-coverage-stale/`). Rehearsed 2026-12-01
+  (`claude-notes/logs/2026-12-01_rehearsal-wy-0.127.0.log`): `REHEARSAL: all steps passed`, pre-run and post-run
+  suites 1,516 passed, 0 failed, data quality 135 passed, drift 0 flagged, pay coverage 0 flagged, rebuild parity 11/11.
 - [x] Pin edjobs 0.126.0 (branch `edjobs-0.126.0`; `bostickmike/edjobs#132`, `v0.126.0`): `NOT_READ_COVERAGE` for
   districts whose boards aren't read (Utah Decision 3); WY sets no such tier, so nothing it shows changes. Rehearsed
   2026-12-01 (`claude-notes/logs/2026-12-01_rehearsal-wy-edjobs-0.126.0.log`): `REHEARSAL: all steps passed`,
