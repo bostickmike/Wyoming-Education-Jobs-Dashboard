@@ -1418,6 +1418,12 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Pin edjobs 0.130.0 (branch `edjobs-0.130.0`; `bostickmike/edjobs#134`, `#135`, `#136`, `v0.130.0`): 0.128.0-0.129.0
+  are Utah/new-state changes that leave WY alone (`refresh_data_coverage(key=)` defaults to `District`; the new-state
+  skips need missing files, and WY has them all); 0.130.0 moves the auto-fix step after the push and raises the job
+  limit from 60 to 120 minutes (MT's 2026-11-30 run was cancelled at 60 minutes during that step, before the commit;
+  WY's runs take 19-31 minutes). No pipeline step changes for WY, so no new rehearsal (0.127.0's passed 2026-12-01).
+  WY suite on 0.130.0: 1,461 passed, 1 failed (the pin check, before this pin); with the pin the pin check passes.
 - [x] Pin edjobs 0.127.0 (branch `edjobs-0.127.0`; `bostickmike/edjobs#133`, `v0.127.0`): the drift and pay-coverage
   checks read the K-12 archive history through `counted_archive_rows()` (stale and uncounted rows dropped, as in
   `combinedclean.csv`). Replay on WY's 11-27 data: 0 pay flags and 0 drift flags before and after
