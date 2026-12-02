@@ -16,30 +16,32 @@
       "description": {
         "Package": "DBI",
         "Title": "R Database Interface",
-        "Version": "1.3.0",
-        "Date": "2026-02-11",
+        "Version": "1.4.0",
+        "Date": "2026-11-30",
         "Authors@R": "c(\n    person(\"R Special Interest Group on Databases (R-SIG-DB)\", role = \"aut\"),\n    person(\"Hadley\", \"Wickham\", role = \"aut\"),\n    person(\"Kirill\", \"Müller\", , \"kirill@cynkra.com\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0002-1416-3412\")),\n    person(\"R Consortium\", role = \"fnd\")\n  )",
-        "Description": "A database interface definition for communication between R\n    and relational database management systems.  All classes in this\n    package are virtual and need to be extended by the various R/DBMS\n    implementations.",
+        "Description": "A database interface definition for communication between R\n    and relational database management systems.  The base classes for\n    drivers, connections and results in this package are virtual and need\n    to be extended by the various R/DBMS implementations.",
         "License": "LGPL (>= 2.1)",
         "URL": "https://dbi.r-dbi.org, https://github.com/r-dbi/DBI",
         "BugReports": "https://github.com/r-dbi/DBI/issues",
         "Depends": "methods, R (>= 3.0.0)",
-        "Suggests": "arrow, blob, callr, covr, DBItest (>= 1.8.2), dbplyr,\ndownlit, dplyr, glue, hms, knitr, magrittr, nanoarrow (>=\n0.3.0.1), otel, otelsdk, RMariaDB, rmarkdown, rprojroot,\nRSQLite (>= 1.1-2), testthat (>= 3.0.0), vctrs, xml2",
-        "VignetteBuilder": "knitr",
+        "Suggests": "arrow, blob, callr, covr, DBItest (>= 1.9.0), dbplyr,\ndownlit, dplyr, glue, hms, knitr, magrittr, nanoarrow (>=\n0.3.0.1), otel, otelsdk, RMariaDB, rmarkdown, rprojroot,\nRSQLite (>= 1.1-2), testthat (>= 3.0.0), vctrs, xml2",
+        "VignetteBuilder": "knitr, rmarkdown",
         "Config/autostyle/scope": "line_breaks",
         "Config/autostyle/strict": "false",
+        "Config/comment/gha/extra-packages": "arrow ships no aarch64 Windows\nbinary and its configure script downloads the x86_64 libarrow,\nwhich the aarch64 linker cannot use, so the source build fails\non the windows-11-arm entry of the matrix and took the whole\nentry down with it. The parameter demotes that build failure to\na missing optional dependency, which is what the package is:\nevery test guards with skip_if_not_installed(), and the arrow\nvignette sets knitr's error = TRUE outside pkgdown. Every other\nrunner installs the binary as before -- the parameter only\ntakes effect when a build actually fails. Drop it once arrow\nbuilds on aarch64 Windows.",
+        "Config/gha/extra-packages": "arrow=?ignore-build-errors",
         "Config/Needs/check": "r-dbi/DBItest",
         "Config/Needs/website": "r-dbi/DBItest, r-dbi/dbitemplate, adbi,\nAzureKusto, bigrquery, DatabaseConnector, dittodb, duckdb,\nimplyr, lazysf, odbc, pool, RAthena, IMSMWU/RClickhouse, RH2,\nRJDBC, RMariaDB, RMySQL, RPostgres, RPostgreSQL, RPresto,\nRSQLite, sergeant, sparklyr, withr",
+        "Config/roxygen2/version": "8.1.1.9000",
         "Config/testthat/edition": "3",
         "Encoding": "UTF-8",
-        "RoxygenNote": "7.3.3.9000",
         "NeedsCompilation": "no",
-        "Packaged": "2026-02-24 17:22:33 UTC; kirill",
+        "Packaged": "2026-11-29 20:50:03 UTC; runner",
         "Author": "R Special Interest Group on Databases (R-SIG-DB) [aut],\n  Hadley Wickham [aut],\n  Kirill Müller [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-1416-3412>),\n  R Consortium [fnd]",
         "Maintainer": "Kirill Müller <kirill@cynkra.com>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-02-25 06:31:27 UTC",
-        "Built": "R 4.6.0; ; 2026-08-12 20:24:37 UTC; unix"
+        "Date/Publication": "2026-11-30 16:40:24 UTC",
+        "Built": "R 4.6.0; ; 2026-12-01 16:19:04 UTC; unix"
       }
     },
     "DT": {
@@ -694,26 +696,26 @@
       "description": {
         "Package": "conflicted",
         "Title": "An Alternative Conflict Resolution Strategy",
-        "Version": "1.2.0",
-        "Authors@R": "c(\n    person(\"Hadley\", \"Wickham\", , \"hadley@rstudio.com\", role = c(\"aut\", \"cre\")),\n    person(\"RStudio\", role = c(\"cph\", \"fnd\"))\n  )",
+        "Version": "1.2.1",
+        "Authors@R": "c(\n    person(\"Hadley\", \"Wickham\", , \"hadley@posit.co\", role = c(\"aut\", \"cre\")),\n    person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\"))\n  )",
         "Description": "R's default conflict management system gives the most\n    recently loaded package precedence. This can make it hard to detect\n    conflicts, particularly when they arise because a package update\n    creates ambiguity that did not previously exist. 'conflicted' takes a\n    different approach, making every conflict an error and forcing you to\n    choose which function to use.",
         "License": "MIT + file LICENSE",
         "URL": "https://conflicted.r-lib.org/, https://github.com/r-lib/conflicted",
         "BugReports": "https://github.com/r-lib/conflicted/issues",
-        "Depends": "R (>= 3.2)",
+        "Depends": "R (>= 3.6)",
         "Imports": "cli (>= 3.4.0), memoise, rlang (>= 1.0.0)",
         "Suggests": "callr, covr, dplyr, Matrix, methods, pkgload, testthat (>=\n3.0.0), withr",
         "Config/Needs/website": "tidyverse/tidytemplate",
+        "Config/roxygen2/version": "8.1.1",
         "Config/testthat/edition": "3",
         "Encoding": "UTF-8",
-        "RoxygenNote": "7.2.3",
         "NeedsCompilation": "no",
-        "Packaged": "2023-01-31 19:50:23 UTC; hadleywickham",
-        "Author": "Hadley Wickham [aut, cre],\n  RStudio [cph, fnd]",
-        "Maintainer": "Hadley Wickham <hadley@rstudio.com>",
+        "Packaged": "2026-11-30 19:53:27 UTC; hadleywickham",
+        "Author": "Hadley Wickham [aut, cre],\n  Posit Software, PBC [cph, fnd]",
+        "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "RSPM",
-        "Date/Publication": "2023-02-01 08:20:06 UTC",
-        "Built": "R 4.6.0; ; 2026-08-12 20:25:39 UTC; unix"
+        "Date/Publication": "2026-12-01 06:00:19 UTC",
+        "Built": "R 4.6.0; ; 2026-12-02 03:46:59 UTC; unix"
       }
     },
     "cpp11": {
@@ -1032,10 +1034,10 @@
         "GithubRef": "v0.130.0",
         "GithubSHA1": "fb97b2e98fddeee8c3b3b1dd4ad3324d0f50955c",
         "NeedsCompilation": "no",
-        "Packaged": "2026-12-01 06:19:05 UTC; mikebostick",
+        "Packaged": "2026-12-02 15:22:57 UTC; runner",
         "Author": "Mike Bostick [aut, cre]",
         "Maintainer": "Mike Bostick <michael.bostick@montana.edu>",
-        "Built": "R 4.6.2; ; 2026-12-01 06:19:07 UTC; unix"
+        "Built": "R 4.6.2; ; 2026-12-02 15:23:00 UTC; unix"
       }
     },
     "evaluate": {
@@ -3838,25 +3840,23 @@
         "Package": "xfun",
         "Type": "Package",
         "Title": "Supporting Functions for Packages Maintained by 'Yihui Xie'",
-        "Version": "0.62",
+        "Version": "0.63",
         "Authors@R": "c(\n  person(\"Yihui\", \"Xie\", role = c(\"aut\", \"cre\", \"cph\"), email = \"xie@yihui.name\", comment = c(ORCID = \"0000-0003-0645-5666\", URL = \"https://yihui.org\")),\n  person(\"Wush\", \"Wu\", role = \"ctb\"),\n  person(\"Daijiang\", \"Li\", role = \"ctb\"),\n  person(\"Xianying\", \"Tan\", role = \"ctb\"),\n  person(\"Salim\", \"Brüggemann\", role = \"ctb\", email = \"salim-b@pm.me\", comment = c(ORCID = \"0000-0002-5329-5987\")),\n  person(\"Christophe\", \"Dervieux\", role = \"ctb\"),\n  person()\n  )",
         "Description": "Miscellaneous functions commonly used in other packages maintained by 'Yihui Xie'.",
         "Depends": "R (>= 3.2.0)",
-        "Imports": "grDevices, stats, tools",
-        "Suggests": "testit, parallel, codetools, methods, rstudioapi, tinytex (>=\n0.30), mime, litedown (>= 0.6), knitr (>= 1.50), remotes, pak,\ncurl, xml2, jsonlite, magick, yaml, data.table, qs2",
+        "Suggests": "testit (>= 1.3), parallel, codetools, methods, rstudioapi,\ntinytex (>= 0.30), mime, litedown (>= 0.6), knitr (>= 1.50),\nremotes, pak, curl, xml2, jsonlite, magick, yaml, data.table,\nqs2",
         "License": "MIT + file LICENSE",
         "URL": "https://github.com/yihui/xfun",
         "BugReports": "https://github.com/yihui/xfun/issues",
         "Encoding": "UTF-8",
-        "VignetteBuilder": "litedown",
         "Config/roxygen2/version": "8.1.1",
         "NeedsCompilation": "yes",
-        "Packaged": "2026-10-16 01:24:19 UTC; yihui",
+        "Packaged": "2026-11-30 03:56:56 UTC; yihui",
         "Author": "Yihui Xie [aut, cre, cph] (ORCID:\n    <https://orcid.org/0000-0003-0645-5666>, URL: https://yihui.org),\n  Wush Wu [ctb],\n  Daijiang Li [ctb],\n  Xianying Tan [ctb],\n  Salim Brüggemann [ctb] (ORCID: <https://orcid.org/0000-0002-5329-5987>),\n  Christophe Dervieux [ctb]",
         "Maintainer": "Yihui Xie <xie@yihui.name>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-10-16 03:30:02 UTC",
-        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-10-17 04:55:20 UTC; unix"
+        "Date/Publication": "2026-11-30 04:50:02 UTC",
+        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-01 16:19:34 UTC; unix"
       }
     },
     "xml2": {
@@ -3947,79 +3947,85 @@
   },
   "files": {
     "allnow_he.csv": {
-      "checksum": "16659d16cee770691b3fafaeffa04335"
+      "checksum": "4836f14a3947a4cac933d62efd7b4f47"
     },
     "allnow.csv": {
-      "checksum": "5f236662c8406fefcfda83118af6021f"
+      "checksum": "adb810ea1ddbf4198ab5da6bf638e926"
     },
     "allsum_he.csv": {
-      "checksum": "8e8d47f3228f2a0def82681a70f84c97"
+      "checksum": "a9d95456ed8a99bb7d15b9bdfd2cd379"
     },
     "allsum.csv": {
-      "checksum": "e98ee300c3e8ac519a0ba9c68cd3e1df"
+      "checksum": "525207f3019588371396570d8122b933"
     },
     "app.R": {
       "checksum": "92a9bf5a4cd4afe92207560046604a09"
     },
     "combinedclean.csv": {
-      "checksum": "03e00bd75e9f66cd5d88010e02700845"
+      "checksum": "a2f70e742b0a4ef4cc57701c523a65b0"
     },
     "data_dictionary.csv": {
-      "checksum": "17f39bb12c268c6275ee7943aea4f00c"
+      "checksum": "0eadfacf52073b49889139b37caeb96a"
     },
     "district_towns.csv": {
       "checksum": "4c3e42367b0d2eec257546168e3cfeb2"
     },
     "facultydata.csv": {
-      "checksum": "890800bcd2d6fa833bd6baf8249c4a76"
+      "checksum": "94028fcc97faa4b96b7ab1a6fd9c27d5"
     },
     "he_institution_weekly_totals.csv": {
-      "checksum": "0dab4c849a9f284b6ad221455df385bb"
+      "checksum": "1c4a60157cc58a8de4121139ac83cea1"
     },
     "he_job_duration_spells.csv": {
-      "checksum": "174e1f6ccd91cfd6d0d77536b1efe0b6"
+      "checksum": "c898df6c00449711bcdca8307c6bbd03"
     },
     "he_jobtype_weekly_totals.csv": {
-      "checksum": "80d0d0e8859e1c70490b132f696e8e2a"
+      "checksum": "601ce8417adf792d65820bd1b803ea31"
+    },
+    "he_recent_postings.csv": {
+      "checksum": "5d320b875e396a1e8db4eb71da3ca51c"
     },
     "hedata.xlsx": {
-      "checksum": "89364e85411bc38bbe6991a820047181"
+      "checksum": "96ae7b8a6355d80311f2eb98a70c452e"
     },
     "ipeds_staff_salaries.csv": {
       "checksum": "b5a8e82b453c6862ca3cea904094a171"
     },
     "job_duration_spells.csv": {
-      "checksum": "01e7e80edb93249d117422edc568534d"
+      "checksum": "af3ccbe3e13264da1c7083fdd94899fe"
     },
     "k12_district_weekly_totals.csv": {
-      "checksum": "61561e1c49b7c4b492d907112276800c"
+      "checksum": "e8277fabb45d04b91a1cd182858bfb9d"
     },
     "k12_jobtype_weekly_totals.csv": {
-      "checksum": "4bd856f9c8a1891118afc4b11b601fa9"
+      "checksum": "ce73226c5910dd040cb018c62eb938a6"
+    },
+    "k12_recent_postings.csv": {
+      "checksum": "bd77624bd5ab878d45518e6549e59014"
     },
     "k12_salary_history.csv": {
       "checksum": "9e49d9d39ad05d745044d4a2cbea6e9b"
     },
     "k12jobanalysis.csv": {
-      "checksum": "23137c8eb90dfff6c097b0153b0d1f9c"
+      "checksum": "2ee159ab99de1d7212aa3e4444c05e64"
     },
     "oews_role_wages.csv": {
       "checksum": "e76d522f393eef5f4b3d04f6b08c35da"
     },
     "posting_first_seen.csv": {
-      "checksum": "82535e15d1225f69df0e7de0947de55c"
+      "checksum": "57d257b47fe229bc92b52d7613509b72"
     },
     "qcew_county_school_pay.csv": {
       "checksum": "878f496a43d7d58b3cad681aa38ea910"
     },
     "salarymap.csv": {
-      "checksum": "b3869419f2ea67223e5060b257364fc3"
+      "checksum": "a06d61cb6a8fde6a5b93221d3a886afc"
     },
     "salarymap2.csv": {
-      "checksum": "2991fda22fcc4e916323a110ecdce53e"
+      "checksum": "6cfcb25141d91a1b1f5972dd705449aa"
     },
     "source_retrieved_dates.csv": {
-      "checksum": "b63a85ac40ebdcba32fd876c8d21c415"
+      "checksum": "8dad148d53dc37b2c224193902e4a0da"
     },
     "uw_salary_book.csv": {
       "checksum": "56027ba3824b3367afc2b83495196c86"
