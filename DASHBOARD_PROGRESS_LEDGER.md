@@ -1418,6 +1418,18 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Pin edjobs 0.156.0 with app.R reading edjobs's shared constants (0.155.0) and `read_dashboard_tables()` (0.156.0)
+  (branch `app-read-dashboard-tables`; package review step 7, slices 1 + 2a). Two tests read the moved constants with
+  `env$NAME`, which no longer sees them; they now use `get(NAME, envir = env)` (same fix in MT). Committed data
+  reclassified with 0.156.0's classifier (`scripts/reclassify_committed_data.R --skip-guard --edjobs <v0.156.0
+  checkout>`): 0.151.0's rules move 7 UW titles (personal trainers and donor relations to Professional, a golf-course
+  bartender to Culinary, an intern to Student Positions, clinical support staff to Support Services), so
+  `he_jobtype_weekly_totals.csv` (Staff -29, Professional +17, Culinary +12, Other -8, Student +6, Support +2; total
+  unchanged), Gillette's not-marked counts for 6 weeks of 2025 and the HE spells change; teacher and faculty histories
+  unchanged. Rehearsed 2026-12-03 (`claude-notes/logs/2026-12-03_rehearsal-wy-pin-0.156.0.log`): every step passed
+  but the pre-run suite's spells-bucket check (the committed data before this reclassification); rebuild parity 9/11,
+  the two HE totals above; post-run suite 1,515 passed, 0 failed. Repo suite after the reclassification: 1,515
+  passed, 0 failed.
 - [x] Pin edjobs 0.130.0 (branch `edjobs-0.130.0`; `bostickmike/edjobs#134`, `#135`, `#136`, `v0.130.0`): 0.128.0-0.129.0
   are Utah/new-state changes that leave WY alone (`refresh_data_coverage(key=)` defaults to `District`; the new-state
   skips need missing files, and WY has them all); 0.130.0 moves the auto-fix step after the push and raises the job
