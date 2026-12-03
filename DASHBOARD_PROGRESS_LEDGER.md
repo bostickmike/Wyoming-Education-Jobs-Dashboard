@@ -1418,6 +1418,12 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Pin edjobs 0.160.0 (2026-12-03; `bostickmike/edjobs#162`): `refresh_data_coverage()` gives a board whose latest
+  attempt that day got HTTP 403 in `scrape_log.csv` the tier `BLOCKED_COVERAGE` ("Board blocked automated requests in
+  the latest update") in place of its usual one, badged in map popups and the Districts table, and back on its own
+  when the board answers again (built for Montana's Finalsite boards behind a Cloudflare challenge on 12-03; no
+  Wyoming board got a 403 in its last run). `blocked_boards_note()` can name them on the Home tab if one ever does; not
+  wired here yet. Manifest pinned by hand. Suite with v0.160.0 and `NOT_CRAN=true`: 1,515 passed, 0 failed.
 - [x] Pin edjobs 0.159.0: app.R takes the page frame and header CSS/JS (`dashboard_page()`), the data-sources footer
   (`sources_footer()`), `county_choices()` and the map rows (`k12_map_rows()` with the WSBA/WDE/superintendent pay
   columns, `he_map_rows(columns = "Salary_Note", share_rate_by_salary_note = TRUE)` for the pooled Sheridan/Gillette
