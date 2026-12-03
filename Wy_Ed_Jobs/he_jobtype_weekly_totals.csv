@@ -207,9 +207,9 @@
 "Instructor/Teacher/Faculty","2024-11-01",81,81
 "Adjunct/Part-Time Faculty","2024-11-01",60,0
 "Temporary Position","2024-11-01",55,0
-"Professional","2024-11-01",31,30
+"Professional","2024-11-01",32,31
 "Maintenance & Service","2024-11-01",19,18
-"Staff","2024-11-01",15,13
+"Staff","2024-11-01",14,12
 "Management","2024-11-01",11,11
 "Support Services","2024-11-01",11,10
 "Research & Science","2024-11-01",9,9
@@ -224,9 +224,9 @@
 "Student Positions","2024-11-08",72,0
 "Adjunct/Part-Time Faculty","2024-11-08",59,0
 "Temporary Position","2024-11-08",54,0
-"Professional","2024-11-08",36,35
+"Professional","2024-11-08",37,36
 "Maintenance & Service","2024-11-08",17,16
-"Staff","2024-11-08",16,13
+"Staff","2024-11-08",15,12
 "Management","2024-11-08",11,11
 "Support Services","2024-11-08",11,9
 "Technical","2024-11-08",10,10
@@ -241,9 +241,9 @@
 "Student Positions","2024-11-15",75,0
 "Adjunct/Part-Time Faculty","2024-11-15",60,0
 "Temporary Position","2024-11-15",53,0
-"Professional","2024-11-15",38,37
+"Professional","2024-11-15",39,38
 "Maintenance & Service","2024-11-15",21,20
-"Staff","2024-11-15",13,9
+"Staff","2024-11-15",12,8
 "Advising and Student Services","2024-11-15",12,11
 "Management","2024-11-15",12,12
 "Support Services","2024-11-15",11,9
@@ -258,9 +258,9 @@
 "Student Positions","2024-11-22",77,0
 "Adjunct/Part-Time Faculty","2024-11-22",61,0
 "Temporary Position","2024-11-22",51,0
-"Professional","2024-11-22",34,33
+"Professional","2024-11-22",35,34
 "Maintenance & Service","2024-11-22",19,18
-"Staff","2024-11-22",15,12
+"Staff","2024-11-22",14,11
 "Advising and Student Services","2024-11-22",13,12
 "Management","2024-11-22",13,13
 "Support Services","2024-11-22",11,9
@@ -275,11 +275,11 @@
 "Student Positions","2024-11-29",74,0
 "Adjunct/Part-Time Faculty","2024-11-29",61,0
 "Temporary Position","2024-11-29",50,0
-"Professional","2024-11-29",32,31
+"Professional","2024-11-29",33,32
 "Maintenance & Service","2024-11-29",19,18
 "Management","2024-11-29",15,15
 "Advising and Student Services","2024-11-29",14,13
-"Staff","2024-11-29",14,11
+"Staff","2024-11-29",13,10
 "Support Services","2024-11-29",12,10
 "Research & Science","2024-11-29",9,9
 "Culinary","2024-11-29",8,8
@@ -581,8 +581,8 @@
 "Adjunct/Part-Time Faculty","2025-04-04",64,0
 "Student Positions","2025-04-04",44,0
 "Maintenance & Service","2025-04-04",27,21
-"Staff","2025-04-04",23,21
-"Professional","2025-04-04",22,20
+"Staff","2025-04-04",22,20
+"Professional","2025-04-04",23,21
 "Support Services","2025-04-04",22,17
 "Research & Science","2025-04-04",20,20
 "Temporary Position","2025-04-04",20,0
@@ -598,9 +598,9 @@
 "Adjunct/Part-Time Faculty","2025-04-11",65,0
 "Student Positions","2025-04-11",53,0
 "Maintenance & Service","2025-04-11",29,22
-"Staff","2025-04-11",26,21
+"Staff","2025-04-11",25,20
 "Support Services","2025-04-11",24,17
-"Professional","2025-04-11",21,19
+"Professional","2025-04-11",22,20
 "Research & Science","2025-04-11",20,20
 "Temporary Position","2025-04-11",20,0
 "Advising and Student Services","2025-04-11",15,11
@@ -615,14 +615,14 @@
 "Adjunct/Part-Time Faculty","2025-04-18",62,0
 "Student Positions","2025-04-18",58,0
 "Maintenance & Service","2025-04-18",29,21
-"Staff","2025-04-18",27,22
+"Staff","2025-04-18",25,20
 "Support Services","2025-04-18",25,17
-"Professional","2025-04-18",22,20
+"Professional","2025-04-18",23,21
 "Temporary Position","2025-04-18",21,0
 "Research & Science","2025-04-18",18,18
 "Advising and Student Services","2025-04-18",16,12
 "Coaching or Athletics","2025-04-18",11,10
-"Culinary","2025-04-18",11,10
+"Culinary","2025-04-18",12,11
 "Management","2025-04-18",11,11
 "Healthcare","2025-04-18",10,10
 "Technical","2025-04-18",7,6
@@ -633,13 +633,13 @@
 "Student Positions","2025-04-25",58,0
 "Maintenance & Service","2025-04-25",30,22
 "Support Services","2025-04-25",26,17
-"Staff","2025-04-25",25,20
-"Professional","2025-04-25",22,20
+"Staff","2025-04-25",23,18
+"Professional","2025-04-25",23,21
 "Temporary Position","2025-04-25",21,0
 "Research & Science","2025-04-25",17,17
 "Advising and Student Services","2025-04-25",16,12
 "Coaching or Athletics","2025-04-25",12,11
-"Culinary","2025-04-25",12,11
+"Culinary","2025-04-25",13,12
 "Healthcare","2025-04-25",11,11
 "Management","2025-04-25",11,11
 "Technical","2025-04-25",8,7
@@ -651,12 +651,12 @@
 "Maintenance & Service","2025-05-02",28,20
 "Support Services","2025-05-02",26,16
 "Temporary Position","2025-05-02",26,0
-"Staff","2025-05-02",25,20
-"Professional","2025-05-02",22,20
+"Staff","2025-05-02",23,18
+"Professional","2025-05-02",23,21
 "Advising and Student Services","2025-05-02",18,12
 "Research & Science","2025-05-02",17,17
 "Coaching or Athletics","2025-05-02",16,15
-"Culinary","2025-05-02",12,11
+"Culinary","2025-05-02",13,12
 "Healthcare","2025-05-02",12,12
 "Management","2025-05-02",10,10
 "Technical","2025-05-02",7,6
@@ -667,13 +667,13 @@
 "Student Positions","2025-05-09",57,0
 "Maintenance & Service","2025-05-09",28,20
 "Support Services","2025-05-09",27,15
-"Staff","2025-05-09",26,21
+"Staff","2025-05-09",25,20
 "Temporary Position","2025-05-09",25,0
 "Professional","2025-05-09",21,19
 "Advising and Student Services","2025-05-09",18,13
 "Research & Science","2025-05-09",17,17
 "Coaching or Athletics","2025-05-09",14,13
-"Culinary","2025-05-09",13,12
+"Culinary","2025-05-09",14,13
 "Healthcare","2025-05-09",11,11
 "Management","2025-05-09",7,7
 "Technical","2025-05-09",6,5
@@ -684,12 +684,12 @@
 "Student Positions","2025-05-16",57,0
 "Maintenance & Service","2025-05-16",28,21
 "Support Services","2025-05-16",27,16
-"Staff","2025-05-16",26,20
+"Staff","2025-05-16",25,19
 "Professional","2025-05-16",25,23
 "Temporary Position","2025-05-16",22,0
 "Advising and Student Services","2025-05-16",17,12
 "Research & Science","2025-05-16",16,16
-"Culinary","2025-05-16",15,13
+"Culinary","2025-05-16",16,14
 "Coaching or Athletics","2025-05-16",14,13
 "Management","2025-05-16",11,11
 "Healthcare","2025-05-16",10,10
@@ -701,13 +701,13 @@
 "Student Positions","2025-05-23",58,0
 "Professional","2025-05-23",30,26
 "Support Services","2025-05-23",28,16
-"Staff","2025-05-23",27,22
+"Staff","2025-05-23",26,21
 "Maintenance & Service","2025-05-23",24,15
 "Research & Science","2025-05-23",20,20
 "Temporary Position","2025-05-23",20,0
 "Advising and Student Services","2025-05-23",17,12
 "Coaching or Athletics","2025-05-23",14,13
-"Culinary","2025-05-23",13,11
+"Culinary","2025-05-23",14,12
 "Management","2025-05-23",11,11
 "Healthcare","2025-05-23",9,9
 "Technical","2025-05-23",6,5
@@ -715,32 +715,31 @@
 "Accounting/Finance","2025-05-23",2,2
 "Adjunct/Part-Time Faculty","2025-05-30",89,0
 "Instructor/Teacher/Faculty","2025-05-30",64,60
-"Student Positions","2025-05-30",56,0
+"Student Positions","2025-05-30",57,0
 "Professional","2025-05-30",33,29
 "Support Services","2025-05-30",30,17
-"Staff","2025-05-30",28,23
+"Staff","2025-05-30",27,22
 "Maintenance & Service","2025-05-30",24,15
 "Temporary Position","2025-05-30",20,0
 "Research & Science","2025-05-30",19,19
 "Advising and Student Services","2025-05-30",15,10
 "Coaching or Athletics","2025-05-30",15,14
-"Culinary","2025-05-30",15,13
+"Culinary","2025-05-30",16,14
 "Management","2025-05-30",11,11
 "Healthcare","2025-05-30",8,8
 "Technical","2025-05-30",5,5
 "Accounting/Finance","2025-05-30",3,3
 "Administration","2025-05-30",2,2
-"Other","2025-05-30",1,1
 "Adjunct/Part-Time Faculty","2025-06-06",94,0
 "Instructor/Teacher/Faculty","2025-06-06",61,57
-"Student Positions","2025-06-06",53,0
+"Student Positions","2025-06-06",54,0
 "Support Services","2025-06-06",31,19
 "Professional","2025-06-06",30,27
 "Maintenance & Service","2025-06-06",26,20
-"Staff","2025-06-06",25,21
+"Staff","2025-06-06",24,20
 "Temporary Position","2025-06-06",19,0
 "Coaching or Athletics","2025-06-06",17,16
-"Culinary","2025-06-06",17,15
+"Culinary","2025-06-06",18,16
 "Research & Science","2025-06-06",15,15
 "Advising and Student Services","2025-06-06",13,8
 "Management","2025-06-06",12,12
@@ -748,17 +747,16 @@
 "Technical","2025-06-06",6,6
 "Accounting/Finance","2025-06-06",4,4
 "Administration","2025-06-06",4,4
-"Other","2025-06-06",1,1
 "Adjunct/Part-Time Faculty","2025-06-13",93,0
 "Instructor/Teacher/Faculty","2025-06-13",57,53
-"Student Positions","2025-06-13",53,0
+"Student Positions","2025-06-13",54,0
 "Support Services","2025-06-13",31,19
 "Professional","2025-06-13",27,25
 "Maintenance & Service","2025-06-13",26,21
-"Staff","2025-06-13",24,20
+"Staff","2025-06-13",23,19
 "Coaching or Athletics","2025-06-13",23,22
 "Temporary Position","2025-06-13",19,0
-"Culinary","2025-06-13",16,14
+"Culinary","2025-06-13",17,15
 "Advising and Student Services","2025-06-13",13,8
 "Research & Science","2025-06-13",13,13
 "Management","2025-06-13",11,11
@@ -766,17 +764,16 @@
 "Technical","2025-06-13",6,6
 "Administration","2025-06-13",5,5
 "Accounting/Finance","2025-06-13",4,4
-"Other","2025-06-13",1,1
 "Adjunct/Part-Time Faculty","2025-06-20",92,0
 "Instructor/Teacher/Faculty","2025-06-20",60,56
-"Student Positions","2025-06-20",52,0
+"Student Positions","2025-06-20",53,0
 "Professional","2025-06-20",30,27
 "Support Services","2025-06-20",30,18
 "Maintenance & Service","2025-06-20",26,20
-"Staff","2025-06-20",23,19
+"Staff","2025-06-20",22,18
 "Coaching or Athletics","2025-06-20",22,21
 "Temporary Position","2025-06-20",21,0
-"Culinary","2025-06-20",18,16
+"Culinary","2025-06-20",19,17
 "Advising and Student Services","2025-06-20",15,10
 "Management","2025-06-20",14,14
 "Research & Science","2025-06-20",12,12
@@ -784,17 +781,16 @@
 "Healthcare","2025-06-20",6,6
 "Administration","2025-06-20",5,5
 "Accounting/Finance","2025-06-20",3,3
-"Other","2025-06-20",1,1
 "Adjunct/Part-Time Faculty","2025-06-27",95,0
 "Instructor/Teacher/Faculty","2025-06-27",56,53
-"Student Positions","2025-06-27",53,0
+"Student Positions","2025-06-27",54,0
 "Support Services","2025-06-27",29,18
 "Professional","2025-06-27",26,24
 "Maintenance & Service","2025-06-27",25,19
-"Staff","2025-06-27",24,20
+"Staff","2025-06-27",23,19
 "Coaching or Athletics","2025-06-27",23,22
 "Temporary Position","2025-06-27",19,0
-"Culinary","2025-06-27",18,16
+"Culinary","2025-06-27",19,17
 "Advising and Student Services","2025-06-27",14,10
 "Management","2025-06-27",11,11
 "Research & Science","2025-06-27",11,11
@@ -802,16 +798,15 @@
 "Technical","2025-06-27",5,5
 "Administration","2025-06-27",4,4
 "Accounting/Finance","2025-06-27",3,3
-"Other","2025-06-27",1,1
 "Adjunct/Part-Time Faculty","2025-07-04",95,0
-"Student Positions","2025-07-04",79,0
+"Student Positions","2025-07-04",80,0
 "Instructor/Teacher/Faculty","2025-07-04",56,53
 "Professional","2025-07-04",30,28
 "Support Services","2025-07-04",30,19
-"Staff","2025-07-04",25,20
+"Staff","2025-07-04",24,19
 "Maintenance & Service","2025-07-04",23,19
 "Coaching or Athletics","2025-07-04",20,19
-"Culinary","2025-07-04",18,16
+"Culinary","2025-07-04",19,17
 "Temporary Position","2025-07-04",18,0
 "Management","2025-07-04",14,14
 "Advising and Student Services","2025-07-04",13,9
@@ -820,7 +815,6 @@
 "Administration","2025-07-04",4,4
 "Technical","2025-07-04",4,4
 "Accounting/Finance","2025-07-04",3,3
-"Other","2025-07-04",1,1
 "Adjunct/Part-Time Faculty","2025-07-11",93,0
 "Student Positions","2025-07-11",87,0
 "Instructor/Teacher/Faculty","2025-07-11",50,48
@@ -841,9 +835,9 @@
 "Adjunct/Part-Time Faculty","2025-07-18",98,0
 "Student Positions","2025-07-18",87,0
 "Instructor/Teacher/Faculty","2025-07-18",47,45
-"Professional","2025-07-18",36,34
+"Professional","2025-07-18",37,35
 "Support Services","2025-07-18",28,17
-"Staff","2025-07-18",26,21
+"Staff","2025-07-18",25,20
 "Maintenance & Service","2025-07-18",25,22
 "Temporary Position","2025-07-18",17,0
 "Coaching or Athletics","2025-07-18",15,14
@@ -858,8 +852,8 @@
 "Student Positions","2025-07-25",101,0
 "Adjunct/Part-Time Faculty","2025-07-25",100,0
 "Instructor/Teacher/Faculty","2025-07-25",49,47
-"Professional","2025-07-25",33,31
-"Staff","2025-07-25",32,27
+"Professional","2025-07-25",34,32
+"Staff","2025-07-25",31,26
 "Maintenance & Service","2025-07-25",30,27
 "Support Services","2025-07-25",28,17
 "Management","2025-07-25",17,17
@@ -876,8 +870,8 @@
 "Adjunct/Part-Time Faculty","2025-08-01",105,0
 "Instructor/Teacher/Faculty","2025-08-01",45,43
 "Maintenance & Service","2025-08-01",34,31
-"Professional","2025-08-01",34,32
-"Staff","2025-08-01",33,29
+"Professional","2025-08-01",35,33
+"Staff","2025-08-01",32,28
 "Support Services","2025-08-01",29,18
 "Management","2025-08-01",16,16
 "Temporary Position","2025-08-01",16,0
@@ -1114,9 +1108,9 @@
 "Student Positions","2025-11-07",84,0
 "Instructor/Teacher/Faculty","2025-11-07",66,65
 "Support Services","2025-11-07",27,16
-"Staff","2025-11-07",26,24
+"Staff","2025-11-07",25,23
 "Maintenance & Service","2025-11-07",24,20
-"Professional","2025-11-07",23,23
+"Professional","2025-11-07",24,24
 "Culinary","2025-11-07",19,14
 "Advising and Student Services","2025-11-07",17,15
 "Research & Science","2025-11-07",15,13
@@ -1131,8 +1125,8 @@
 "Student Positions","2025-11-14",85,0
 "Instructor/Teacher/Faculty","2025-11-14",59,59
 "Support Services","2025-11-14",30,18
-"Staff","2025-11-14",27,25
-"Professional","2025-11-14",23,23
+"Staff","2025-11-14",26,24
+"Professional","2025-11-14",24,24
 "Maintenance & Service","2025-11-14",21,17
 "Culinary","2025-11-14",16,12
 "Research & Science","2025-11-14",15,13
@@ -1147,9 +1141,9 @@
 "Adjunct/Part-Time Faculty","2025-11-21",112,0
 "Student Positions","2025-11-21",85,0
 "Instructor/Teacher/Faculty","2025-11-21",59,59
-"Staff","2025-11-21",29,27
+"Staff","2025-11-21",28,26
 "Support Services","2025-11-21",29,17
-"Professional","2025-11-21",27,27
+"Professional","2025-11-21",28,28
 "Maintenance & Service","2025-11-21",21,17
 "Research & Science","2025-11-21",16,14
 "Advising and Student Services","2025-11-21",12,10
@@ -1164,8 +1158,8 @@
 "Adjunct/Part-Time Faculty","2025-11-28",112,0
 "Student Positions","2025-11-28",85,0
 "Instructor/Teacher/Faculty","2025-11-28",54,54
-"Staff","2025-11-28",30,29
-"Professional","2025-11-28",28,28
+"Staff","2025-11-28",29,28
+"Professional","2025-11-28",29,29
 "Support Services","2025-11-28",28,16
 "Maintenance & Service","2025-11-28",22,18
 "Advising and Student Services","2025-11-28",15,13
@@ -1451,7 +1445,7 @@
 "Adjunct/Part-Time Faculty","2026-03-27",112,0
 "Student Positions","2026-03-27",60,0
 "Instructor/Teacher/Faculty","2026-03-27",59,54
-"Support Services","2026-03-27",29,19
+"Support Services","2026-03-27",30,20
 "Maintenance & Service","2026-03-27",24,19
 "Staff","2026-03-27",24,21
 "Professional","2026-03-27",20,19
@@ -1465,11 +1459,10 @@
 "Technical","2026-03-27",5,5
 "Administration","2026-03-27",4,4
 "Accounting/Finance","2026-03-27",2,2
-"Other","2026-03-27",1,1
 "Adjunct/Part-Time Faculty","2026-04-03",112,0
 "Instructor/Teacher/Faculty","2026-04-03",64,59
 "Student Positions","2026-04-03",60,0
-"Support Services","2026-04-03",29,19
+"Support Services","2026-04-03",30,20
 "Staff","2026-04-03",28,24
 "Maintenance & Service","2026-04-03",26,21
 "Professional","2026-04-03",15,15
@@ -1483,7 +1476,6 @@
 "Administration","2026-04-03",5,5
 "Technical","2026-04-03",5,5
 "Accounting/Finance","2026-04-03",2,2
-"Other","2026-04-03",1,1
 "Adjunct/Part-Time Faculty","2026-04-10",112,0
 "Student Positions","2026-04-10",72,0
 "Instructor/Teacher/Faculty","2026-04-10",62,57
