@@ -13,8 +13,9 @@
 #   frozen_boards.csv          every frozen stretch found (K-12 and HE)
 #   advertised_windows.csv     median days from start to the stated closing
 #                              date, where postings state one (K-12, HE)
-# Research tables only: the dashboard's Listing Duration tabs stay paused
-# (2026-11-05 spells trust audit) until it's decided what they show.
+# and in Wy_Ed_Jobs/: posting_first_seen.csv, and listing_durations_k12.csv /
+# listing_durations_he.csv (the Listing Duration tabs' rows; shown only once
+# app.R's LISTING_DURATIONS_LIVE is TRUE, after the agreed checks pass).
 # Rerunnable from scratch any time.
 
 suppressPackageStartupMessages({ library(dplyr); library(readxl) })
@@ -60,6 +61,13 @@ write.csv(he_spells, "posting_spells_he.csv", row.names = FALSE)
 first_seen <- rbind(first_seen_lookup(panel, spells, "K-12"), first_seen_lookup(he_panel, he_spells, "HE"))
 write.csv(first_seen, file.path("Wy_Ed_Jobs", "posting_first_seen.csv"), row.names = FALSE)
 cat("Wy_Ed_Jobs/posting_first_seen.csv:", nrow(first_seen), "current postings\n")
+# The Listing Duration tabs' rows (edjobs listing_duration_rows(), 0.163.0); app.R shows them only with
+# LISTING_DURATIONS_LIVE = TRUE.
+for (seg in c("k12", "he")) {
+  rows <- listing_duration_rows(if (seg == "k12") spells else he_spells, seg)
+  write.csv(rows, file.path("Wy_Ed_Jobs", paste0("listing_durations_", seg, ".csv")), row.names = FALSE, na = "")
+  cat(paste0("Wy_Ed_Jobs/listing_durations_", seg, ".csv:"), nrow(rows), "postings\n")
+}
 write.csv(he_durations, "posting_durations_he.csv", row.names = FALSE)
 cat("posting_spells_he.csv:", nrow(he_spells), "postings,", sum(he_spells$In_Durations), "in durations,",
     sum(he_spells$Event & he_spells$In_Durations), "endings. Median days listed (all):",
