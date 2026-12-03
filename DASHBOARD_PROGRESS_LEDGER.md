@@ -1418,6 +1418,14 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Pin edjobs 0.159.0: app.R takes the page frame and header CSS/JS (`dashboard_page()`), the data-sources footer
+  (`sources_footer()`), `county_choices()` and the map rows (`k12_map_rows()` with the WSBA/WDE/superintendent pay
+  columns, `he_map_rows(columns = "Salary_Note", share_rate_by_salary_note = TRUE)` for the pooled Sheridan/Gillette
+  rate) from edjobs (`bostickmike/edjobs#161`; app data-loading move, slice 4); app.R drops 269 lines. The server's
+  reactive copies stay: `test-app-reactives.R` reads them. Replay on committed data, old and new app.R in separate
+  processes: every server-data object identical (`combined_map_data` with its columns in the old order); the page,
+  CSS head included, identical (Shiny's random ids aside); shinytest2 parity on every tab: 0 of 33 outputs differ.
+  Suite with v0.159.0: 1,515 passed, 0 failed.
 - [x] Pin edjobs 0.158.0: app.R takes the derived frames (0.157.0, `bostickmike/edjobs#159`: campus placement, salary
   lookup, trend aggregates, map counts, county context, campus dots, map scales, theme) and the state-setting frames
   (0.158.0, `#160`: `he_jobs_table()`, `k12_history_tables()`, `he_campus_map_rows()`, `relative_posted_label()`,
