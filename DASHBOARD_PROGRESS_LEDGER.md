@@ -1418,6 +1418,15 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
     postings. Mike 11-26: skip it (a one-time effect of the fill). Listing durations bridge by title.
 
 **Open work (moved here from claude-notes handoff, 2026-11-03; this list is the source of truth):**
+- [x] Pin edjobs 0.158.0: app.R takes the derived frames (0.157.0, `bostickmike/edjobs#159`: campus placement, salary
+  lookup, trend aggregates, map counts, county context, campus dots, map scales, theme) and the state-setting frames
+  (0.158.0, `#160`: `he_jobs_table()`, `k12_history_tables()`, `he_campus_map_rows()`, `relative_posted_label()`,
+  `first_seen_date()`, `format_he_estimate()`) from edjobs (branch `app-state-frames`; app data-loading move, slices 2b
+  and 3). Replay on committed data, old and new app.R in separate processes: every app object, the 32 server-data
+  objects and the UI (ids masked) identical. `test-first-seen.R` calls edjobs `relative_posted_label()` instead of
+  extracting it from app.R. Rehearsed 2026-12-03 (`claude-notes/logs/2026-12-03_rehearsal-wy-0.158.0.log`): every
+  pipeline step passed, rebuild parity 11/11; the suites' one error was that test, fixed after the copy was taken.
+  Suite with the fix, on the rehearsed data and on the repo: 1,515 passed, 0 failed.
 - [x] Pin edjobs 0.156.0 with app.R reading edjobs's shared constants (0.155.0) and `read_dashboard_tables()` (0.156.0)
   (branch `app-read-dashboard-tables`; package review step 7, slices 1 + 2a). Two tests read the moved constants with
   `env$NAME`, which no longer sees them; they now use `get(NAME, envir = env)` (same fix in MT). Committed data
