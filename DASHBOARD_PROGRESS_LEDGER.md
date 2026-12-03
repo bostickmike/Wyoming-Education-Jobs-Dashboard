@@ -1727,10 +1727,16 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   schema.org's text forms and catches errors per page. Re-rehearsed: every step passed, parity 9/9, suite
   1,379/0 (`claude-notes/2026-11-12_rehearsal-wy-edjobs-0.11.0-fixes.log`); NEOGOV rows Casper 6, CWC 12,
   Gillette 20, LCCC 59. PR checks pass once edjobs v0.11.0 is tagged.
-- [ ] Weston County SD 7 (decision needed): 36 students per teacher on the dashboard. CCD's enrollment grew from
+- [x] Weston County SD 7: 36 students per teacher on the dashboard. CCD's enrollment grew from
   222 (2020) to 859 (2024), almost all at Upton Elementary (96 -> 574 with 7 teachers), no school flagged virtual:
   likely an online or home-based program counted under Upton's schools (found by `tools/reference_audit.R`, 11-09).
   Options: a footnote on its row/popup, hide its students-per-teacher figure, or leave it.
+  Done 2026-12-03 (Mike chose B): edjobs 0.161.0 `k12_map_rows(ratio_notes = )`; app.R names Weston 7, so its
+  students per teacher shows as not shown / "N/A" with the reason in the popup, the compare card and the Districts
+  footnote (enrollment still shown). Cause, sourced: Weston 7 hosts a statewide online K-8 program enrolled through
+  Upton Elementary and Upton Middle (WDE virtual-programs page; Wyoming Public Media 2023-01-03), whose teachers
+  aren't in its CCD FTE (859 / 24 = 35.8; WY median 11.5; Niobrara #1, also a virtual host, reads 12.8). Checked on a
+  booted app copy (`claude-notes/2026-12-03_weston7/`); write-up `claude-notes/2026-12-03_weston7-students-per-teacher.md`.
 - [x] After the 2026-11-13 run writes them: remove `pending`'s salarymap2.csv entries in
   `tests/testthat/test-data-dictionary.R` (Child_Poverty_Basis, Free_Reduced_Lunch_Share, FRL_Schools_Reporting,
   FRL_Year). They were documented before any run wrote them, and the blocking pre-run suite would have stopped that
@@ -1768,7 +1774,8 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   artifacts K-12 241 of 7,680 endings in durations (3.1%; median 26.5 -> 27.5 days with them censored), HE 7 of 2,661
   (0.3%; 59.5 unchanged); widest reading, re-advertised postings included, K-12 750 (9.8%, 31.5 days). Found: a
   re-titled ad (same board + posted date) reads as an ending (209); `relisted_next_run()` keys on the exact title,
-  so punctuation edits escape it (41; MT same); `fix_title_encoding()` misses hex entities (`&#x27;`, both states).
+  so punctuation edits escape it (41; MT same); `fix_title_encoding()` misses hex entities (`&#x27;`, both states). (Checked 2026-12-03: both fixed in edjobs since; `decode_numeric_entities()` reads hex, and
+  `relisted_next_run()` drops punctuation and case from the title.)
   Status 2026-11-26 (`claude-notes/2026-11-26_duration-checks/README.md`): (a) clean since 11-17, the last processing change
   ("split posting spells at gaps", which took WY HE 59.5 -> 52.5 and MT K-12 25.5 -> 29); today's code on older archives
   reproduces the medians committed then, so later moves are data (MT HE 32.5 -> 36.5 on 11-23); ~4 weeks puts (a) at
