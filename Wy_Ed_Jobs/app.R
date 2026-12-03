@@ -460,7 +460,13 @@ DISTRICT_SPEC <- district_spec(
 map_k12 <- k12_map_rows(mapdata2_k12, k12_current_counts, k12_sample_titles, k12_weekly_new, k12_teacher_current_counts,
                         columns = c("Teacher_Base_Salary", "Teacher_Base_Salary_Prior_Year", "Teacher_Avg_Salary",
                                     "Teacher_Avg_Base_Salary", "WDE_Salary_Year", "WDE_Salary_Source",
-                                    "Superintendent_Salary", "Superintendent_Contract_Days"))
+                                    "Superintendent_Salary", "Superintendent_Contract_Days"),
+                        # Weston 7's CCD enrollment counts the statewide online K-8 program enrolled through Upton
+                        # Elementary and Upton Middle (WDE's virtual-programs page), whose teachers aren't in its FTE:
+                        # 859 students over 24 FTE (2024) read 35.8 per teacher against a state median of 11.5.
+                        ratio_notes = c("Weston County School District 7" = paste(
+                          "its enrollment includes a statewide online K-8 program whose teachers aren't in its",
+                          "teacher count")))
 
 # Current counts, sample titles and new-this-week counts per map dot; new-this-week postings are counted on the dot
 # their current posting is on.
