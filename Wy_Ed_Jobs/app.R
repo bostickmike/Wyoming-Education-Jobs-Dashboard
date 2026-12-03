@@ -14,6 +14,10 @@ library(shinycssloaders)
 # version in ../EDJOBS_VERSION (package phase 6, 2026-11-16). The deploy manifest records it as a GitHub package.
 library(edjobs)
 FEEDBACK_REPO_DEFAULT <- "bostickmike/Wyoming-Education-Jobs-Dashboard"
+# Listing Duration tabs: FALSE shows the table only (as since 11-14). TRUE shows the Kaplan-Meier medians, charts and
+# table from listing_durations_*.csv (edjobs 0.163.0). Turn on only after the agreed checks pass (Mike 12-03; ledger,
+# "What the paused Listing Duration tabs show").
+LISTING_DURATIONS_LIVE <- FALSE
 
 #--------------------------------------------------
 # Schema guard -- if a pipeline chunk ever silently drops or renames a
@@ -563,7 +567,7 @@ ui <- dashboard_page(
       "Board ads posted (or closing) before the July 1 that began the previous school year aren't counted, in any week shown ",
       "(each week by its own date), except substitute pools and jobs districts advertise all year (bus drivers, paraprofessionals, ",
       "custodians, food service, coaches).")),
-    k12_spells_panel()
+    k12_spells_panel(durations_live = LISTING_DURATIONS_LIVE)
   ),
 
   # ------------------ Higher Ed ------------------
@@ -577,7 +581,7 @@ ui <- dashboard_page(
       county_note = "the college's county's median income and rent (Census American Community Survey 5-year estimates)."),
     # Higher Ed Trends tab: edjobs's he_trends_panel() (step 7 slice 2b).
     he_trends_panel(henowsum_he, hesum_he),
-    he_spells_panel()
+    he_spells_panel(durations_live = LISTING_DURATIONS_LIVE)
   ),
 
   # ------------------ Data & community ------------------
@@ -654,7 +658,7 @@ server <- function(input, output, session) {
                                     timezone = "America/Denver",
                                     map_view = list(lng = -107.5, lat = 43, zoom = 7), he_page_length = 9,
                                     he_shared_salary_note = "Shared salary & vacancy-rate reporting w/ Sheridan & Gillette",
-                                    district_spec = DISTRICT_SPEC)
+                                    district_spec = DISTRICT_SPEC, durations_live = LISTING_DURATIONS_LIVE)
   k12_not_marked_only <- shared$k12_not_marked_only
   selected_district <- shared$selected_district
   selected_k12_query <- shared$selected_k12_query

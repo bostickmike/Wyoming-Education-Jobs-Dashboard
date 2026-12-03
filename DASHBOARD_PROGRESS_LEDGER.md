@@ -1789,6 +1789,15 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   reproduces the medians committed then, so later moves are data (MT HE 32.5 -> 36.5 on 11-23); ~4 weeks puts (a) at
   ~12-15. (b) preview on the pipeline's panels: endings with any artifact sign MT K-12 8.0%, MT HE 3.2%, WY K-12 6.7%,
   WY HE 0.7% (ceilings; 68% on 11-02); rerun at (a)'s date. (c) done 11-10.
+  Decision (Mike, 2026-12-03, option A): the bar is (a), (b) with endings that show an artifact sign under 10% in every
+  panel, and (c). Built now behind a switch that stays off: edjobs 0.163.0 (`durations_live`; Kaplan-Meier median
+  with its 95% interval, medians by position, share still listed by days since posted, the postings table with standing
+  ads and pools hidden unless asked, Mike's 11-14 ask). app.R's `LISTING_DURATIONS_LIVE <- FALSE`;
+  `scripts/build_posting_spells.R` writes `Wy_Ed_Jobs/listing_durations_{k12,he}.csv`. The app's medians equal
+  `posting_durations_*.csv` on 12-03 data (K-12 26.5, HE 52.5). At ~12-15: rerun (a) and (b), and look at postings
+  still listed for well over a year that aren't flagged standing (12-03: a Fremont #14 Bus Driver posted 2023-09-18,
+  1,171 days, counts in the median); flip the switch only if both pass. Screenshots of the live tabs:
+  `claude-notes/2026-12-03_listing-durations/`.
 - [ ] Classification safeguards (`claude-notes/2026-11-01_classification-safeguards-proposal.md`): 3, 5, 6, 7, 8,
   9, 10, 11, 12, 13 done; 2 measured, no effect, not built; 1 has a small ceiling (Other is 1.6% MT, 0.1% WY), suggest
   parking (`claude-notes/2026-11-08_classifier-items-1-2-measured.md`). Golden set 551 of 551, no known misses (2026-11-09:
