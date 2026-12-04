@@ -1658,9 +1658,10 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   separate address, recommended; (B) an optional field whose address the app emails to Mike privately via a mail
   service (new account and secret; the form then needs a note on how the address is used); (C) the address
   encrypted in the issue (ruled out: clumsy).
-- [ ] **Citations audit follow-ups (2026-11-15; `claude-notes/2026-11-15_citations-audit.md`), decisions for Mike:**
-  BLS asks for the access date (apps don't know it yet); WSBA/WDE pages say "All rights reserved" with no reuse
-  terms. (Esri basemaps: done, replaced 11-15.)
+- [x] **Citations audit follow-ups (2026-11-15; `claude-notes/2026-11-15_citations-audit.md`)**, closed 2026-12-04:
+  both were already settled. BLS access date: built 11-16 (edjobs 0.29.0; every footer line shows "(retrieved
+  YYYY-MM-DD)" from `source_retrieved_dates.csv`; entry above). WSBA/WDE "All rights reserved": Mike chose B on 11-16
+  (keep cited and linked; the WSBA draft asks whether it wants anything changed). Esri basemaps: replaced 11-15.
 - [ ] **R package migration (current focus, Mike 2026-11-10):** shared code moves to `bostickmike/edjobs`, pinned in
   `EDJOBS_VERSION` (plan and status: `claude-notes/2026-11-10_r-package-migration-plan.md`). Phase 0 merged 11-11
   (run expectations; edjobs 0.0.1). Phase 1 merged 11-11 (edjobs v0.2.0: scrape helpers, posting status, coverage
@@ -1802,6 +1803,10 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   9, 10, 11, 12, 13 done; 2 measured, no effect, not built; 1 has a small ceiling (Other is 1.6% MT, 0.1% WY), suggest
   parking (`claude-notes/2026-11-08_classifier-items-1-2-measured.md`). Golden set 551 of 551, no known misses (2026-11-09:
   the 2 file-name titles fixed; "COMMUNICATIONS COORD." was already relabeled in 3389731). Left: 4. ("Activities/Extracurricular" confirmed in the 2026-11-06 data: 7.)
+  **Decided 2026-12-04 (Mike): don't build 4 (LLM second opinion on Other titles); park 1 (board's own category).**
+  Other share then: MT 21 of 1,253 (1.7%, 12-03 run), WY 4 of 729 (0.5%, 12-04), Utah 38 of 1,318 (2.9%, 12-03);
+  MT/WY's are real oddballs (Game Official, Stage Crew, Pool Operator), Utah's include plain rule gaps, fixed by
+  deterministic rules instead (Utah ledger). Revisit 4 only if the per-source Other monitor (6) shows Other growing.
 - [x] WSBA near-duplicates of a board or district-site posting (2026-12-04; edjobs #167 + #168, v0.164.1; Mike: "yes" to
   the narrow rule). After the exact match, `wsba_duplicates_direct()` / `direct_also_on_wsba()` also pair
   (`wsba_near_pairs()`, edjobs `feed_near_duplicate_pairs()` with `dedup_title_key()`): same district, posted within
