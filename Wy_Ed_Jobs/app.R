@@ -77,7 +77,7 @@ combineddata <- read.csv("combinedclean.csv", fileEncoding = "UTF-8")
 # which would flag their absence as a schema problem on the Home tab.
 # The BLS estimate columns (Est_*) are optional the same way.
 for (col in c("Pay_Min", "Pay_Max", "Pay_Unit", "Pay_Text",
-              "Est_Pay", "Est_Pay_Unit", "Est_Occupation", "Est_Area", "Est_Year", "Role_Hint")) {
+              "Est_Pay", "Est_Pay_Unit", "Est_Occupation", "Est_Area", "Est_Year", "Role_Hint", "Archive_Date")) {
   if (!col %in% names(combineddata)) combineddata[[col]] <- NA
 }
 oews_year <- na.omit(combineddata$Est_Year)[1]
@@ -89,9 +89,11 @@ combineddata <- combineddata %>%
          # Home page job-type tables: TRUE unless edjobs classify_work_schedule() marks the posting as a substitute,
          # extra duty, part-time, student or temporary job (the same call as the pipeline's
          # k12_jobtype_weekly_totals.csv, so the counts agree; WY has no role hints, so Role_Hint is NA).
-         .Not_Marked = is.na(classify_work_schedule(title, k12_position = position, role_hint = Role_Hint))) %>%
+         .Not_Marked = is.na(classify_work_schedule(title, k12_position = position, role_hint = Role_Hint)),
+         # "Last seen on its board" (edjobs 0.168.0): the daily presence check's key and the run date.
+         .Link_Key = k12_link_posting_id(url), .Run_Date = Archive_Date) %>%
   select(District, title, position, location, `Posted Pay`, `Typical pay (BLS est.)`, date_posted, url,
-         Posting_ID, Pay_Min, Pay_Max, Pay_Unit, Est_Pay, Est_Pay_Unit, .Not_Marked) %>%
+         Posting_ID, Pay_Min, Pay_Max, Pay_Unit, Est_Pay, Est_Pay_Unit, .Not_Marked, .Link_Key, .Run_Date) %>%
   mutate(District = str_squish(as.character(District))) %>%
   mutate(date_posted = format_posted_or_listed_date(date_posted)) %>%
   mutate(date_posted = fill_first_seen(date_posted, District, title, url, "K-12", lookup = first_seen_table)) %>%
@@ -213,7 +215,7 @@ if (file.exists(wde_staff_file)) {
                                     ifelse(!is.na(Final_Salary), "year", Est_Pay_Unit))$unit
     ) %>%
     select(District, Title, Position, Location, `Posted Pay`, `Typical pay (BLS est.)`, `Teacher Starting Base`,
-           `Role Avg Salary`, `Posted / listed`, Link, Posting_ID, .Pay_Value, .Pay_Unit, .Not_Marked)
+           `Role Avg Salary`, `Posted / listed`, Link, Posting_ID, .Pay_Value, .Pay_Unit, .Not_Marked, .Link_Key, .Run_Date)
 } else {
   combineddata <- combineddata %>%
     left_join(k12_salary_lookup, by = c("District" = "Name")) %>%
@@ -231,7 +233,7 @@ if (file.exists(wde_staff_file)) {
       .Pay_Unit = posting_pay_value(Pay_Min, Pay_Max, Pay_Unit, .fallback_value, .fallback_unit)$unit
     ) %>%
     select(District, Title, Position, Location, `Posted Pay`, `Typical pay (BLS est.)`, `Teacher Starting Base`,
-           `Role Avg Salary`, `Posted / listed`, Link, Posting_ID, .Pay_Value, .Pay_Unit, .Not_Marked)
+           `Role Avg Salary`, `Posted / listed`, Link, Posting_ID, .Pay_Value, .Pay_Unit, .Not_Marked, .Link_Key, .Run_Date)
 }
 
 # Weekly ALL-category posting totals per district/institution (not scoped
@@ -543,7 +545,7 @@ ui <- dashboard_page(
         "Typical pay (BLS est.) fills in where the posting states none: the Bureau of Labor Statistics' ",
         if (!is.na(oews_year)) paste0("May ", oews_year, " ") else "",
         "median pay for that role in the posting's region (hover for the role and area; OEWS, all employers, not just schools), so treat it as a regional estimate, not this job's offer. "),
-        "Teacher Starting Base is the district's published starting base salary for teachers (BA Step 1, Source: WSBA), shown on teaching postings only. Role Avg Salary is the average total compensation the Wyoming Department of Education reports (Source: WDE602) for that job category in that district (e.g. Teacher, Admin, Aide, Bus Driver, Custodial). It is blank where WDE602 has no matching category, such as substitutes and coaches.")),
+        "Teacher Starting Base is the district's published starting base salary for teachers (BA Step 1, Source: WSBA), shown on teaching postings only. Role Avg Salary is the average total compensation the Wyoming Department of Education reports (Source: WDE602) for that job category in that district (e.g. Teacher, Admin, Aide, Bus Driver, Custodial). It is blank where WDE602 has no matching category, such as substitutes and coaches."), last_seen = TRUE),
     # K-12 Districts tab: edjobs's k12_districts_panel() (step 7 slice 2b); this state's text and salary card.
     k12_districts_panel(sort(unique(mapdata2_k12$Name)), c("Laramie County School District 1", "Natrona School District 1"),
       openings_note = "postings in this week's scrape (all job types) and those new since last week. Posting Data says whether the count is complete (the district's own board) or a floor (only the WSBA statewide list).",
@@ -658,7 +660,8 @@ server <- function(input, output, session) {
                                     timezone = "America/Denver",
                                     map_view = list(lng = -107.5, lat = 43, zoom = 7), he_page_length = 9,
                                     he_shared_salary_note = "Shared salary & vacancy-rate reporting w/ Sheridan & Gillette",
-                                    district_spec = DISTRICT_SPEC, durations_live = LISTING_DURATIONS_LIVE)
+                                    district_spec = DISTRICT_SPEC, durations_live = LISTING_DURATIONS_LIVE,
+                                    presence_repo = "bostickmike/Wyoming-Education-Jobs-Dashboard")
   k12_not_marked_only <- shared$k12_not_marked_only
   selected_district <- shared$selected_district
   selected_k12_query <- shared$selected_k12_query
