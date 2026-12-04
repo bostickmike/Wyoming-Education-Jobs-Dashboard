@@ -38,8 +38,13 @@ of it) counts once, also when the two copies word the title differently.
 
 Many districts list the same job on their own board or website and on WSBA's list. The dashboard counts it once,
 from the district: a WSBA posting doesn't count when the district's board or website has a posting with the same
-district, title and posted date, or when WSBA's link names the district posting's job number. That district posting
-is marked `Also_On_Feed`. Until the December 1, 2026 update only the platform boards (AppliTrack, SchoolSpring,
+district, title and posted date, or when WSBA's link names the district posting's job number. Since the December 4,
+2026 change it also doesn't count when it is the district's posting worded a little differently: same district,
+posted within 3 days of each other, one title's words the same as the other's in another order or contained in them
+(for example "K-12 School Guidance Counselor" and "School Guidance Counselor"), the extra words naming no different
+role (such as "Assistant" or "Substitute"), the same role word last in both titles, and only one such match on each
+side. On the December 2, 2026 postings this applied to 2 WSBA postings. That district posting is marked
+`Also_On_Feed`. Until the December 1, 2026 update only the platform boards (AppliTrack, SchoolSpring,
 TedK12, Red Rover) were compared, so one job WSBA also listed from a district website (Laramie Montessori's school
 counselor, November 13-27) counted twice in those weeks. Every other WSBA posting counts: many jobs, especially at districts without a platform board, are
 listed only there. WSBA is an association's list, not a census of vacancies, and a job missing from the dashboard

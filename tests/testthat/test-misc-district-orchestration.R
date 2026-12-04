@@ -335,10 +335,11 @@ test_that("a WSBA row that is a district site's posting is dropped, and the site
   expect_true(all(grepl("^Paylocity", site$Posting_Source)))
   expect_equal(nrow(remove_wsba_direct_duplicates(wsba, site)), 0)
   expect_equal(direct_also_on_wsba(site, wsba), site$title == "School Counselor")
-  # Every other WSBA row that week matches no district-site row.
+  # One other WSBA row that week is a district site's posting worded differently (Park #16's counselor, a near
+  # duplicate since 2026-12-04); the rest match no district-site row.
   w <- wsba_feed_rows(a)
   sites <- a[!w & !grepl("(direct district board)", a$Posting_Source, fixed = TRUE), , drop = FALSE]
-  expect_equal(sum(w) - nrow(remove_wsba_direct_duplicates(a[w, , drop = FALSE], sites)), 1)
+  expect_equal(sum(w) - nrow(remove_wsba_direct_duplicates(a[w, , drop = FALSE], sites)), 2)
   # As the Rmd passes them: the matching columns as text, so a numeric column in one table and text in the other binds.
   direct <- a[grepl("(direct district board)", a$Posting_Source, fixed = TRUE), , drop = FALSE]
   direct$Pay_Min <- suppressWarnings(as.numeric(direct$Pay_Min))
@@ -346,6 +347,27 @@ test_that("a WSBA row that is a district site's posting is dropped, and the site
   expect_equal(names(both), c("title", "date_posted", "District", "url", "posting_id"))
   expect_equal(nrow(both), nrow(direct) + nrow(sites))
   expect_equal(nrow(remove_wsba_direct_duplicates(wsba, wsba_match_rows(direct, site))), 0)
+})
+
+# Near duplicates (edjobs feed_near_duplicate_pairs(), Mike 2026-12-04) on the real 12-02 archive: the WSBA rows the
+# exact rule kept, against the board and district-site rows it didn't pair (Also_On_Feed FALSE), stale rows left out.
+test_that("a WSBA row worded a little differently from the district's posting is a near duplicate (12-02 archive)", {
+  a <- read.csv(here::here("Archivek12_Data", "combined_2026-12-02.csv"), colClasses = "character")
+  live <- a[!is_stale_flagged(a$Stale_Reason), , drop = FALSE]
+  w <- wsba_feed_rows(live)
+  wsba <- live[w, , drop = FALSE]
+  board <- live[!w & live$Also_On_Feed != "TRUE", setdiff(names(live), "Also_On_Feed"), drop = FALSE]
+  near <- wsba_near_pairs(wsba, board)
+  got <- data.frame(District = wsba$District[near$wsba], wsba = wsba$title[near$wsba], board = board$title[near$direct])
+  got <- got[order(got$District), ]
+  expect_equal(got$District, c("Big Horn School District 3", "Park County School District 16"))
+  expect_equal(got$wsba, c("Industrial Arts Teacher", "K-12 School Guidance Counselor"))
+  expect_equal(got$board, c("Industrial Arts Education Teacher", "School Guidance Counselor"))
+  kept <- remove_wsba_direct_duplicates(wsba, wsba_match_rows(board))
+  expect_equal(nrow(wsba) - nrow(kept), 2)
+  expect_equal(sum(direct_also_on_wsba(board, wsba)), 2)
+  # Exactly those two pair (got above has two rows), and both are gone from the kept WSBA rows.
+  expect_false(any(c("Industrial Arts Teacher", "K-12 School Guidance Counselor") %in% kept$title))
 })
 
 # Stale board ads (edjobs flag_stale_board_postings(), 2026-11-24): flag_stale_k12_rows() on the real 11-20 archive.
