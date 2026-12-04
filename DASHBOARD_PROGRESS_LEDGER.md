@@ -1802,10 +1802,26 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   9, 10, 11, 12, 13 done; 2 measured, no effect, not built; 1 has a small ceiling (Other is 1.6% MT, 0.1% WY), suggest
   parking (`claude-notes/2026-11-08_classifier-items-1-2-measured.md`). Golden set 551 of 551, no known misses (2026-11-09:
   the 2 file-name titles fixed; "COMMUNICATIONS COORD." was already relabeled in 3389731). Left: 4. ("Activities/Extracurricular" confirmed in the 2026-11-06 data: 7.)
-- [ ] WSBA vs district-page near-duplicates left (exact key match only, on purpose): Weston #1 "Head Middle School
-  Girls Soccer Coach" / "MS Head Girls Soccer Coach" (word order; a word-order-blind key would merge "Assistant
-  Teacher" with "Teacher Assistant"); Park #16 "K-12 School Guidance Counselor" / "School Guidance Counselor" (subset).
-  Not duplicates: Platte #1's WSBA substitute rows (Glendo and Wheatland).
+- [x] WSBA near-duplicates of a board or district-site posting (2026-12-04; edjobs #167 + #168, v0.164.1; Mike: "yes" to
+  the narrow rule). After the exact match, `wsba_duplicates_direct()` / `direct_also_on_wsba()` also pair
+  (`wsba_near_pairs()`, edjobs `feed_near_duplicate_pairs()` with `dedup_title_key()`): same district, posted within
+  3 days, one title's words the other's in another order or a subset (shorter 2+ words), no role word among the
+  extras, the same last role word ("Teacher Assistant" vs "Assistant Teacher" stays two jobs), one-to-one. The WSBA
+  row is dropped and the district posting gets `Also_On_Feed`. 12-02 archive: Park #16 counselor and Big Horn #3
+  industrial arts teacher (AppliTrack 512), each counted twice before; nothing else pairs. Live on 12-04 (today's
+  sites, `live_compare.R`): WSBA rows kept 51 -> 50 (Park #16; Big Horn #3's board no longer lists job 512, so its
+  WSBA row is the only listing and stays). Replayed on all 128
+  archives (155 pair-runs, read as the same job; Fremont #2 "Maintenance/Transportation/Bus Driver" / "Bus Driver"
+  likely rather than certain); a subset rule without the date and one-to-one conditions paired different jobs
+  (Laramie #1 4th grade DLI vs 4th grade teacher; Sweetwater #1 resource teachers). Going forward only: the archives
+  keep the rows each update kept, as with the exact rule. Measurement: `claude-notes/2026-12-04_wy-near-duplicates/`.
+  METHODS.md "WSBA postings".
+- [ ] Weston #1 "Head Middle School Girls Soccer Coach" (WSBA, posted 2026-03-26) / "MS Head Girls Soccer Coach"
+  (Edlio district site, no posted date) still counts twice on 12-02: the near rule needs both dates. Both rows link the
+  same edl.io file (`.../8bd6/02/23/26/173725-...`), and no other district posting has that link. A same-link rule
+  needs care: Niobrara #1 and Uinta #4 list several postings under one page link that WSBA also uses (11-27, 12-02).
+  Option to measure: pair when the link is shared by exactly one district posting and the titles pass the near rule's
+  word tests (dates not required). Needs Mike's call.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.

@@ -905,11 +905,22 @@ generate_wsba_discrepancy_report <- function(wsba_postings, direct_postings) {
 }
 
 # The other side of wsba_duplicates_direct(): TRUE for each direct posting
-# that a WSBA row duplicates (same district, title and posted date, or a WSBA
-# link naming the posting's own job ID). The WSBA row is dropped and the
+# that a WSBA row duplicates (same district, title and posted date, a WSBA
+# link naming the posting's own job ID, or a near duplicate: wsba_near_pairs()). The WSBA row is dropped and the
 # posting counts once, from the district's board; this flag keeps the fact
 # that WSBA lists it too (Also_On_Feed).
 direct_also_on_wsba <- function(direct_postings, wsba_postings) {
+  if (nrow(direct_postings) == 0) return(logical(0))
+  if (nrow(wsba_postings) == 0) return(rep(FALSE, nrow(direct_postings)))
+  out <- direct_also_on_wsba_exact(direct_postings, wsba_postings)
+  near <- wsba_near_pairs(wsba_postings, direct_postings, direct_exact = out)
+  out[near$direct] <- TRUE
+  out
+}
+
+# The exact part of direct_also_on_wsba(): same district, title and posted date, or a WSBA link naming the posting's
+# own job ID.
+direct_also_on_wsba_exact <- function(direct_postings, wsba_postings) {
   if (nrow(direct_postings) == 0) return(logical(0))
   if (nrow(wsba_postings) == 0) return(rep(FALSE, nrow(direct_postings)))
   wsba_keys <- stats::na.omit(wsba_posting_key(wsba_postings))
@@ -998,6 +1009,7 @@ flag_stale_k12_rows <- function(direct, other, is_wsba, run_date) {
 # Teacher" (posted 2026-03-27) while the board calls it "ASD Special
 # Education Teacher"; 22 of the 63 WSBA rows kept on 2026-11-05 were such
 # duplicates, each counted twice.
+# Then the near duplicates among the rest (wsba_near_pairs(), 2026-12-04).
 wsba_duplicates_direct <- function(wsba_postings, direct_postings,
                                    wsba_keys = wsba_posting_key(wsba_postings),
                                    direct_keys = stats::na.omit(wsba_posting_key(direct_postings))) {
@@ -1007,5 +1019,39 @@ wsba_duplicates_direct <- function(wsba_postings, direct_postings,
     if ("posting_id" %in% names(direct_postings)) k12_source_posting_id(direct_postings$posting_id))))
   wsba_ids <- if ("url" %in% names(wsba_postings)) k12_link_posting_id(wsba_postings$url) else rep(NA_character_, nrow(wsba_postings))
   by_id <- !is.na(wsba_ids) & wsba_ids %in% direct_ids
-  by_key | by_id
+  out <- by_key | by_id
+  if (nrow(direct_postings) == 0 || !any(!out)) return(out)
+  near <- wsba_near_pairs(wsba_postings, direct_postings, wsba_exact = out)
+  out[near$wsba] <- TRUE
+  out
+}
+
+# Near duplicates (edjobs feed_near_duplicate_pairs(); Mike 2026-12-04): a WSBA row the exact rule kept and a direct
+# posting it didn't pair, in the same district, posted within 3 days, one title's words the other's in another order
+# or a subset of them (after dedup_title_key()), no role word among the extra words, one-to-one. On the 2026-12-02
+# archive: Park #16 "K-12 School Guidance Counselor" / "School Guidance Counselor" and Big Horn #3 "Industrial Arts
+# Teacher" / "Industrial Arts Education Teacher" (AppliTrack 512), each counted twice before. Replayed on all 128
+# archives: claude-notes/2026-12-04_wy-near-duplicates/. Returns data.frame(wsba, direct) of row indexes.
+wsba_near_pairs <- function(wsba_postings, direct_postings,
+                            wsba_exact = wsba_duplicates_direct_exact(wsba_postings, direct_postings),
+                            direct_exact = direct_also_on_wsba_exact(direct_postings, wsba_postings)) {
+  w <- which(!wsba_exact)
+  d <- which(!direct_exact)
+  if (!length(w) || !length(d)) return(data.frame(wsba = integer(0), direct = integer(0)))
+  p <- feed_near_duplicate_pairs(
+    canonicalize_wsba_district(wsba_postings$District[w]), wsba_postings$title[w], wsba_postings$date_posted[w],
+    canonicalize_wsba_district(direct_postings$District[d]), direct_postings$title[d], direct_postings$date_posted[d],
+    title_key = dedup_title_key)
+  data.frame(wsba = w[p$feed], direct = d[p$board])
+}
+
+wsba_duplicates_direct_exact <- function(wsba_postings, direct_postings) {
+  wsba_keys <- wsba_posting_key(wsba_postings)
+  direct_keys <- stats::na.omit(wsba_posting_key(direct_postings))
+  by_key <- !is.na(wsba_keys) & wsba_keys %in% direct_keys
+  direct_ids <- stats::na.omit(unique(c(
+    k12_link_posting_id(direct_postings$url),
+    if ("posting_id" %in% names(direct_postings)) k12_source_posting_id(direct_postings$posting_id))))
+  wsba_ids <- if ("url" %in% names(wsba_postings)) k12_link_posting_id(wsba_postings$url) else rep(NA_character_, nrow(wsba_postings))
+  by_key | (!is.na(wsba_ids) & wsba_ids %in% direct_ids)
 }
