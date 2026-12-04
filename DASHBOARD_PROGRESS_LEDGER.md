@@ -1816,12 +1816,16 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   (Laramie #1 4th grade DLI vs 4th grade teacher; Sweetwater #1 resource teachers). Going forward only: the archives
   keep the rows each update kept, as with the exact rule. Measurement: `claude-notes/2026-12-04_wy-near-duplicates/`.
   METHODS.md "WSBA postings".
-- [ ] Weston #1 "Head Middle School Girls Soccer Coach" (WSBA, posted 2026-03-26) / "MS Head Girls Soccer Coach"
-  (Edlio district site, no posted date) still counts twice on 12-02: the near rule needs both dates. Both rows link the
-  same edl.io file (`.../8bd6/02/23/26/173725-...`), and no other district posting has that link. A same-link rule
-  needs care: Niobrara #1 and Uinta #4 list several postings under one page link that WSBA also uses (11-27, 12-02).
-  Option to measure: pair when the link is shared by exactly one district posting and the titles pass the near rule's
-  word tests (dates not required). Needs Mike's call.
+- [x] Weston #1 soccer coach on one link (2026-12-04; edjobs #169, v0.165.0; Mike: "yes"). "Head Middle School
+  Girls Soccer Coach" (WSBA, posted 2026-03-26) and "MS Head Girls Soccer Coach" (Edlio district site, no posted date)
+  link the same edl.io file; the near rule needs both dates. `wsba_near_pairs()` now also runs edjobs
+  `feed_same_link_pairs()` on the rows still unpaired: same district, identical link (not the WSBA page), on no other
+  district posting and no other WSBA row in the district, titles passing the near rule's word tests (dates not used).
+  Measured on the archives from 11-13 (the first whose WSBA rows carry their own links): the Weston pair in all 5
+  runs, nothing else; Niobrara #1 (one page, 5 postings) and Uinta #4 (2) pair nothing. 12-02 archive: 3 WSBA rows
+  dropped (Park #16, Big Horn #3, Weston #1); 12-04 archive (today's update, near rule already applied): kept 37 -> 36.
+  Applies from WY's next update; archives not restated. MT still pins 0.163.1 (nothing there calls it). Measurement:
+  `claude-notes/2026-12-04_weston-same-link/`. METHODS.md "WSBA postings".
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.

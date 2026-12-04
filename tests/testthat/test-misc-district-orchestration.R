@@ -335,11 +335,12 @@ test_that("a WSBA row that is a district site's posting is dropped, and the site
   expect_true(all(grepl("^Paylocity", site$Posting_Source)))
   expect_equal(nrow(remove_wsba_direct_duplicates(wsba, site)), 0)
   expect_equal(direct_also_on_wsba(site, wsba), site$title == "School Counselor")
-  # One other WSBA row that week is a district site's posting worded differently (Park #16's counselor, a near
-  # duplicate since 2026-12-04); the rest match no district-site row.
+  # Two other WSBA rows that week are district sites' postings worded differently (Park #16's counselor, a near
+  # duplicate, and Weston #1's girls soccer coach on the same link, both since 2026-12-04); the rest match no
+  # district-site row.
   w <- wsba_feed_rows(a)
   sites <- a[!w & !grepl("(direct district board)", a$Posting_Source, fixed = TRUE), , drop = FALSE]
-  expect_equal(sum(w) - nrow(remove_wsba_direct_duplicates(a[w, , drop = FALSE], sites)), 2)
+  expect_equal(sum(w) - nrow(remove_wsba_direct_duplicates(a[w, , drop = FALSE], sites)), 3)
   # As the Rmd passes them: the matching columns as text, so a numeric column in one table and text in the other binds.
   direct <- a[grepl("(direct district board)", a$Posting_Source, fixed = TRUE), , drop = FALSE]
   direct$Pay_Min <- suppressWarnings(as.numeric(direct$Pay_Min))
@@ -360,14 +361,17 @@ test_that("a WSBA row worded a little differently from the district's posting is
   near <- wsba_near_pairs(wsba, board)
   got <- data.frame(District = wsba$District[near$wsba], wsba = wsba$title[near$wsba], board = board$title[near$direct])
   got <- got[order(got$District), ]
-  expect_equal(got$District, c("Big Horn School District 3", "Park County School District 16"))
-  expect_equal(got$wsba, c("Industrial Arts Teacher", "K-12 School Guidance Counselor"))
-  expect_equal(got$board, c("Industrial Arts Education Teacher", "School Guidance Counselor"))
+  # The third is the same link (edjobs feed_same_link_pairs(), 2026-12-04): Weston #1's district-site row has no date.
+  expect_equal(got$District, c("Big Horn School District 3", "Park County School District 16", "Weston County School District 1"))
+  expect_equal(got$wsba, c("Industrial Arts Teacher", "K-12 School Guidance Counselor", "Head Middle School Girls Soccer Coach"))
+  expect_equal(got$board, c("Industrial Arts Education Teacher", "School Guidance Counselor", "MS Head Girls Soccer Coach"))
   kept <- remove_wsba_direct_duplicates(wsba, wsba_match_rows(board))
-  expect_equal(nrow(wsba) - nrow(kept), 2)
-  expect_equal(sum(direct_also_on_wsba(board, wsba)), 2)
-  # Exactly those two pair (got above has two rows), and both are gone from the kept WSBA rows.
-  expect_false(any(c("Industrial Arts Teacher", "K-12 School Guidance Counselor") %in% kept$title))
+  expect_equal(nrow(wsba) - nrow(kept), 3)
+  expect_equal(sum(direct_also_on_wsba(board, wsba)), 3)
+  # Exactly those three pair, and all are gone from the kept WSBA rows.
+  expect_false(any(c("Industrial Arts Teacher", "K-12 School Guidance Counselor", "Head Middle School Girls Soccer Coach") %in% kept$title))
+  # The shared job pages pair nothing: Niobrara #1's band teacher and Uinta #4's special education teacher stay.
+  expect_true(all(c("K-12 Band Teacher", "K-12 Special Education Teacher") %in% kept$title))
 })
 
 # Stale board ads (edjobs flag_stale_board_postings(), 2026-11-24): flag_stale_k12_rows() on the real 11-20 archive.

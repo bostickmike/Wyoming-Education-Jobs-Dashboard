@@ -43,8 +43,12 @@ district, title and posted date, or when WSBA's link names the district posting'
 posted within 3 days of each other, one title's words the same as the other's in another order or contained in them
 (for example "K-12 School Guidance Counselor" and "School Guidance Counselor"), the extra words naming no different
 role (such as "Assistant" or "Substitute"), the same role word last in both titles, and only one such match on each
-side. On the December 2, 2026 postings this applied to 2 WSBA postings. That district posting is marked
-`Also_On_Feed`. Until the December 1, 2026 update only the platform boards (AppliTrack, SchoolSpring,
+side. On the December 2, 2026 postings this applied to 2 WSBA postings. Also since December 4, 2026, when a posted
+date is missing: a WSBA posting doesn't count when it links the very page or file of one of the district's postings,
+no other posting of that district or WSBA row links the same page, and the titles pass the same word tests (for
+example Weston County School District #1's "Head Middle School Girls Soccer Coach" on WSBA and "MS Head Girls Soccer
+Coach" on its website, both linking one file). A district's job-list page that several postings share pairs nothing.
+That district posting is marked `Also_On_Feed`. Until the December 1, 2026 update only the platform boards (AppliTrack, SchoolSpring,
 TedK12, Red Rover) were compared, so one job WSBA also listed from a district website (Laramie Montessori's school
 counselor, November 13-27) counted twice in those weeks. Every other WSBA posting counts: many jobs, especially at districts without a platform board, are
 listed only there. WSBA is an association's list, not a census of vacancies, and a job missing from the dashboard
