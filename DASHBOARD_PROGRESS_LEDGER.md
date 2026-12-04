@@ -1802,13 +1802,15 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   9, 10, 11, 12, 13 done; 2 measured, no effect, not built; 1 has a small ceiling (Other is 1.6% MT, 0.1% WY), suggest
   parking (`claude-notes/2026-11-08_classifier-items-1-2-measured.md`). Golden set 551 of 551, no known misses (2026-11-09:
   the 2 file-name titles fixed; "COMMUNICATIONS COORD." was already relabeled in 3389731). Left: 4. ("Activities/Extracurricular" confirmed in the 2026-11-06 data: 7.)
-- [x] WSBA near-duplicates of a board or district-site posting (2026-12-04; edjobs #167, v0.164.0; Mike: "yes" to
+- [x] WSBA near-duplicates of a board or district-site posting (2026-12-04; edjobs #167 + #168, v0.164.1; Mike: "yes" to
   the narrow rule). After the exact match, `wsba_duplicates_direct()` / `direct_also_on_wsba()` also pair
   (`wsba_near_pairs()`, edjobs `feed_near_duplicate_pairs()` with `dedup_title_key()`): same district, posted within
   3 days, one title's words the other's in another order or a subset (shorter 2+ words), no role word among the
   extras, the same last role word ("Teacher Assistant" vs "Assistant Teacher" stays two jobs), one-to-one. The WSBA
   row is dropped and the district posting gets `Also_On_Feed`. 12-02 archive: Park #16 counselor and Big Horn #3
-  industrial arts teacher (AppliTrack 512), each counted twice before; nothing else pairs. Replayed on all 128
+  industrial arts teacher (AppliTrack 512), each counted twice before; nothing else pairs. Live on 12-04 (today's
+  sites, `live_compare.R`): WSBA rows kept 51 -> 50 (Park #16; Big Horn #3's board no longer lists job 512, so its
+  WSBA row is the only listing and stays). Replayed on all 128
   archives (155 pair-runs, read as the same job; Fremont #2 "Maintenance/Transportation/Bus Driver" / "Bus Driver"
   likely rather than certain); a subset rule without the date and one-to-one conditions paired different jobs
   (Laramie #1 4th grade DLI vs 4th grade teacher; Sweetwater #1 resource teachers). Going forward only: the archives
