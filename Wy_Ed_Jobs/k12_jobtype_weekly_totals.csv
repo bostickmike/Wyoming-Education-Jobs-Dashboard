@@ -125,7 +125,7 @@
 "Activities/Extracurricular","2026-11-20",6,0
 "Activities/Extracurricular","2026-11-24",5,0
 "Activities/Extracurricular","2026-11-27",5,0
-"Administration","2024-08-09",26,24
+"Administration","2024-08-09",25,23
 "Administration","2024-08-16",12,11
 "Administration","2024-08-23",9,9
 "Administration","2024-08-30",8,8
@@ -171,12 +171,12 @@
 "Administration","2025-06-06",24,23
 "Administration","2025-06-13",22,21
 "Administration","2025-06-20",17,16
-"Administration","2025-06-27",15,15
-"Administration","2025-07-04",14,14
-"Administration","2025-07-11",12,12
-"Administration","2025-07-18",15,15
-"Administration","2025-07-25",13,13
-"Administration","2025-08-01",16,16
+"Administration","2025-06-27",13,13
+"Administration","2025-07-04",13,13
+"Administration","2025-07-11",11,11
+"Administration","2025-07-18",14,14
+"Administration","2025-07-25",12,12
+"Administration","2025-08-01",14,14
 "Administration","2025-08-08",10,10
 "Administration","2025-08-15",8,8
 "Administration","2025-08-22",7,7
@@ -525,7 +525,7 @@
 "Custodial/Maintenance","2025-02-07",42,37
 "Custodial/Maintenance","2025-02-14",41,36
 "Custodial/Maintenance","2025-02-21",49,43
-"Custodial/Maintenance","2025-02-28",48,41
+"Custodial/Maintenance","2025-02-28",49,42
 "Custodial/Maintenance","2025-03-07",49,41
 "Custodial/Maintenance","2025-03-14",57,49
 "Custodial/Maintenance","2025-03-21",50,44
@@ -777,7 +777,7 @@
 "Other","2025-02-07",4,4
 "Other","2025-02-14",4,4
 "Other","2025-02-21",4,4
-"Other","2025-02-28",3,3
+"Other","2025-02-28",2,2
 "Other","2025-03-07",2,2
 "Other","2025-03-14",3,3
 "Other","2025-03-21",3,2
@@ -796,12 +796,12 @@
 "Other","2025-06-20",2,2
 "Other","2025-06-27",5,5
 "Other","2025-07-04",4,4
-"Other","2025-07-11",5,5
-"Other","2025-07-18",5,5
-"Other","2025-07-25",6,6
-"Other","2025-08-01",6,6
-"Other","2025-08-08",5,5
-"Other","2025-08-15",4,4
+"Other","2025-07-11",4,4
+"Other","2025-07-18",4,4
+"Other","2025-07-25",5,5
+"Other","2025-08-01",5,5
+"Other","2025-08-08",4,4
+"Other","2025-08-15",3,3
 "Other","2025-08-22",5,4
 "Other","2025-08-29",5,4
 "Other","2025-09-05",5,4
@@ -917,12 +917,12 @@
 "Paraprofessional","2025-06-20",88,86
 "Paraprofessional","2025-06-27",117,115
 "Paraprofessional","2025-07-04",116,114
-"Paraprofessional","2025-07-11",137,135
-"Paraprofessional","2025-07-18",142,140
-"Paraprofessional","2025-07-25",146,144
-"Paraprofessional","2025-08-01",168,166
-"Paraprofessional","2025-08-08",131,129
-"Paraprofessional","2025-08-15",134,131
+"Paraprofessional","2025-07-11",138,136
+"Paraprofessional","2025-07-18",143,141
+"Paraprofessional","2025-07-25",147,145
+"Paraprofessional","2025-08-01",169,167
+"Paraprofessional","2025-08-08",132,130
+"Paraprofessional","2025-08-15",135,132
 "Paraprofessional","2025-08-22",123,120
 "Paraprofessional","2025-08-29",107,102
 "Paraprofessional","2025-09-05",97,93
@@ -1348,7 +1348,7 @@
 "Substitute","2026-11-20",187,0
 "Substitute","2026-11-24",186,0
 "Substitute","2026-11-27",188,0
-"Support Services","2024-08-09",154,143
+"Support Services","2024-08-09",155,144
 "Support Services","2024-08-16",76,71
 "Support Services","2024-08-23",80,74
 "Support Services","2024-08-30",76,70
@@ -1394,12 +1394,12 @@
 "Support Services","2025-06-06",91,84
 "Support Services","2025-06-13",95,88
 "Support Services","2025-06-20",80,73
-"Support Services","2025-06-27",90,84
-"Support Services","2025-07-04",83,78
-"Support Services","2025-07-11",75,70
-"Support Services","2025-07-18",72,67
-"Support Services","2025-07-25",75,70
-"Support Services","2025-08-01",85,80
+"Support Services","2025-06-27",92,86
+"Support Services","2025-07-04",84,79
+"Support Services","2025-07-11",76,71
+"Support Services","2025-07-18",73,68
+"Support Services","2025-07-25",76,71
+"Support Services","2025-08-01",87,82
 "Support Services","2025-08-08",68,64
 "Support Services","2025-08-15",76,73
 "Support Services","2025-08-22",82,76

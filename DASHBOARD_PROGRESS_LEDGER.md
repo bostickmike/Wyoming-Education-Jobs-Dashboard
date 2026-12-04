@@ -1841,6 +1841,12 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   bus assistant, pairs nothing); the same grade-word drop in the dated near rule would add 0 pairs on all 129
   archives. Replay (`replay_12-04.R`): WSBA rows kept 12-02 37 -> 36, 12-04 36 -> 35. Applies from WY's next update;
   archives not restated. Measurement: `claude-notes/2026-12-04_niobrara-shared-page/`. METHODS.md "WSBA postings".
+- [x] Pin edjobs 0.167.0 (2026-12-04; edjobs #171, rules for Utah's Other K-12 titles). Three WY titles move:
+  Campbell #1 "Campus Supervisor" Administration -> Support Services (4 postings, 2024-25; hall supervision, not an
+  administrator), Niobrara "Educational Assistant- LEMS" Other -> Paraprofessional, Washakie "Facilities Manager"
+  Other -> Custodial/Maintenance. `reclassify_committed_data.R --apply` (guard passed on 0.166.0): no current
+  posting moves; `k12_jobtype_weekly_totals.csv` 28 rows and the K-12 spells/durations (6 postings) change.
+  Suite passes. Replay over MT/WY/Utah: workspace `claude-notes/2026-12-04_utah-other-titles/`.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
