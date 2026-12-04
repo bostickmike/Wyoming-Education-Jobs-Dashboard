@@ -47,7 +47,11 @@ side. On the December 2, 2026 postings this applied to 2 WSBA postings. Also sin
 date is missing: a WSBA posting doesn't count when it links the very page or file of one of the district's postings,
 no other posting of that district or WSBA row links the same page, and the titles pass the same word tests (for
 example Weston County School District #1's "Head Middle School Girls Soccer Coach" on WSBA and "MS Head Girls Soccer
-Coach" on its website, both linking one file). A district's job-list page that several postings share pairs nothing.
+Coach" on its website, both linking one file). When the link is a district's job-list page that several postings
+share, the WSBA posting doesn't count only when exactly one posting on that page passes the word tests, with grade
+words such as "K-12" set aside from a title whose partner has none (Niobrara County School District #1's "K-12 Band
+Teacher" on WSBA and "Music/Band Teacher" on its website, whose page describes a K-12 music teacher with an emphasis
+in band; "K-12" and "5-12" never pair).
 That district posting is marked `Also_On_Feed`. Until the December 1, 2026 update only the platform boards (AppliTrack, SchoolSpring,
 TedK12, Red Rover) were compared, so one job WSBA also listed from a district website (Laramie Montessori's school
 counselor, November 13-27) counted twice in those weeks. Every other WSBA posting counts: many jobs, especially at districts without a platform board, are
