@@ -1031,18 +1031,31 @@ wsba_duplicates_direct <- function(wsba_postings, direct_postings,
 # or a subset of them (after dedup_title_key()), no role word among the extra words, one-to-one. On the 2026-12-02
 # archive: Park #16 "K-12 School Guidance Counselor" / "School Guidance Counselor" and Big Horn #3 "Industrial Arts
 # Teacher" / "Industrial Arts Education Teacher" (AppliTrack 512), each counted twice before. Replayed on all 128
-# archives: claude-notes/2026-12-04_wy-near-duplicates/. Returns data.frame(wsba, direct) of row indexes.
+# archives: claude-notes/2026-12-04_wy-near-duplicates/.
+# Then the same link (edjobs feed_same_link_pairs(); Mike 2026-12-04), for rows still unpaired, dates not needed: the
+# identical link (not the WSBA page), on no other posting or WSBA row in the district, titles passing the near rule's
+# word tests. Weston #1 "Head Middle School Girls Soccer Coach" (WSBA) / "MS Head Girls Soccer Coach" (district site,
+# no date) share one edl.io PDF; Niobrara #1's and Uinta #4's job pages, each listing several postings, pair nothing.
+# Measured: claude-notes/2026-12-04_weston-same-link/. Returns data.frame(wsba, direct) of row indexes.
 wsba_near_pairs <- function(wsba_postings, direct_postings,
                             wsba_exact = wsba_duplicates_direct_exact(wsba_postings, direct_postings),
                             direct_exact = direct_also_on_wsba_exact(direct_postings, wsba_postings)) {
   w <- which(!wsba_exact)
   d <- which(!direct_exact)
   if (!length(w) || !length(d)) return(data.frame(wsba = integer(0), direct = integer(0)))
+  wd <- canonicalize_wsba_district(wsba_postings$District)
+  dd <- canonicalize_wsba_district(direct_postings$District)
   p <- feed_near_duplicate_pairs(
-    canonicalize_wsba_district(wsba_postings$District[w]), wsba_postings$title[w], wsba_postings$date_posted[w],
-    canonicalize_wsba_district(direct_postings$District[d]), direct_postings$title[d], direct_postings$date_posted[d],
+    wd[w], wsba_postings$title[w], wsba_postings$date_posted[w],
+    dd[d], direct_postings$title[d], direct_postings$date_posted[d],
     title_key = dedup_title_key)
-  data.frame(wsba = w[p$feed], direct = d[p$board])
+  near <- data.frame(wsba = w[p$feed], direct = d[p$board])
+  if (!"url" %in% names(wsba_postings) || !"url" %in% names(direct_postings)) return(near)
+  # Every row goes in, so a link's count sees the paired ones too; then only pairs of still-unpaired rows.
+  s <- feed_same_link_pairs(wd, wsba_postings$title, wsba_postings$url, dd, direct_postings$title, direct_postings$url,
+                            title_key = dedup_title_key, ignore_links = WSBA_VACANCIES_URL)
+  s <- s[s$feed %in% setdiff(w, near$wsba) & s$board %in% setdiff(d, near$direct), , drop = FALSE]
+  rbind(near, data.frame(wsba = s$feed, direct = s$board))
 }
 
 wsba_duplicates_direct_exact <- function(wsba_postings, direct_postings) {
