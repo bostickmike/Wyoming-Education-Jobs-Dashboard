@@ -1036,7 +1036,12 @@ wsba_duplicates_direct <- function(wsba_postings, direct_postings,
 # identical link (not the WSBA page), on no other posting or WSBA row in the district, titles passing the near rule's
 # word tests. Weston #1 "Head Middle School Girls Soccer Coach" (WSBA) / "MS Head Girls Soccer Coach" (district site,
 # no date) share one edl.io PDF; Niobrara #1's and Uinta #4's job pages, each listing several postings, pair nothing.
-# Measured: claude-notes/2026-12-04_weston-same-link/. Returns data.frame(wsba, direct) of row indexes.
+# Measured: claude-notes/2026-12-04_weston-same-link/.
+# Then a page several postings share (edjobs feed_shared_page_pairs(); Mike 2026-12-04), for rows still unpaired:
+# exactly one of the page's postings passes the word tests once grade words ("K-12") are set aside from a title whose
+# partner has none. Niobrara #1 "K-12 Band Teacher" (WSBA) / "Music/Band Teacher" (district site, no date; the page
+# says "K-12 Music Teacher with an emphasis in Band"); Uinta #4's page pairs nothing. Measured:
+# claude-notes/2026-12-04_niobrara-shared-page/. Returns data.frame(wsba, direct) of row indexes.
 wsba_near_pairs <- function(wsba_postings, direct_postings,
                             wsba_exact = wsba_duplicates_direct_exact(wsba_postings, direct_postings),
                             direct_exact = direct_also_on_wsba_exact(direct_postings, wsba_postings)) {
@@ -1055,7 +1060,11 @@ wsba_near_pairs <- function(wsba_postings, direct_postings,
   s <- feed_same_link_pairs(wd, wsba_postings$title, wsba_postings$url, dd, direct_postings$title, direct_postings$url,
                             title_key = dedup_title_key, ignore_links = WSBA_VACANCIES_URL)
   s <- s[s$feed %in% setdiff(w, near$wsba) & s$board %in% setdiff(d, near$direct), , drop = FALSE]
-  rbind(near, data.frame(wsba = s$feed, direct = s$board))
+  near <- rbind(near, data.frame(wsba = s$feed, direct = s$board))
+  g <- feed_shared_page_pairs(wd, wsba_postings$title, wsba_postings$url, dd, direct_postings$title, direct_postings$url,
+                              title_key = dedup_title_key, ignore_links = WSBA_VACANCIES_URL)
+  g <- g[g$feed %in% setdiff(w, near$wsba) & g$board %in% setdiff(d, near$direct), , drop = FALSE]
+  rbind(near, data.frame(wsba = g$feed, direct = g$board))
 }
 
 wsba_duplicates_direct_exact <- function(wsba_postings, direct_postings) {

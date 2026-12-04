@@ -1826,6 +1826,16 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   dropped (Park #16, Big Horn #3, Weston #1); 12-04 archive (today's update, near rule already applied): kept 37 -> 36.
   Applies from WY's next update; archives not restated. MT still pins 0.163.1 (nothing there calls it). Measurement:
   `claude-notes/2026-12-04_weston-same-link/`. METHODS.md "WSBA postings".
+- [x] Niobrara #1 band teacher on a shared page (2026-12-04; edjobs v0.166.0 (#170), feed_shared_page_pairs(); Mike: "build
+  it"). WSBA "K-12 Band Teacher" (posted 2026-05-11) and "Music/Band Teacher" (Apptegy district site, no posted date)
+  both link the district's human-resources page, which lists 5 postings; the page describes "a K-12 Music Teacher
+  with an emphasis in Band". `wsba_near_pairs()` now also runs edjobs `feed_shared_page_pairs()` on the rows still
+  unpaired: the link is on 2+ district postings in the district, exactly one of them passes the near rule's word
+  tests after grade words ("K-12", "PreK", "4th", "Grade") are set aside from a title whose partner has none, one-to-one.
+  Measured on the archives from 11-13: the Niobrara pair in all 6 runs, nothing else (Uinta #4's page, bus driver and
+  bus assistant, pairs nothing); the same grade-word drop in the dated near rule would add 0 pairs on all 129
+  archives. Replay (`replay_12-04.R`): WSBA rows kept 12-02 37 -> 36, 12-04 36 -> 35. Applies from WY's next update;
+  archives not restated. Measurement: `claude-notes/2026-12-04_niobrara-shared-page/`. METHODS.md "WSBA postings".
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
