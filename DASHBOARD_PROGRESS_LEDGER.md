@@ -1847,6 +1847,15 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   Other -> Custodial/Maintenance. `reclassify_committed_data.R --apply` (guard passed on 0.166.0): no current
   posting moves; `k12_jobtype_weekly_totals.csv` 28 rows and the K-12 spells/durations (6 postings) change.
   Suite passes. Replay over MT/WY/Utah: workspace `claude-notes/2026-12-04_utah-other-titles/`.
+- [x] "Last seen on its board" in the K-12 Jobs table (2026-12-04; edjobs 0.168.0, #172; Mike 12-04: show the date,
+  don't hide postings between updates). The latest day the daily presence check saw the posting on its board, read
+  from this repo's `presence` branch when the table is drawn (kept 3 hours, 5 s timeout), else the run date (feed
+  rows, boards the check doesn't read, or GitHub unreachable). app.R adds `.Link_Key`/`.Run_Date` and passes
+  `presence_repo`; one line above the table and METHODS.md "Last seen on its board" say how fresh it is. Measured
+  first (workspace `claude-notes/2026-12-04_presence-last-seen/`): 2.4% of tracked postings shown open the day before
+  an update had left their board; 3.8% of the check's "gone" calls came back later, so nothing is hidden. Booted
+  locally: column after "Posted / listed". First step of separating the app from the data (Mike 12-04: work towards
+  it; a combined database later).
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
@@ -1864,7 +1873,8 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   week; (5) a broken board noticed in 3-4 days instead of 7.
   Daily presence (after the phase-0 audit ~11-27 and phase 1): (6) day-precision listing durations (planned: the
   spells read the sightings); (7) a "Last seen on its board" date in the Jobs table, and postings gone between scrapes
-  hidden, so "open" means a candidate can still apply today; (8) closed early: postings that left the board before
+  hidden, so "open" means a candidate can still apply today [the date built 2026-12-04, edjobs 0.168.0; hiding
+  declined: some "gone" calls come back]; (8) closed early: postings that left the board before
   their stated closing date, by job type; (9) days open so far for current postings, and the longest-open ones by job
   type and district (a hard-to-fill signal; relistings censored, not linked); (10) board health: a board the daily
   check can't read flagged within a day.
