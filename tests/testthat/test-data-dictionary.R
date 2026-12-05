@@ -30,7 +30,8 @@ test_that("every column in every public research CSV is documented in data_dicti
   # weekly run's first, blocking step) would stop that very run. Remove each
   # entry once a weekly run has written the column.
   # Empty since 2026-11-27: every run since 11-16 has written the SAIPE range, ACS MOE and CCD/IPEDS link columns.
-  pending <- list()
+  # Board_Unchanged_Since (edjobs 0.170.0, 2026-12-05): written from the WY run of 12-08 on; remove after it.
+  pending <- list("combinedclean.csv" = "Board_Unchanged_Since")
 
   for (f in documented_files) {
     file_path <- file.path(app_dir, f)
