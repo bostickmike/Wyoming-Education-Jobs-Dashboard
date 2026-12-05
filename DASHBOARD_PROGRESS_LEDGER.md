@@ -1856,6 +1856,9 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   an update had left their board; 3.8% of the check's "gone" calls came back later, so nothing is hidden. Booted
   locally: column after "Posted / listed". First step of separating the app from the data (Mike 12-04: work towards
   it; a combined database later).
+- [x] Pin edjobs 0.169.0 from 0.168.0 (2026-12-05). Adds only `edjobs::rehearse("<repo>")` (#173), the local
+  rehearsal of the weekly update for any state, which replaces the workspace's `claude-notes/dryrun.sh`; no pipeline
+  step or app code changes, so no data changes. Checked by the PR suite and Utah's rehearsal on 0.169.0.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
