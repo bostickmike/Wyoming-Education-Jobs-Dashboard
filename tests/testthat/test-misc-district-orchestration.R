@@ -17,6 +17,14 @@ mock_globals <- function(bindings) {
   }, envir = parent.frame())
 }
 
+# safe_scrape() logs to ./scrape_log.csv: run in a temp folder holding the registry, so the log stays out of
+# tests/testthat (it gathered 28 mocked rows a suite run there, 2026-08-02 to 12-04).
+fetch_in_tempdir <- function(env = parent.frame()) {
+  dir <- withr::local_tempdir(.local_envir = env)
+  file.copy(test_path("..", "..", "k12_district_registry.csv"), dir)
+  withr::with_dir(dir, fetch_all_misc_district_postings())
+}
+
 test_that("misc_district_registry has exactly the 13 confirmed districts/schools, each with a known platform", {
   # 10 real districts + 3 charter schools (Cheyenne Classical Academy and
   # Wyoming Classical Academy on the Educational Networks CMS, Prairie
@@ -88,7 +96,7 @@ test_that("fetch_all_misc_district_postings combines WSBA and district-own posti
     )
   ))
 
-  result <- fetch_all_misc_district_postings()
+  result <- fetch_in_tempdir()
 
   niobrara <- result[result$District == "Niobrara County School District 1", ]
   # 2 from WSBA + 1 from Apptegy after dedup (the WSBA-duplicate title
@@ -142,7 +150,7 @@ test_that("fetch_all_misc_district_postings returns the right empty schema when 
     fetch_apptegy_postings = function(session, url, location, mode, start, stop, skip) data.frame(Title = character(0), Location = character(0), Posted_Date = character(0), Link = character(0))
   ))
 
-  result <- fetch_all_misc_district_postings()
+  result <- fetch_in_tempdir()
   expect_equal(nrow(result), 0)
   expect_equal(names(result), c("title", "date_posted", "position", "location", "url", "District", "Posting_Source",
                                 "Pay_Min", "Pay_Max", "Pay_Unit", "Pay_Text"))
