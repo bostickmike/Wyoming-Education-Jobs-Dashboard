@@ -1871,7 +1871,8 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   step writes `Board_Unchanged_Since` in combinedclean.csv; the app drops the column after using it. This state:
   none yet: only the last 6 archives have Posting_Source (about 3 weeks); Wyoming Classical Academy (20
   postings, unchanged since 09-25 by district) should get it once 8 weeks of them exist. Checked: edjobs suite 4,148 passed; MT's app booted on that data and its Jobs table looked at (Scobey,
-  Malta; screenshots in the triage folder); WY and Utah apps booted.
+  Malta; screenshots in the triage folder); WY and Utah apps booted. Column added to `data_dictionary.csv` (MT's
+  rehearsal failed `test-data-dictionary.R` without it).
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
