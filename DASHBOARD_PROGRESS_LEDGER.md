@@ -1873,6 +1873,8 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   postings, unchanged since 09-25 by district) should get it once 8 weeks of them exist. Checked: edjobs suite 4,148 passed; MT's app booted on that data and its Jobs table looked at (Scobey,
   Malta; screenshots in the triage folder); WY and Utah apps booted. Column added to `data_dictionary.csv` (MT's
   rehearsal failed `test-data-dictionary.R` without it).
+- [x] Expired run expectations deleted (2026-12-05), as drift #4 lists them: 24 rows whose `expires` date had passed
+  (`run_expectations.csv` 39 -> 15 rows). No check changes for the 15 still in force.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
