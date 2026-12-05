@@ -77,7 +77,8 @@ combineddata <- read.csv("combinedclean.csv", fileEncoding = "UTF-8")
 # which would flag their absence as a schema problem on the Home tab.
 # The BLS estimate columns (Est_*) are optional the same way.
 for (col in c("Pay_Min", "Pay_Max", "Pay_Unit", "Pay_Text",
-              "Est_Pay", "Est_Pay_Unit", "Est_Occupation", "Est_Area", "Est_Year", "Role_Hint", "Archive_Date")) {
+              "Est_Pay", "Est_Pay_Unit", "Est_Occupation", "Est_Area", "Est_Year", "Role_Hint", "Archive_Date",
+              "Board_Unchanged_Since")) {
   if (!col %in% names(combineddata)) combineddata[[col]] <- NA
 }
 oews_year <- na.omit(combineddata$Est_Year)[1]
@@ -93,10 +94,14 @@ combineddata <- combineddata %>%
          # "Last seen on its board" (edjobs 0.168.0): the daily presence check's key and the run date.
          .Link_Key = k12_link_posting_id(url), .Run_Date = Archive_Date) %>%
   select(District, title, position, location, `Posted Pay`, `Typical pay (BLS est.)`, date_posted, url,
-         Posting_ID, Pay_Min, Pay_Max, Pay_Unit, Est_Pay, Est_Pay_Unit, .Not_Marked, .Link_Key, .Run_Date) %>%
+         Posting_ID, Pay_Min, Pay_Max, Pay_Unit, Est_Pay, Est_Pay_Unit, .Not_Marked, .Link_Key, .Run_Date,
+         Board_Unchanged_Since) %>%
   mutate(District = str_squish(as.character(District))) %>%
   mutate(date_posted = format_posted_or_listed_date(date_posted)) %>%
   mutate(date_posted = fill_first_seen(date_posted, District, title, url, "K-12", lookup = first_seen_table)) %>%
+  # An undated posting on a board whose postings haven't changed in 8+ weeks (edjobs 0.170.0; Mike 12-05, option B).
+  mutate(date_posted = note_board_unchanged(date_posted, Board_Unchanged_Since)) %>%
+  select(-Board_Unchanged_Since) %>%
   arrange(District, title) %>%
   mutate(url = paste0('<a href="', url, '" target="_blank">', url, '</a>')) %>%
   rename(Title = title, Position = position, Location = location,
@@ -541,7 +546,7 @@ ui <- dashboard_page(
   nav_menu(
     "K-12", icon = icon("school"),
     # K-12 Jobs tab: the layout and filters are edjobs's jobs_tab_panel(); this is Wyoming's pay note.
-    jobs_tab_panel("k12", pay_note = list(POSTED_LISTED_NOTE, paste0("Posted Pay is the pay the job posting itself states (hourly, daily, annual, or a season stipend, as written); blank where the posting gives no figure. ",
+    jobs_tab_panel("k12", pay_note = list(POSTED_LISTED_NOTE, board_unchanged_note(sum(grepl("board unchanged since", combineddata$`Posted / listed`, ignore.case = TRUE))), " ", paste0("Posted Pay is the pay the job posting itself states (hourly, daily, annual, or a season stipend, as written); blank where the posting gives no figure. ",
         "Typical pay (BLS est.) fills in where the posting states none: the Bureau of Labor Statistics' ",
         if (!is.na(oews_year)) paste0("May ", oews_year, " ") else "",
         "median pay for that role in the posting's region (hover for the role and area; OEWS, all employers, not just schools), so treat it as a regional estimate, not this job's offer. "),

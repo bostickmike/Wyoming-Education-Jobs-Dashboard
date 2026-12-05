@@ -1007,7 +1007,7 @@
       "description": {
         "Package": "edjobs",
         "Title": "Shared Code for State Education Jobs Dashboards",
-        "Version": "0.169.1",
+        "Version": "0.170.0",
         "Authors@R": "person(\"Mike\", \"Bostick\", email = \"michael.bostick@montana.edu\", role = c(\"aut\", \"cre\"))",
         "Description": "Code shared by state education jobs dashboards (today Montana\n    and Wyoming): platform and site-family scrapers, posting classification and\n    posted pay, posting spells and listing durations, federal context sources,\n    the daily presence check, the checks each weekly run makes on its own output,\n    and shared app helpers. What differs by state comes in as data through\n    state_config(). Each state repository pins a tagged version.",
         "License": "MIT + file LICENSE",
@@ -1026,18 +1026,18 @@
         "RemoteHost": "api.github.com",
         "RemoteRepo": "edjobs",
         "RemoteUsername": "bostickmike",
-        "RemotePkgRef": "bostickmike/edjobs@v0.169.1",
-        "RemoteRef": "v0.169.1",
-        "RemoteSha": "67ab0b585d374f088b37ec5520db9ba3e9152838",
+        "RemotePkgRef": "bostickmike/edjobs@v0.170.0",
+        "RemoteRef": "v0.170.0",
+        "RemoteSha": "3e9ca8a191093cd1384739599ff873c5107de01b",
         "GithubRepo": "edjobs",
         "GithubUsername": "bostickmike",
-        "GithubRef": "v0.169.1",
-        "GithubSHA1": "67ab0b585d374f088b37ec5520db9ba3e9152838",
+        "GithubRef": "v0.170.0",
+        "GithubSHA1": "3e9ca8a191093cd1384739599ff873c5107de01b",
         "NeedsCompilation": "no",
-        "Packaged": "2026-12-05 04:38:58 UTC; mikebostick",
+        "Packaged": "2026-12-05 06:01:21 UTC; mikebostick",
         "Author": "Mike Bostick [aut, cre]",
         "Maintainer": "Mike Bostick <michael.bostick@montana.edu>",
-        "Built": "R 4.6.2; ; 2026-12-05 04:39:00 UTC; unix"
+        "Built": "R 4.6.2; ; 2026-12-05 06:01:22 UTC; unix"
       }
     },
     "evaluate": {
@@ -3960,7 +3960,7 @@
       "checksum": "a4aa48ae03d13c7f032711c90a0fcbc4"
     },
     "app.R": {
-      "checksum": "0e49bcd4c84a5dc9ae8b99c0bfc28fd6"
+      "checksum": "3b49f45778053d639a64b595f053bbd3"
     },
     "combinedclean.csv": {
       "checksum": "378923726512f74b124dde7dd9ada045"
