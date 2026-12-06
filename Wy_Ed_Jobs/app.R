@@ -40,10 +40,16 @@ DATA_LOAD_ISSUES <- character(0)
 # validate_and_pad_schema() (edjobs) reports a file's missing columns through this.
 note_load_issue <- function(msg) DATA_LOAD_ISSUES <<- c(DATA_LOAD_ISSUES, msg)
 
+# Where the data files are read from (edjobs 0.174.0): the set the weekly run published on the repo's `data` branch,
+# downloaded when the app starts, else this app's bundled copy, whole (published_app_dir(); the footer then says
+# which date it shows). Every data file below is read through data_file().
+DATA_DIR <- published_app_dir("bostickmike/Wyoming-Education-Jobs-Dashboard")
+data_file <- function(f) file.path(DATA_DIR, f)
+
 # The tables every state reads the same way (edjobs read_dashboard_tables(), 0.156.0): first_seen_table,
 # qcew_school_pay, the weekly and job-type totals, data_dictionary, he_job_duration_spells, henowsum_he,
 # he_history, k12_recent / he_recent, he_new_this_week, he_faculty_current_counts and source_dates.
-list2env(read_dashboard_tables(on_missing = note_load_issue), environment())
+list2env(read_dashboard_tables(app_dir = DATA_DIR, on_missing = note_load_issue), environment())
 
 
 POSTED_LISTED_NOTE <- paste0(
@@ -71,7 +77,7 @@ PAY_BANDS <- list(
 #--------------------------------------------------
 # Load K-12 data
 #--------------------------------------------------
-combineddata <- read.csv("combinedclean.csv", fileEncoding = "UTF-8")
+combineddata <- read.csv(data_file("combinedclean.csv"), fileEncoding = "UTF-8")
 # Posted-pay columns are optional (absent from files written before the
 # pipeline captured pay) -- padded here rather than in validate_and_pad_schema(),
 # which would flag their absence as a schema problem on the Home tab.
@@ -107,7 +113,7 @@ combineddata <- combineddata %>%
   rename(Title = title, Position = position, Location = location,
          `Posted / listed` = date_posted, Link = url)
 
-mapdata2_k12 <- read.csv("salarymap2.csv", fileEncoding = "UTF-8")
+mapdata2_k12 <- read.csv(data_file("salarymap2.csv"), fileEncoding = "UTF-8")
 # Optional columns (absent before the first run that writes them, 2026-11-09):
 # padded here rather than in validate_and_pad_schema(), which would flag their
 # absence as a data problem on the Home tab.
@@ -140,7 +146,7 @@ k12_salary_lookup <- mapdata2_k12 %>%
 
 # Role-specific WDE salary lookup for K-12 Jobs Table
 # Maps job position/title to its specific assignment-category benchmark in WDE602
-wde_staff_file <- "wde602_district_staff_salaries.csv"
+wde_staff_file <- data_file("wde602_district_staff_salaries.csv")
 if (file.exists(wde_staff_file)) {
   wde_staff <- read.csv(wde_staff_file, fileEncoding = "UTF-8", stringsAsFactors = FALSE)
   canonicalize_wde_dist <- function(name) {
@@ -250,12 +256,12 @@ if (file.exists(wde_staff_file)) {
 # (latest_snapshot_per_week()), so a chart has one point a week and "new this week" compares with a week ago.
 # k12_district_weekly_totals, job_duration_spells, k12nowsum, k12_history and k12_teacher_current_counts: edjobs
 # k12_history_tables() (0.158.0).
-list2env(k12_history_tables(on_missing = note_load_issue), environment())
+list2env(k12_history_tables(app_dir = DATA_DIR, on_missing = note_load_issue), environment())
 
 
 
 
-k12sum <- read.csv("allsum.csv", fileEncoding = "UTF-8") %>%
+k12sum <- read.csv(data_file("allsum.csv"), fileEncoding = "UTF-8") %>%
   validate_and_pad_schema(c("Broad_Category", "Archive_Date", "District", "sum"), "allsum.csv", on_missing = note_load_issue) %>%
   mutate(District = str_squish(as.character(District)),
          Broad_Category = dplyr::recode(Broad_Category,
@@ -286,10 +292,10 @@ k12sum <- k12sum %>%
 # Load Higher Ed data
 #--------------------------------------------------
 # The college Jobs table: edjobs he_jobs_table() (0.158.0; column types from every row of hedata.xlsx).
-ccdata <- he_jobs_table(first_seen_table = first_seen_table, on_missing = note_load_issue)
+ccdata <- he_jobs_table(app_dir = DATA_DIR, first_seen_table = first_seen_table, on_missing = note_load_issue)
 he_faculty_counts <- summarize_he_faculty_postings(ccdata$Title)
 
-mapdata2_he <- read.csv("salarymap.csv")
+mapdata2_he <- read.csv(data_file("salarymap.csv"))
 # ACS margins of error (edjobs 0.28.0): optional until the first run writes them.
 for (col in c("Median_Household_Income_MOE", "Median_Gross_Rent_MOE", "Mining_Employment_Share_MOE")) if (!col %in% names(mapdata2_he)) mapdata2_he[[col]] <- NA_real_
 mapdata2_he <- mapdata2_he %>%
@@ -329,7 +335,7 @@ ccdata <- ccdata %>%
   select(Institution, Title, Location, Appointment, `Posted Pay`, `Typical pay (est.)`, `Avg. Salary, Full-Time Instructional Staff (IPEDS)`,
          `Posted / listed`, Link, .Pay_Value, .Pay_Unit, .Map_Name, .Job_Type, .Not_Marked)
 
-hesum_he <- read.csv("allsum_he.csv") %>%
+hesum_he <- read.csv(data_file("allsum_he.csv")) %>%
   validate_and_pad_schema(c("Category", "Archive_Date", "Institution", "Job_Type", "sum"), "allsum_he.csv", on_missing = note_load_issue) %>%
   filter(Category != "Uncategorized")
 
@@ -517,6 +523,7 @@ map_county_choices <- county_choices(combined_map_data, "Wyoming")
 data_sources_footer <- sources_footer(
   "each employer's own job board (every posting links to it) and the Wyoming School Boards Association vacancies list.",
   source_dates,
+  published_data_note(DATA_DIR),
   tags$p(paste0("Wyoming School Boards Association, salary settlements", footer_retrieved("WSBA salaries", source_dates),
                 "; Wyoming Department of Education, Staff Member Collection, WDE602", footer_retrieved("WDE602", source_dates),
                 "; University of Wyoming salary book", footer_retrieved("UW salary book", source_dates), "."))
@@ -599,7 +606,7 @@ ui <- dashboard_page(
                 "All current public school job openings in Wyoming with standardized titles, positions, locations, links, and district/role salary benchmarks.",
                 sources = "each district's own job board, or the Wyoming School Boards Association vacancies list; Typical pay: BLS Occupational Employment and Wage Statistics; Teacher Starting Base: WSBA salary settlements; Role Avg Salary: WDE602."),
       data_tile("download_history_k12",
-                paste0("Every teaching posting in every update since August 2024", rows_phrase(download_rows("k12jobanalysis.csv")),
+                paste0("Every teaching posting in every update since August 2024", rows_phrase(download_rows(data_file("k12jobanalysis.csv"))),
                        ", with subject categories. Teaching jobs only.")),
       data_tile("download_spells",
                 "Each posting's first and last week on the boards this dashboard tracks, with NCES LEAID, days listed, and subject flags (STEM, SPED, etc.). Not a time-to-fill measure: see the note on the Listing Duration tab."),
@@ -614,7 +621,7 @@ ui <- dashboard_page(
                 dictionary_file = "wde602_district_staff_salaries.csv"),
       data_tile("download_history_he",
                 paste0("Every faculty and adjunct posting in every update since August 2024 (no staff postings), across Wyoming's 8 community colleges and the University of Wyoming",
-                       rows_phrase(download_rows("facultydata.csv")), ".")),
+                       rows_phrase(download_rows(data_file("facultydata.csv"))), ".")),
       data_tile("download_he_spells"),
       data_tile("download_he_benchmarks"),
       data_tile("download_weekly_totals",
@@ -679,7 +686,7 @@ server <- function(input, output, session) {
   output$download_wde_staff <- downloadHandler(
     filename = function() { paste0("wyoming_wde602_staff_salaries_", Sys.Date(), ".csv") },
     content = function(file) {
-      file.copy("wde602_district_staff_salaries.csv", file)
+      file.copy(data_file("wde602_district_staff_salaries.csv"), file)
     }
   )
 
