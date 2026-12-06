@@ -1880,6 +1880,13 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   (gitignored): 28 mocked rows per suite run, 10,783 rows from 2026-08-02 to 12-04, which `rehearse()` then copied.
   They now run in a temp folder holding a copy of the registry; the leaked file is deleted. edjobs 0.170.1 also
   leaves `scrape_log.csv` out of the rehearsal copy.
+- [x] Drift #4's Sheridan County SD 3 "no rows in 4 runs" was a false alarm (2026-12-05); pin edjobs 0.172.0 (#178;
+  Mike chose option A of the workspace's `claude-notes/2026-12-05_silent-vs-coverage/README.md`). The silent-source
+  check reads `coverage_calendar.csv`: a source with no rows of its own in the last 4 weekly runs whose own board read
+  postings in each of them is listed apart, in one line, not as needing a look (shared boards don't count). Sheridan
+  3's page read 2 postings every run since 11-13; both are on WSBA, whose copy is kept (`dedupe_against_wsba()`, the
+  11-09 rule), so the archive held 0 rows of its own. Check run on the 12-05 data with 0.172.0: Sheridan 3 on the
+  "read postings" line, nothing listed as needing a look. Suite 1,476 passed, 0 failed. No pipeline or app change.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
