@@ -1887,6 +1887,13 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   3's page read 2 postings every run since 11-13; both are on WSBA, whose copy is kept (`dedupe_against_wsba()`, the
   11-09 rule), so the archive held 0 rows of its own. Check run on the 12-05 data with 0.172.0: Sheridan 3 on the
   "read postings" line, nothing listed as needing a look. Suite 1,476 passed, 0 failed. No pipeline or app change.
+- [x] Deploy from a `deploy` branch (Mike, 2026-12-06; workspace `claude-notes/2026-12-06_app-data-separation-inventory.md`,
+  decision 2): pin edjobs 0.173.0 (#179) and set `deploy_branch: deploy`. After its data push, the weekly run moves
+  `deploy` up to main (API ref update, fast-forward only), so Connect Cloud redeploys once a run instead of on every
+  push to main; to ship an app change sooner, move `deploy` up to main by hand. `deploy` created at main's tip
+  2026-12-06. `live-check.yml`'s push trigger follows `deploy` (a merge to main no longer redeploys; the weekly run's
+  move is covered by its `workflow_run` trigger). Takes effect when Connect Cloud's Source -> Branch is set to `deploy` (Mike's
+  step). Suite 1,476 passed, 0 failed. No pipeline or app change.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
