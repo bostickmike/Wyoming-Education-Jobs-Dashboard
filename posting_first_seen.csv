@@ -1,4 +1,5 @@
 "Segment","Key","First_Seen","Left_Censored"
+"K-12","albany county school district 1 | behavior support paraprofessional | https://acsd1.schoolspring.com/jobs/6011991","2026-12-08",FALSE
 "K-12","albany county school district 1 | bus aide | https://acsd1.schoolspring.com/jobs/5220111","2025-06-06",FALSE
 "K-12","albany county school district 1 | bus driver | https://acsd1.schoolspring.com/jobs/5219769","2025-06-06",FALSE
 "K-12","albany county school district 1 | certified occupational therapist | https://acsd1.schoolspring.com/jobs/5626588","2026-04-10",FALSE
@@ -7,12 +8,10 @@
 "K-12","albany county school district 1 | food security liaison | https://acsd1.schoolspring.com/jobs/6003578","2026-12-02",FALSE
 "K-12","albany county school district 1 | food security liaison | https://acsd1.schoolspring.com/jobs/6003586","2026-12-02",FALSE
 "K-12","albany county school district 1 | grounds crew leader | https://acsd1.schoolspring.com/jobs/6004114","2026-12-02",FALSE
-"K-12","albany county school district 1 | maintenance supervisor | https://acsd1.schoolspring.com/jobs/5999535","2026-11-24",FALSE
 "K-12","albany county school district 1 | middle school assistant track coach | https://acsd1.schoolspring.com/jobs/5767744","2026-06-12",FALSE
 "K-12","albany county school district 1 | middle school boys assistant wrestling coach | https://acsd1.schoolspring.com/jobs/5942423","2026-10-02",FALSE
 "K-12","albany county school district 1 | monitor | https://acsd1.schoolspring.com/jobs/6007814","2026-12-04",FALSE
 "K-12","albany county school district 1 | resource/title i paraprofessional | https://acsd1.schoolspring.com/jobs/6001400","2026-11-24",FALSE
-"K-12","albany county school district 1 | secondary math interventionist (one year only) | https://acsd1.schoolspring.com/jobs/5985958","2026-11-13",FALSE
 "K-12","albany county school district 1 | sports paraprofessional | https://acsd1.schoolspring.com/jobs/5745069","2026-06-05",FALSE
 "K-12","albany county school district 1 | sports paraprofessional | https://acsd1.schoolspring.com/jobs/6004272","2026-12-02",FALSE
 "K-12","albany county school district 1 | sports paraprofessional-boys basketball | https://acsd1.schoolspring.com/jobs/6004275","2026-12-02",FALSE
@@ -32,13 +31,12 @@
 "K-12","big horn school district 1 | sub- custodial/cook/secretary | https://www.applitrack.com/bighorn1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=175","2024-08-02",TRUE
 "K-12","big horn school district 1 | sub- route bus driver - burlington | https://www.applitrack.com/bighorn1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=179","2024-08-02",TRUE
 "K-12","big horn school district 1 | sub- route bus driver - cowley | https://www.applitrack.com/bighorn1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=174","2024-08-02",TRUE
-"K-12","big horn school district 2 | maintenance technician | https://www.applitrack.com/bgh2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=340","2026-11-27",FALSE
 "K-12","big horn school district 2 | route bus driver | https://www.applitrack.com/bgh2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=223","2025-05-30",FALSE
 "K-12","big horn school district 2 | substitute route and activity bus drivers | https://www.applitrack.com/bgh2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=179","2024-08-02",TRUE
 "K-12","big horn school district 2 | substitute teacher | https://www.applitrack.com/bgh2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=180","2024-08-02",TRUE
 "K-12","big horn school district 3 | boces director | https://www.applitrack.com/bighorn/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=514","2026-12-04",FALSE
-"K-12","big horn school district 3 | industrial arts teacher | https://www.applitrack.com/bighorn/onlineapp/default.aspx?all=1","2026-11-13",FALSE
 "K-12","big horn school district 3 | paraprofessional- elementary school | https://www.applitrack.com/bighorn/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=513","2026-11-24",FALSE
+"K-12","big horn school district 3 | registered behavior technician- district wide | https://www.applitrack.com/bighorn/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=515","2026-12-08",FALSE
 "K-12","big horn school district 3 | substitute bus driver / activity driver | https://www.applitrack.com/bighorn/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=455","2026-03-06",FALSE
 "K-12","big horn school district 3 | substitute teacher | https://www.applitrack.com/bighorn/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=229","2024-08-02",TRUE
 "K-12","big horn school district 4 | 21 cclc after school program activity leaders | https://www.applitrack.com/bgh4/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=256","2024-08-02",TRUE
@@ -58,7 +56,6 @@
 "K-12","campbell county school district 1 | instructional assistant - spea - high needs | https://campbell.schoolspring.com/jobs/5997100","2026-11-20",FALSE
 "K-12","campbell county school district 1 | instructional assistant - spea | https://campbell.schoolspring.com/jobs/6003036","2026-11-27",FALSE
 "K-12","campbell county school district 1 | instructional assistant - special programs education assistant | https://campbell.schoolspring.com/jobs/5919045","2026-09-11",FALSE
-"K-12","campbell county school district 1 | instructional assistant - special programs education assistant | https://campbell.schoolspring.com/jobs/5999058","2026-11-20",FALSE
 "K-12","campbell county school district 1 | instructional assistant - special programs education assistant for students with high needs | https://campbell.schoolspring.com/jobs/5919125","2026-09-11",FALSE
 "K-12","campbell county school district 1 | instructional teacher assistant | https://campbell.schoolspring.com/jobs/6002747","2026-11-27",FALSE
 "K-12","campbell county school district 1 | orientation and mobility specialist | https://campbell.schoolspring.com/jobs/4949531","2025-02-14",TRUE
@@ -107,6 +104,7 @@
 "K-12","converse county school district 1 | classified substitutes | https://www.applitrack.com/ccsd1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2000","2026-10-23",FALSE
 "K-12","converse county school district 1 | crossing guard | https://www.applitrack.com/ccsd1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1994","2026-07-10",FALSE
 "K-12","converse county school district 1 | dhs custodian | https://www.applitrack.com/ccsd1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2018","2026-11-20",FALSE
+"K-12","converse county school district 1 | dms girls’ wrestling assistant coach | https://www.applitrack.com/ccsd1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2021","2026-12-08",FALSE
 "K-12","converse county school district 1 | dms head swim coach | https://www.applitrack.com/ccsd1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2020","2026-12-02",FALSE
 "K-12","converse county school district 1 | dms paraprofessional | https://www.applitrack.com/ccsd1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2019","2026-11-20",FALSE
 "K-12","converse county school district 1 | drc lifeguard | https://www.applitrack.com/ccsd1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1988","2026-06-05",FALSE
@@ -118,7 +116,6 @@
 "K-12","converse county school district 2 | occupational therapist | https://www.applitrack.com/converse2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=505","2026-10-23",FALSE
 "K-12","converse county school district 2 | special education paraprofessional/bus aide | https://www.applitrack.com/converse2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=511","2026-08-11",FALSE
 "K-12","converse county school district 2 | substitute teacher/aid/cook/custodian/bus driver/summer help | https://www.applitrack.com/converse2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=190","2024-08-02",TRUE
-"K-12","converse county school district 2 | technology support specialist | https://www.applitrack.com/converse2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=518","2026-11-06",FALSE
 "K-12","crook county school district 1 | head high school track coach - ss | https://crook1.schoolspring.com/jobs/5631238","2026-04-10",FALSE
 "K-12","crook county school district 1 | junior high boys basketball coach | https://crook1.schoolspring.com/jobs/5651350","2026-04-17",FALSE
 "K-12","crook county school district 1 | part-time custodian | https://crook1.schoolspring.com/jobs/5917696","2026-09-11",FALSE
@@ -135,7 +132,6 @@
 "K-12","fremont county school district 1 | 8th assistant volleyball coach | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2818","2026-11-06",FALSE
 "K-12","fremont county school district 1 | assistant boys soccer coach | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2821","2026-11-20",FALSE
 "K-12","fremont county school district 1 | assistant girls soccer coach | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2791","2026-08-21",FALSE
-"K-12","fremont county school district 1 | assistant girls wrestling coach | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2822","2026-11-24",FALSE
 "K-12","fremont county school district 1 | assistant nordic ski coach - multiple positions | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2814","2026-10-16",FALSE
 "K-12","fremont county school district 1 | assistant speech and debate coach | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2810","2026-10-02",FALSE
 "K-12","fremont county school district 1 | bus monitor | https://www.applitrack.com/fremontwy/onlineapp/jobpostings/view.asp?all=1","2026-08-11",FALSE
@@ -143,7 +139,6 @@
 "K-12","fremont county school district 1 | classroom substitute teachers | https://www.applitrack.com/fremontwy/onlineapp/jobpostings/view.asp?all=1","2026-08-11",FALSE
 "K-12","fremont county school district 1 | custodial substitutes | https://www.applitrack.com/fremontwy/onlineapp/jobpostings/view.asp?all=1","2026-08-11",FALSE
 "K-12","fremont county school district 1 | high school math teacher | https://www.applitrack.com/fremontwy/onlineapp/1BrowseFile.aspx?id=31781","2026-11-13",FALSE
-"K-12","fremont county school district 1 | high school sped resource paraprofessional | https://www.applitrack.com/fremontwy/onlineapp/jobpostings/view.asp?all=1","2026-08-11",FALSE
 "K-12","fremont county school district 1 | lifeguard (multiple positions) | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2796","2026-08-21",FALSE
 "K-12","fremont county school district 1 | substitute - classroom (at-will) | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2771","2026-07-10",FALSE
 "K-12","fremont county school district 1 | substitute bus/ activity driver (at-will) | https://www.applitrack.com/fremontwy/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2770","2026-07-10",FALSE
@@ -170,7 +165,7 @@
 "K-12","fremont county school district 21 | copy of physical education/health teacher - middle school | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1332","2026-09-25",FALSE
 "K-12","fremont county school district 21 | kitchen staff - cook | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1326","2026-08-28",FALSE
 "K-12","fremont county school district 21 | northern arapaho language teacher - secondary | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1327","2026-09-11",FALSE
-"K-12","fremont county school district 21 | paraprofessional (special education) | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1287","2026-03-27",FALSE
+"K-12","fremont county school district 21 | paraprofessional | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1287","2026-03-27",FALSE
 "K-12","fremont county school district 21 | physical education teacher k - 5 | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1324","2026-08-28",FALSE
 "K-12","fremont county school district 21 | physical education/health teacher - middle school | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1331","2026-10-23",FALSE
 "K-12","fremont county school district 21 | special education teachers | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1314","2026-04-10",FALSE
@@ -178,7 +173,6 @@
 "K-12","fremont county school district 21 | substitute cooks | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=190","2025-10-10",FALSE
 "K-12","fremont county school district 21 | substitute teacher | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1263","2026-10-30",FALSE
 "K-12","fremont county school district 21 | substitute teacher | https://www.applitrack.com/fortwashakieschool/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1333","2026-10-30",FALSE
-"K-12","fremont county school district 24 | cook | https://jobs.redroverk12.com/org/fremont24/opening/216382","2026-11-20",FALSE
 "K-12","fremont county school district 24 | substitute teacher | https://jobs.redroverk12.com/org/fremont24/opening/199697","2026-10-30",FALSE
 "K-12","fremont county school district 25 | bus aide | https://jobs.redroverk12.com/org/FCSD25/opening/194186","2026-11-13",FALSE
 "K-12","fremont county school district 25 | bus driver | https://jobs.redroverk12.com/org/FCSD25/opening/194189","2026-11-13",FALSE
@@ -190,6 +184,8 @@
 "K-12","fremont county school district 25 | homebound and district placement special education teacher (sped) | https://jobs.redroverk12.com/org/FCSD25/opening/194178","2026-12-02",FALSE
 "K-12","fremont county school district 25 | lifeguard | https://jobs.redroverk12.com/org/FCSD25/opening/194190","2026-11-13",FALSE
 "K-12","fremont county school district 25 | middle school assistant coach (soccer) | https://jobs.redroverk12.com/org/FCSD25/opening/219476","2026-12-04",FALSE
+"K-12","fremont county school district 25 | middle school head coach (soccer) | https://jobs.redroverk12.com/org/FCSD25/opening/220173","2026-12-08",FALSE
+"K-12","fremont county school district 25 | native american education coordinator | https://jobs.redroverk12.com/org/FCSD25/opening/220241","2026-12-08",FALSE
 "K-12","fremont county school district 25 | native american student advocate | https://jobs.redroverk12.com/org/FCSD25/opening/212979","2026-11-13",FALSE
 "K-12","fremont county school district 25 | para (sped bsp) | https://jobs.redroverk12.com/org/FCSD25/opening/211325","2026-11-13",FALSE
 "K-12","fremont county school district 25 | para (sped bsp) | https://jobs.redroverk12.com/org/FCSD25/opening/211329","2026-11-13",FALSE
@@ -199,6 +195,7 @@
 "K-12","fremont county school district 25 | para (sped ideal) | https://jobs.redroverk12.com/org/FCSD25/opening/211327","2026-11-13",FALSE
 "K-12","fremont county school district 25 | part time nurse | https://jobs.redroverk12.com/org/FCSD25/opening/216722","2026-11-20",FALSE
 "K-12","fremont county school district 25 | pool operator | https://jobs.redroverk12.com/org/FCSD25/opening/218974","2026-12-02",FALSE
+"K-12","fremont county school district 25 | riverton aquatic center supervisor | https://jobs.redroverk12.com/org/FCSD25/opening/220145","2026-12-08",FALSE
 "K-12","fremont county school district 25 | speech language pathologist | https://jobs.redroverk12.com/org/FCSD25/opening/194187","2026-10-23",FALSE
 "K-12","fremont county school district 25 | substitute bus driver | https://jobs.redroverk12.com/org/FCSD25/opening/194176","2026-11-13",FALSE
 "K-12","fremont county school district 25 | substitute custodian | https://jobs.redroverk12.com/org/FCSD25/opening/194146","2026-11-13",FALSE
@@ -224,7 +221,6 @@
 "K-12","goshen county school district 1 | future administrative positions | https://goshen.tedk12.com/hire/ViewJob.aspx?JobID=7","2026-01-09",FALSE
 "K-12","goshen county school district 1 | future substitute teacher positions | https://goshen.tedk12.com/hire/ViewJob.aspx?JobID=6","2026-01-09",FALSE
 "K-12","goshen county school district 1 | physical education/social studies teacher - lingle ft. laramie middle school | https://goshen.tedk12.com/hire/ViewJob.aspx?JobID=956","2026-12-04",FALSE
-"K-12","goshen county school district 1 | school secretary - torrington middle school | https://goshen.tedk12.com/hire/ViewJob.aspx?JobID=952","2026-11-27",FALSE
 "K-12","goshen county school district 1 | science teacher - torrington high school | https://goshen.tedk12.com/hire/ViewJob.aspx?JobID=954","2026-12-02",FALSE
 "K-12","goshen county school district 1 | speech language pathologist - district | https://goshen.tedk12.com/hire/ViewJob.aspx?JobID=664","2026-10-23",FALSE
 "K-12","goshen county school district 1 | substitute cook | https://goshen.tedk12.com/hire/ViewJob.aspx?JobID=906","2026-03-06",FALSE
@@ -253,10 +249,10 @@
 "K-12","laramie county school district 1 | applicant pool - substitute teacher [s035] | https://laramie1.schoolspring.com/jobs/5868375","2026-08-04",FALSE
 "K-12","laramie county school district 1 | assistant boys basketball coach [c110] | https://laramie1.schoolspring.com/jobs/5976219","2026-10-30",FALSE
 "K-12","laramie county school district 1 | assistant boys wrestling coach | https://laramie1.schoolspring.com/jobs/5967067","2026-10-23",FALSE
+"K-12","laramie county school district 1 | assistant football coach [c088] | https://laramie1.schoolspring.com/jobs/6013511","2026-12-08",FALSE
 "K-12","laramie county school district 1 | assistant head custodian - class 4 [cu01] | https://laramie1.schoolspring.com/jobs/5657340","2026-04-24",FALSE
 "K-12","laramie county school district 1 | assistant principal/athletic director - senior high [ba08] | https://laramie1.schoolspring.com/jobs/6007200","2026-12-04",FALSE
 "K-12","laramie county school district 1 | assistant wrestling coach [c168] | https://laramie1.schoolspring.com/jobs/5916585","2026-09-11",FALSE
-"K-12","laramie county school district 1 | attendance secretary - senior high - remainder 2026/2027 contract year only [ce19] | https://laramie1.schoolspring.com/jobs/6004757","2026-12-02",FALSE
 "K-12","laramie county school district 1 | building interventionist/sub | https://laramie1.schoolspring.com/jobs/5883766","2026-08-14",FALSE
 "K-12","laramie county school district 1 | custodial - general class 2 [cu04] | https://laramie1.schoolspring.com/jobs/5900719","2026-12-02",FALSE
 "K-12","laramie county school district 1 | custodial - head class 4 [cu07] | https://laramie1.schoolspring.com/jobs/5926492","2026-09-18",FALSE
@@ -300,6 +296,7 @@
 "K-12","laramie county school district 1 | elementary head basketball coach [c178] | https://laramie1.schoolspring.com/jobs/5991002","2026-11-13",FALSE
 "K-12","laramie county school district 1 | elementary head basketball coach [c178] | https://laramie1.schoolspring.com/jobs/5991006","2026-11-13",FALSE
 "K-12","laramie county school district 1 | facility technician - carpenter [ts07] | https://laramie1.schoolspring.com/jobs/6004771","2026-12-02",FALSE
+"K-12","laramie county school district 1 | graphics technician [ts33] | https://laramie1.schoolspring.com/jobs/6013147","2026-12-08",FALSE
 "K-12","laramie county school district 1 | head cross country coach - senior high [c084] | https://laramie1.schoolspring.com/jobs/6009611","2026-12-04",FALSE
 "K-12","laramie county school district 1 | head dance coach [c100] | https://laramie1.schoolspring.com/jobs/5967200","2026-10-23",FALSE
 "K-12","laramie county school district 1 | head track coach | https://laramie1.schoolspring.com/jobs/5956699","2026-10-16",FALSE
@@ -308,7 +305,6 @@
 "K-12","laramie county school district 1 | nutrition services production kitchen aid [nu02] | https://laramie1.schoolspring.com/jobs/5881399","2026-08-14",FALSE
 "K-12","laramie county school district 1 | nutrition services production kitchen aid [nu02] | https://laramie1.schoolspring.com/jobs/5985473","2026-11-06",FALSE
 "K-12","laramie county school district 1 | nutrition services production kitchen aid [nu02] | https://laramie1.schoolspring.com/jobs/5998395","2026-11-20",FALSE
-"K-12","laramie county school district 1 | nutrition services production kitchen aid {nu02] | https://laramie1.schoolspring.com/jobs/5998391","2026-11-20",FALSE
 "K-12","laramie county school district 1 | occupational therapist [xt06] | https://laramie1.schoolspring.com/jobs/5904419","2026-08-28",FALSE
 "K-12","laramie county school district 1 | para ehelper [xp08] | https://laramie1.schoolspring.com/jobs/5992561","2026-11-20",FALSE
 "K-12","laramie county school district 1 | paraeducator affective needs [xp09] | https://laramie1.schoolspring.com/jobs/5962827","2026-10-23",FALSE
@@ -325,7 +321,6 @@
 "K-12","laramie county school district 1 | paraeducator special needs life skills [xp09] | https://laramie1.schoolspring.com/jobs/6006453","2026-12-02",FALSE
 "K-12","laramie county school district 1 | physical therapist [xt07] | https://laramie1.schoolspring.com/jobs/5415796","2026-05-07",FALSE
 "K-12","laramie county school district 1 | physical therapy assistant [xi03] | https://laramie1.schoolspring.com/jobs/5904408","2026-08-28",FALSE
-"K-12","laramie county school district 1 | resource teacher - 2026/2027 contract year only [xt21] | https://laramie1.schoolspring.com/jobs/5989972","2026-11-13",FALSE
 "K-12","laramie county school district 1 | resource teacher - remainder 2026/2027 contract year only [xt21] | https://laramie1.schoolspring.com/jobs/5969070","2026-10-23",FALSE
 "K-12","laramie county school district 1 | school psychologist [xa01] | https://laramie1.schoolspring.com/jobs/5821651","2026-07-10",FALSE
 "K-12","laramie county school district 1 | school psychologist intern [xt32] | https://laramie1.schoolspring.com/jobs/5870017","2026-08-04",FALSE
@@ -341,6 +336,7 @@
 "K-12","laramie county school district 1 | student sweeper [st05] | https://laramie1.schoolspring.com/jobs/5743405","2026-08-11",FALSE
 "K-12","laramie county school district 1 | student sweeper [st05] | https://laramie1.schoolspring.com/jobs/5900537","2026-08-28",FALSE
 "K-12","laramie county school district 1 | student sweeper [st05] | https://laramie1.schoolspring.com/jobs/5998407","2026-11-24",FALSE
+"K-12","laramie county school district 1 | student sweeper [st05] | https://laramie1.schoolspring.com/jobs/6013017","2026-12-08",FALSE
 "K-12","laramie county school district 1 | sub-custodian [s010] | https://laramie1.schoolspring.com/jobs/5999665","2026-11-24",FALSE
 "K-12","laramie county school district 1 | substitute on-call nutrition services aid [s020] | https://laramie1.schoolspring.com/jobs/5791475","2026-06-26",FALSE
 "K-12","laramie county school district 1 | title 1 tutor - 2026/2027 contract year only [m420] | https://laramie1.schoolspring.com/jobs/5999948","2026-11-24",FALSE
@@ -361,6 +357,7 @@
 "K-12","laramie county school district 2 | substitute school nurse | https://laramie2.schoolspring.com/jobs/5375139","2025-09-19",FALSE
 "K-12","laramie county school district 2 | substitute teacher | https://laramie2.schoolspring.com/jobs/4962986","2025-01-31",FALSE
 "K-12","laramie montessori charter school | montessori school substitute teacher | https://recruiting.paylocity.com/recruiting/jobs/Details/4425938","2026-08-21",FALSE
+"K-12","laramie montessori charter school | pre-k/kindergarten assistant teacher | https://recruiting.paylocity.com/recruiting/jobs/Details/4713675","2026-12-08",FALSE
 "K-12","laramie montessori charter school | school counselor | https://recruiting.paylocity.com/recruiting/jobs/Details/4552362","2026-10-02",FALSE
 "K-12","lincoln county school district 1 | assistant high school track coach | https://jobs.redroverk12.com/org/3415/opening/169532","2026-09-04",FALSE
 "K-12","lincoln county school district 1 | assistant high school wrestling coach | https://jobs.redroverk12.com/org/3415/opening/169496","2026-09-04",FALSE
@@ -398,23 +395,23 @@
 "K-12","natrona school district 1 | assistant alpine ski coach | https://natronaschools.schoolspring.com/jobs/6005191","2026-12-02",FALSE
 "K-12","natrona school district 1 | bus driver -175 day | https://natronaschools.schoolspring.com/jobs/5840836","2026-07-24",FALSE
 "K-12","natrona school district 1 | casper mountain science program intern | https://natronaschools.schoolspring.com/jobs/5990768","2026-11-13",FALSE
+"K-12","natrona school district 1 | cca 7th grade boys basketball aide | https://natronaschools.schoolspring.com/jobs/6010590","2026-12-08",FALSE
 "K-12","natrona school district 1 | cca boys 8th grade basketball aide | https://natronaschools.schoolspring.com/jobs/5958591","2026-10-16",FALSE
-"K-12","natrona school district 1 | cca fls education support specialist | https://natronaschools.schoolspring.com/jobs/5996975","2026-11-20",FALSE
+"K-12","natrona school district 1 | cca co-ed head swim coach | https://natronaschools.schoolspring.com/jobs/6010734","2026-12-08",FALSE
 "K-12","natrona school district 1 | centennial cafeteria preparation technician | https://natronaschools.schoolspring.com/jobs/5963647","2026-10-23",FALSE
 "K-12","natrona school district 1 | centennial cafeteria technician | https://natronaschools.schoolspring.com/jobs/5843272","2026-07-24",FALSE
 "K-12","natrona school district 1 | centennial education support personnel | https://natronaschools.schoolspring.com/jobs/5954410","2026-10-09",FALSE
 "K-12","natrona school district 1 | classified substitute 2026-2027 school year | https://natronaschools.schoolspring.com/jobs/5635568","2026-06-19",FALSE
+"K-12","natrona school district 1 | cms boys ""c"" team basketball aide | https://natronaschools.schoolspring.com/jobs/6011147","2026-12-08",FALSE
 "K-12","natrona school district 1 | cms girls wrestling aide | https://natronaschools.schoolspring.com/jobs/5861915","2026-07-31",FALSE
 "K-12","natrona school district 1 | cms head swim coach | https://natronaschools.schoolspring.com/jobs/5994562","2026-11-20",FALSE
-"K-12","natrona school district 1 | cms ils education support specialist beginning for the 26-27 school year | https://natronaschools.schoolspring.com/jobs/5731207","2026-05-29",FALSE
+"K-12","natrona school district 1 | cms ils education support specialist | https://natronaschools.schoolspring.com/jobs/5731207","2026-05-29",FALSE
 "K-12","natrona school district 1 | cottonwood part time education support personnel/cafeteria technician | https://natronaschools.schoolspring.com/jobs/5912668","2026-09-04",FALSE
 "K-12","natrona school district 1 | cottonwood substitute on daily assignment | https://natronaschools.schoolspring.com/jobs/5949335","2026-10-09",FALSE
 "K-12","natrona school district 1 | cottonwood tutor for the 2026-2027 school year only | https://natronaschools.schoolspring.com/jobs/5963777","2026-10-23",FALSE
-"K-12","natrona school district 1 | crest hill education support personnel | https://natronaschools.schoolspring.com/jobs/6004749","2026-12-02",FALSE
 "K-12","natrona school district 1 | cyms 8th grade boys basketball aide | https://natronaschools.schoolspring.com/jobs/6004591","2026-12-02",FALSE
 "K-12","natrona school district 1 | cyms 8th grade c team boys basketball coach for the 26-27 school year only | https://natronaschools.schoolspring.com/jobs/6004596","2026-12-02",FALSE
 "K-12","natrona school district 1 | cyms girls wrestling head coach | https://natronaschools.schoolspring.com/jobs/5945344","2026-10-02",FALSE
-"K-12","natrona school district 1 | day school education support specialist - cafeteria technician | https://natronaschools.schoolspring.com/jobs/5980293","2026-11-06",FALSE
 "K-12","natrona school district 1 | dean morgan - cafeteria technician | https://natronaschools.schoolspring.com/jobs/6002949","2026-11-27",FALSE
 "K-12","natrona school district 1 | dean morgan basketball aide - girls | https://natronaschools.schoolspring.com/jobs/5896250","2026-08-21",FALSE
 "K-12","natrona school district 1 | dean morgan basketball aide - girls 6th grade | https://natronaschools.schoolspring.com/jobs/5941810","2026-10-02",FALSE
@@ -439,11 +436,16 @@
 "K-12","natrona school district 1 | kwhs cafeteria technician | https://natronaschools.schoolspring.com/jobs/5969670","2026-10-23",FALSE
 "K-12","natrona school district 1 | kwhs education support personnel | https://natronaschools.schoolspring.com/jobs/5901421","2026-08-28",FALSE
 "K-12","natrona school district 1 | landscape and support services specialist | https://natronaschools.schoolspring.com/jobs/5951424","2026-10-09",FALSE
+"K-12","natrona school district 1 | lincoln elementary education support personnel / cafeteria technician | https://natronaschools.schoolspring.com/jobs/5995136","2026-11-20",FALSE
 "K-12","natrona school district 1 | lincoln part-time tutor for the 2026-27 school year only | https://natronaschools.schoolspring.com/jobs/5954438","2026-10-09",FALSE
 "K-12","natrona school district 1 | manor heights base classroom education support specialist | https://natronaschools.schoolspring.com/jobs/5884248","2026-08-14",FALSE
 "K-12","natrona school district 1 | midwest jh football aide | https://natronaschools.schoolspring.com/jobs/5810756","2026-07-03",FALSE
 "K-12","natrona school district 1 | midwest school pep and spirit club sponsor. | https://natronaschools.schoolspring.com/jobs/5986013","2026-11-13",FALSE
 "K-12","natrona school district 1 | midwest schools - education support personnel / office and records | https://natronaschools.schoolspring.com/jobs/6008531","2026-12-04",FALSE
+"K-12","natrona school district 1 | nchs army jrotc teacher beginning the 2027-2028 school year | https://natronaschools.schoolspring.com/jobs/6011104","2026-12-08",FALSE
+"K-12","natrona school district 1 | nchs custodian | https://natronaschools.schoolspring.com/jobs/6012600","2026-12-08",FALSE
+"K-12","natrona school district 1 | nchs education support specialist/education support personnel | https://natronaschools.schoolspring.com/jobs/6010588","2026-12-08",FALSE
+"K-12","natrona school district 1 | nchs head football coach | https://natronaschools.schoolspring.com/jobs/6011149","2026-12-08",FALSE
 "K-12","natrona school district 1 | nchs nordic ski assistant coach | https://natronaschools.schoolspring.com/jobs/5748166","2026-06-05",FALSE
 "K-12","natrona school district 1 | occupational therapist beginning the 2026-2027 school year | https://natronaschools.schoolspring.com/jobs/5713654","2026-05-15",FALSE
 "K-12","natrona school district 1 | oregon trail lead custodian | https://natronaschools.schoolspring.com/jobs/6007796","2026-12-04",FALSE
@@ -451,6 +453,7 @@
 "K-12","natrona school district 1 | physical therapist to begin 2026-2027 school year | https://natronaschools.schoolspring.com/jobs/5593854","2026-03-20",FALSE
 "K-12","natrona school district 1 | pineview cafeteria technician / education support personnel / education support specialist | https://natronaschools.schoolspring.com/jobs/5974716","2026-10-30",FALSE
 "K-12","natrona school district 1 | pineview education support specialist (fls) | https://natronaschools.schoolspring.com/jobs/6002942","2026-11-27",FALSE
+"K-12","natrona school district 1 | rhs education support specialist (ils) | https://natronaschools.schoolspring.com/jobs/6010477","2026-12-08",FALSE
 "K-12","natrona school district 1 | seasonal grounds worker | https://natronaschools.schoolspring.com/jobs/5622017","2026-04-03",FALSE
 "K-12","natrona school district 1 | special education teacher beginning the 2026-27 school year | https://natronaschools.schoolspring.com/jobs/5724139","2026-05-22",FALSE
 "K-12","natrona school district 1 | speech language pathology assistant | https://natronaschools.schoolspring.com/jobs/5881453","2026-08-14",FALSE
@@ -458,16 +461,15 @@
 "K-12","natrona school district 1 | substitute custodian | https://natronaschools.schoolspring.com/jobs/5635574","2026-04-17",FALSE
 "K-12","natrona school district 1 | substitute nurse | https://natronaschools.schoolspring.com/jobs/5635555","2026-04-17",FALSE
 "K-12","natrona school district 1 | substitute teacher 2026-2027 school year | https://natronaschools.schoolspring.com/jobs/5635564","2026-06-05",FALSE
+"K-12","natrona school district 1 | teacher of the deaf beginning the 2027-2028 school year | https://natronaschools.schoolspring.com/jobs/6011106","2026-12-08",FALSE
 "K-12","natrona school district 1 | transportation support personnel | https://natronaschools.schoolspring.com/jobs/5840826","2026-07-24",FALSE
 "K-12","natrona school district 1 | verda james elementary dual language immersion spanish for the 2027-2028 school year | https://natronaschools.schoolspring.com/jobs/6010222","2026-12-04",FALSE
 "K-12","niobrara county school district 1 | bus driver substitutes | https://www.growingluskleaders.org/page/human-resources","2026-08-03",FALSE
 "K-12","niobrara county school district 1 | custodial substitute | https://www.growingluskleaders.org/page/human-resources","2026-08-03",FALSE
-"K-12","niobrara county school district 1 | k-12 band teacher | https://www.growingluskleaders.org/page/human-resources","2026-08-11",FALSE
 "K-12","niobrara county school district 1 | kitchen support staff substitute helper | https://www.growingluskleaders.org/page/human-resources","2026-11-13",FALSE
 "K-12","niobrara county school district 1 | music/band teacher | https://www.growingluskleaders.org/page/human-resources","2026-08-03",FALSE
 "K-12","niobrara county school district 1 | sped paraprofessional | https://www.growingluskleaders.org/page/human-resources","2026-04-24",FALSE
-"K-12","park county school district 1 | coordinator of special services (special education) | https://www.applitrack.com/park1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=696","2026-11-13",FALSE
-"K-12","park county school district 1 | elementary paraeducator | https://www.applitrack.com/park1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=699","2026-11-20",FALSE
+"K-12","park county school district 1 | job coach paraeducator – powell high school | https://www.applitrack.com/park1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=701","2026-12-08",FALSE
 "K-12","park county school district 1 | special education paraeducator | https://www.applitrack.com/park1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=700","2026-12-04",FALSE
 "K-12","park county school district 1 | substitute bus driver | https://www.applitrack.com/park1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=396","2025-11-21",FALSE
 "K-12","park county school district 1 | substitute custodian | https://www.applitrack.com/park1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=582","2024-08-02",FALSE
@@ -475,14 +477,11 @@
 "K-12","park county school district 1 | substitute school nurse | https://www.applitrack.com/park1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=631","2025-09-19",FALSE
 "K-12","park county school district 1 | substitute teacher | https://www.applitrack.com/park1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=580","2024-08-02",FALSE
 "K-12","park county school district 16 | school guidance counselor | https://pcsd16.com/271372_2","2026-05-15",FALSE
-"K-12","park county school district 6 | asd special education teacher | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1026","2026-10-23",FALSE
 "K-12","park county school district 6 | bus aide | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1067","2026-07-24",FALSE
 "K-12","park county school district 6 | crossing guard | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1066","2026-07-24",FALSE
-"K-12","park county school district 6 | custodian (2) positions | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1093","2026-11-20",FALSE
 "K-12","park county school district 6 | elementary para educator | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1095","2026-11-27",FALSE
 "K-12","park county school district 6 | elementary title i paraeducator | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1091","2026-11-20",FALSE
 "K-12","park county school district 6 | high school guidance counselor | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1089","2026-10-23",FALSE
-"K-12","park county school district 6 | kinderboost elementary para educator (part time) | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1074","2026-07-31",FALSE
 "K-12","park county school district 6 | permanent support specialist - special education | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1096","2026-12-02",FALSE
 "K-12","park county school district 6 | route driver | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1068","2026-07-24",FALSE
 "K-12","park county school district 6 | substitute custodian 2026-2027 school year | https://www.applitrack.com/park6/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1057","2026-07-10",FALSE
@@ -497,7 +496,7 @@
 "K-12","platte county school district 1 | food service subs | https://www.platte1.org/89574_1","2026-08-14",FALSE
 "K-12","platte county school district 1 | full time custodian | https://platte1.org/89574_1","2026-11-20",FALSE
 "K-12","platte county school district 1 | hiring subs | https://www.platte1.org/89574_1","2026-08-03",FALSE
-"K-12","platte county school district 1 | middle school assistant boys basketball coach closes 12/1 | https://platte1.org/89574_1","2026-11-20",FALSE
+"K-12","platte county school district 1 | middle school assistant boys basketball coach | https://platte1.org/89574_1","2026-12-08",FALSE
 "K-12","platte county school district 1 | seeking substitutes | https://www.platte1.org/89574_1","2026-08-03",FALSE
 "K-12","platte county school district 1 | speech aide | https://www.platte1.org/89574_1","2026-08-21",FALSE
 "K-12","platte county school district 1 | student custodian | https://www.platte1.org/89574_1","2026-11-13",FALSE
@@ -534,8 +533,6 @@
 "K-12","sheridan county school district 2 | bus driver - districtwide | https://www.applitrack.com/scsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1611","2026-05-15",FALSE
 "K-12","sheridan county school district 2 | office paraprofessional and after school program paraprofessional | https://www.applitrack.com/scsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1697","2026-12-04",FALSE
 "K-12","sheridan county school district 2 | paraprofessional - special education | https://www.applitrack.com/scsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1692","2026-12-02",FALSE
-"K-12","sheridan county school district 2 | principals administrative assistant | https://www.applitrack.com/scsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1694","2026-11-27",FALSE
-"K-12","sheridan county school district 2 | sheridan high school assistant girls soccer coach | https://www.applitrack.com/scsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1633","2026-06-12",FALSE
 "K-12","sheridan county school district 2 | shs assistant softball coach | https://www.applitrack.com/scsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1634","2026-06-12",FALSE
 "K-12","sheridan county school district 2 | substitute bus driver | https://www.applitrack.com/scsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1494","2025-10-10",FALSE
 "K-12","sheridan county school district 2 | substitute bus paraprofessional - districtwide | https://www.applitrack.com/scsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=1438","2025-05-02",FALSE
@@ -548,10 +545,10 @@
 "K-12","sheridan county school district 3 | junior high assistant girls basketball coach | https://www.sheridan3.com/page/hr-and-career-opportunities","2026-11-13",FALSE
 "K-12","sheridan county school district 3 | substitute custodial positions | https://www.sheridan3.com/page/hr-and-career-opportunities","2026-11-13",FALSE
 "K-12","snowy range academy | long-term substitute school counselor | https://www.snowyrangeacademy.org/careers","2026-10-16",FALSE
-"K-12","stride learning center | certified occupational therapist assistant (cota) part c | https://www.canva.com/design/DAHEI9Sgcj4/IzeErc4EpauXuBq-7owhZw/view?utm_content=DAHEI9Sgcj4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd8e44e3ab3","2026-11-13",FALSE
 "K-12","stride learning center | child development/early interventionist part c | https://www.canva.com/design/DAHEI9Sgcj4/IzeErc4EpauXuBq-7owhZw/view?utm_content=DAHEI9Sgcj4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd8e44e3ab3","2026-11-13",FALSE
 "K-12","stride learning center | early childhood special education teacher part b | https://www.canva.com/design/DAHEI9Sgcj4/IzeErc4EpauXuBq-7owhZw/view?utm_content=DAHEI9Sgcj4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd8e44e3ab3","2026-11-13",FALSE
 "K-12","stride learning center | occupational therapist, part b | https://www.canva.com/design/DAHEI9Sgcj4/IzeErc4EpauXuBq-7owhZw/view?utm_content=DAHEI9Sgcj4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd8e44e3ab3","2026-09-25",FALSE
+"K-12","stride learning center | occupational therapist, part c | https://www.canva.com/design/DAHEI9Sgcj4/IzeErc4EpauXuBq-7owhZw/view?utm_content=DAHEI9Sgcj4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd8e44e3ab3","2026-09-25",FALSE
 "K-12","stride learning center | physical therapist assistant (pt-a) part c | https://www.canva.com/design/DAHEI9Sgcj4/IzeErc4EpauXuBq-7owhZw/view?utm_content=DAHEI9Sgcj4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd8e44e3ab3","2026-11-13",FALSE
 "K-12","stride learning center | speech language pathologist, part b | https://www.canva.com/design/DAHEI9Sgcj4/IzeErc4EpauXuBq-7owhZw/view?utm_content=DAHEI9Sgcj4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd8e44e3ab3","2026-09-25",FALSE
 "K-12","sublette county school district 1 | elementary school paraprofessional | https://docs.google.com/document/d/1tyd8NZidEwDOwqjMehze293zRdTh5n2-dVSbJG-SF-k/edit?tab=t.0","2026-11-20",FALSE
@@ -608,6 +605,7 @@
 "K-12","sweetwater county school district 1 | nutrition services assistant | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5964","2026-11-13",FALSE
 "K-12","sweetwater county school district 1 | nutrition services fresh fruit and vegetables program assistant | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5949","2026-10-23",FALSE
 "K-12","sweetwater county school district 1 | nutrition services substitute | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5840","2026-06-19",FALSE
+"K-12","sweetwater county school district 1 | nutrition services van driver | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5975","2026-12-08",FALSE
 "K-12","sweetwater county school district 1 | office paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5969","2026-11-24",FALSE
 "K-12","sweetwater county school district 1 | one-on-one paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5729","2026-03-20",FALSE
 "K-12","sweetwater county school district 1 | one-on-one paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5819","2026-05-22",FALSE
@@ -617,6 +615,7 @@
 "K-12","sweetwater county school district 1 | one-on-one special programs paraprofessional (alternative communications program) | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5961","2026-11-13",FALSE
 "K-12","sweetwater county school district 1 | part-time tanf paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5940","2026-10-16",FALSE
 "K-12","sweetwater county school district 1 | resource paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5879","2026-08-14",FALSE
+"K-12","sweetwater county school district 1 | resource room paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5974","2026-12-08",FALSE
 "K-12","sweetwater county school district 1 | resource teacher (4) | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5960","2026-11-06",FALSE
 "K-12","sweetwater county school district 1 | resource teacher | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5924","2026-10-02",FALSE
 "K-12","sweetwater county school district 1 | rshs assistant coach - boys swim | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5968","2026-11-20",FALSE
@@ -635,20 +634,19 @@
 "K-12","sweetwater county school district 1 | special education building paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5894","2026-10-30",FALSE
 "K-12","sweetwater county school district 1 | special education building paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5900","2026-11-06",FALSE
 "K-12","sweetwater county school district 1 | special education building paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5901","2026-11-06",FALSE
-"K-12","sweetwater county school district 1 | special programs (alternative academics program) paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5947","2026-10-23",FALSE
+"K-12","sweetwater county school district 1 | special programs (alternative academics program) paraprofessional (2) | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5947","2026-10-23",FALSE
+"K-12","sweetwater county school district 1 | special programs (alternative behavior program) paraprofessional (2) | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5973","2026-12-08",FALSE
 "K-12","sweetwater county school district 1 | special programs one-on-one alternative academics program paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5972","2026-12-02",FALSE
 "K-12","sweetwater county school district 1 | special programs paraprofessional (alternative communications program) | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5708","2026-03-06",FALSE
 "K-12","sweetwater county school district 1 | special programs paraprofessional | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5837","2026-08-28",FALSE
 "K-12","sweetwater county school district 1 | substitute - head start | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=2958","2024-08-02",TRUE
 "K-12","sweetwater county school district 1 | substitute nutrition services van driver | https://www.applitrack.com/sweetwater/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=5914","2026-09-11",FALSE
-"K-12","sweetwater county school district 2 | basic life skills paraprofessional | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=906","2026-11-24",FALSE
 "K-12","sweetwater county school district 2 | bus aide | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=904","2026-11-13",FALSE
 "K-12","sweetwater county school district 2 | bus driver | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=877","2026-07-17",FALSE
 "K-12","sweetwater county school district 2 | grhs assistant girls soccer coach | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=751","2026-10-23",FALSE
 "K-12","sweetwater county school district 2 | grhs asst boys swimming diving coach | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=835","2026-10-23",FALSE
 "K-12","sweetwater county school district 2 | grhs asst girls swimming diving coach | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=866","2026-10-23",FALSE
 "K-12","sweetwater county school district 2 | lincoln middle school assistant boys swimming coach | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=838","2026-10-23",FALSE
-"K-12","sweetwater county school district 2 | lms assistant girls wrestling coach | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=890","2026-08-03",FALSE
 "K-12","sweetwater county school district 2 | substitute bus aide | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=882","2026-07-17",FALSE
 "K-12","sweetwater county school district 2 | substitute bus driver | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=878","2026-07-17",FALSE
 "K-12","sweetwater county school district 2 | substitute custodian | https://www.applitrack.com/swcsd2/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=880","2026-07-17",FALSE
@@ -671,6 +669,7 @@
 "K-12","uinta county school district 1 | substitute custodians | https://www.applitrack.com/uinta/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=921","2026-04-17",FALSE
 "K-12","uinta county school district 4 | bus assistant | https://www.uinta4.com/departments/business_office/job_opportunities/current_openings","2026-08-21",FALSE
 "K-12","uinta county school district 4 | k-12 special education teacher | https://www.uinta4.com/departments/business_office/job_opportunities/current_openings","2026-08-11",FALSE
+"K-12","uinta county school district 4 | lunchroom worker part-time | https://www.uinta4.com/departments/business_office/job_opportunities/current_openings","2026-12-08",FALSE
 "K-12","uinta county school district 4 | school bus route driver | https://www.uinta4.com/departments/business_office/job_opportunities/current_openings","2026-06-26",FALSE
 "K-12","uinta county school district 6 | full time custodian | https://sites.google.com/lymanschools.org/ucsd6/home/job-openings","2026-11-13",FALSE
 "K-12","uinta county school district 6 | high school boys assistant swim coach | https://sites.google.com/lymanschools.org/ucsd6/home/job-openings","2026-06-12",FALSE
@@ -690,10 +689,9 @@
 "K-12","washakie county school district 1 | substitute housekeeper | https://www.applitrack.com/washakie1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=336","2024-08-02",TRUE
 "K-12","washakie county school district 1 | substitute paraeducator | https://www.applitrack.com/washakie1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=182","2024-08-02",TRUE
 "K-12","washakie county school district 1 | substitute teacher | https://www.applitrack.com/washakie1/onlineapp/default.aspx?AppliTrackLayoutMode=detail&AppliTrackJobId=183","2024-08-02",TRUE
-"K-12","washakie county school district 2 | assistant high school girls basketball coach | https://www.wsh2.k12.wy.us/apps/pages/index.jsp?uREC_ID=440610&type=d&pREC_ID=1008214","2026-11-20",FALSE
+"K-12","washakie county school district 2 | assistant middle school boys basketball coach | https://www.wsh2.k12.wy.us/apps/pages/index.jsp?uREC_ID=440610&type=d&pREC_ID=1008214","2026-12-08",FALSE
 "K-12","weston county school district 1 | assistant boys soccer coach | https://4.files.edl.io/4384/03/16/26/212433-9a8397c1-6200-4f9f-a053-c2759748eae0.pdf","2026-11-20",FALSE
 "K-12","weston county school district 1 | custodial-kitchensubs | https://4.files.edl.io/45b7/03/16/26/212939-510ddbbc-b714-496f-a8e4-187d3b70c790.pdf","2026-10-23",TRUE
-"K-12","weston county school district 1 | head middle school girls soccer coach | https://4.files.edl.io/8bd6/02/23/26/173725-39dfc4e5-6158-4a74-bd68-7d45ace411bc.pdf","2026-08-11",FALSE
 "K-12","weston county school district 1 | hs assistant cross country coach | https://4.files.edl.io/2cc1/05/21/26/163313-33c2bcab-eb64-4cc8-b5ad-80a957e34cbf.docx","2026-10-23",TRUE
 "K-12","weston county school district 1 | hs assistant girls basketball coach | https://4.files.edl.io/0f56/11/10/26/171847-0634a06e-2b92-4c9d-98b6-554337dc0c31.pdf","2026-11-13",FALSE
 "K-12","weston county school district 1 | middle school assistant girls’ wrestling coach | https://4.files.edl.io/a2d0/10/16/26/161625-27626bad-abcf-4a47-8918-410ca02365aa.pdf","2026-10-23",TRUE
@@ -707,7 +705,6 @@
 "K-12","weston county school district 1 | sub bus drivers | https://4.files.edl.io/f19b/03/16/26/213029-ddb3b5c3-5d53-4294-b258-71b6c34ed1bb.pdf","2026-10-23",TRUE
 "K-12","weston county school district 1 | substitutes | https://4.files.edl.io/8542/03/16/26/212848-bd614226-294b-46e2-a8be-bfa840c14b22.pdf","2026-10-23",TRUE
 "K-12","weston county school district 1 | wcsd#1 superintendent vacancy | https://4.files.edl.io/f3e3/10/02/26/163512-2878dbb9-4006-4258-8750-25016e6b1041.pdf","2026-10-23",TRUE
-"K-12","weston county school district 7 | golf coach | https://drive.google.com/file/d/1jAS7vauwTMaqG8MBQuz9oGReZEI-27E8/view?usp=sharing","2026-08-11",FALSE
 "K-12","weston county school district 7 | substitute bus driver (cdl preferred but willing to train) | https://www.weston7.org/o/wcsd/page/employment","2026-09-04",TRUE
 "K-12","weston county school district 7 | substitute custodian | https://www.weston7.org/o/wcsd/page/employment","2024-10-18",FALSE
 "K-12","weston county school district 7 | substitute lunchroom cook | https://www.weston7.org/o/wcsd/page/employment","2025-07-25",FALSE
@@ -744,6 +741,7 @@
 "HE","central wyoming college | academic coach talent search | https://www.schooljobs.com/careers/cwc/jobs/5473025/academic-coach-talent-search","2026-09-04",FALSE
 "HE","central wyoming college | adjunct | https://www.schooljobs.com/careers/cwc/jobs/4125290/adjunct","2024-11-01",FALSE
 "HE","central wyoming college | adjunct- general for jackson | https://www.schooljobs.com/careers/cwc/jobs/4503058/adjunct-general-for-jackson","2024-11-01",FALSE
+"HE","central wyoming college | adjunct-nursing instructor | https://www.schooljobs.com/careers/cwc/jobs/5572116/adjunct-nursing-instructor","2026-12-08",FALSE
 "HE","central wyoming college | administrative assistant iii- liberal arts & social sciences | https://www.schooljobs.com/careers/cwc/jobs/5565242/administrative-assistant-iii-liberal-arts-social-sciences","2026-12-02",FALSE
 "HE","central wyoming college | ag and equine facility director | https://www.schooljobs.com/careers/cwc/jobs/5533689/ag-and-equine-facility-director","2026-10-30",FALSE
 "HE","central wyoming college | bus driver | https://www.schooljobs.com/careers/cwc/jobs/5282562/bus-driver","2026-03-27",FALSE
@@ -753,8 +751,10 @@
 "HE","central wyoming college | instructional technology specialist | https://www.schooljobs.com/careers/cwc/jobs/5530968/instructional-technology-specialist","2026-10-30",FALSE
 "HE","central wyoming college | livestock technician | https://www.schooljobs.com/careers/cwc/jobs/5429336/livestock-technician","2026-07-31",FALSE
 "HE","central wyoming college | nursing instructor | https://www.schooljobs.com/careers/cwc/jobs/5283374/nursing-instructor","2026-03-27",FALSE
+"HE","central wyoming college | sip-arc bilingual success coach | https://www.schooljobs.com/careers/cwc/jobs/5571657/sip-arc-bilingual-success-coach","2026-12-08",FALSE
 "HE","central wyoming college | social work/human services instructor | https://www.schooljobs.com/careers/cwc/jobs/5539256/social-work-human-services-instructor","2026-11-06",FALSE
 "HE","central wyoming college | student employment (pool of candidates) | https://www.schooljobs.com/careers/cwc/jobs/4321466/student-employment-pool-of-candidates","2024-11-15",FALSE
+"HE","central wyoming college | workforce trainer/program coordinator | https://www.schooljobs.com/careers/cwc/jobs/5571978/workforce-trainer-program-coordinator","2026-12-08",FALSE
 "HE","eastern wyoming community college | adjunct agriculture instructor | https://ewc.peopleadmin.com/postings/1952","2026-06-26",FALSE
 "HE","eastern wyoming community college | adjunct arts, humantities, social & behavioral sciences instructor | https://ewc.peopleadmin.com/postings/1950","2026-06-26",FALSE
 "HE","eastern wyoming community college | adjunct business instructor | https://ewc.peopleadmin.com/postings/1936","2026-06-05",FALSE
@@ -865,8 +865,8 @@
 "HE","northwest college | foundation accountant | https://northwestcollege.simplehire.com/postings/2727","2026-12-02",FALSE
 "HE","sheridan college | (student position) afterschool group leader (k-5th grade) - ymca | https://jobs.sheridan.edu/postings/4687","2026-08-04",FALSE
 "HE","sheridan college | (student position) business department assistant | https://jobs.sheridan.edu/postings/4775","2026-09-04",FALSE
-"HE","sheridan college | (student position) cat care specialist, second chance sheridan cat rescue | https://jobs.sheridan.edu/postings/4752","2026-08-28",FALSE
 "HE","sheridan college | (student position) childcare preschool assistant-ymca | https://jobs.sheridan.edu/postings/4678","2026-08-04",FALSE
+"HE","sheridan college | (student position) cnc manufacturing lab assistant | https://jobs.sheridan.edu/postings/4848","2026-12-08",FALSE
 "HE","sheridan college | (student position) dental hygiene program assistant | https://jobs.sheridan.edu/postings/4836","2026-12-04",FALSE
 "HE","sheridan college | (student position) diesel tech lab assistant | https://jobs.sheridan.edu/postings/4786","2026-09-18",FALSE
 "HE","sheridan college | (student position) enrollment services assistant | https://jobs.sheridan.edu/postings/4500","2026-04-10",FALSE
@@ -877,6 +877,7 @@
 "HE","sheridan college | (student position) nursing program assistant | https://jobs.sheridan.edu/postings/4757","2026-08-28",FALSE
 "HE","sheridan college | (student position) peer tutor | https://jobs.sheridan.edu/postings/4523","2026-04-17",FALSE
 "HE","sheridan college | (student position) production assistant- piney island native plants | https://jobs.sheridan.edu/postings/4781","2026-09-11",FALSE
+"HE","sheridan college | (student position) prototyping lab assistant | https://jobs.sheridan.edu/postings/4846","2026-12-08",FALSE
 "HE","sheridan college | (student position) research assistant | https://jobs.sheridan.edu/postings/4801","2026-10-02",FALSE
 "HE","sheridan college | (student position) science lab assistant | https://jobs.sheridan.edu/postings/4511","2026-04-10",FALSE
 "HE","sheridan college | (student position) wca gallery assistant | https://jobs.sheridan.edu/postings/4507","2026-04-10",FALSE
@@ -932,6 +933,7 @@
 "HE","sheridan college | wright jr./sr. high school academic coach, gear up wyoming program (part-time non-benefitted) | https://jobs.sheridan.edu/postings/4737","2026-08-21",FALSE
 "HE","university of wyoming | academic advising professional, senior - school of nursing | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262909","2026-10-23",FALSE
 "HE","university of wyoming | account and project manager - manufacturing works | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262992","2026-11-06",FALSE
+"HE","university of wyoming | accounting associate, senior - engineering & physical sciences deans office | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263215","2026-12-08",FALSE
 "HE","university of wyoming | admissions representative - admissions | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263042","2026-11-13",FALSE
 "HE","university of wyoming | animal care technician iii - science institute | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262826","2026-10-09",FALSE
 "HE","university of wyoming | area supervisor - retail campus dining | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262914","2026-10-23",FALSE
@@ -952,6 +954,7 @@
 "HE","university of wyoming | assistant professor - teacher/artist of trumpet, music | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262847","2026-10-16",FALSE
 "HE","university of wyoming | assistant professor - zoology & physiology (aquatic ecosystem ecology) | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262779","2026-10-09",FALSE
 "HE","university of wyoming | assistant professor - zoology & physiology (biometrician) | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263005","2026-11-06",FALSE
+"HE","university of wyoming | assistant professor of agricultural production economics - agricultural & applied economics | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263213","2026-12-08",FALSE
 "HE","university of wyoming | assistant professor of music (choral) & associate director of choral activities (music) | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262757","2026-10-09",FALSE
 "HE","university of wyoming | assistant professor or professor of practice - defender aid clinic, college of law | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262468","2026-09-04",FALSE
 "HE","university of wyoming | assistant professor, counselor education | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263047","2026-11-20",FALSE
@@ -963,21 +966,21 @@
 "HE","university of wyoming | associate general counsel i - grants & contracts administration | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263028","2026-11-13",FALSE
 "HE","university of wyoming | associate general counsel i, ii, or senior associate general counsel - office of the general counsel | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263204","2026-12-04",FALSE
 "HE","university of wyoming | associate lecturer - bsn program director, school of nursing | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253490","2026-08-14",FALSE
+"HE","university of wyoming | associate or full professor of plant evolutionary biology and rocky mountain herbarium director | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263136","2026-12-08",FALSE
 "HE","university of wyoming | associate/full professor of marketing - management & marketing | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262922","2026-10-30",FALSE
 "HE","university of wyoming | asst professor - psychology | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261698","2026-07-24",FALSE
 "HE","university of wyoming | asst professor - social work | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262497","2026-09-04",FALSE
 "HE","university of wyoming | asst/assoc professor - communication disorders | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261457","2026-08-14",FALSE
 "HE","university of wyoming | athletics operator/tech ii - athletics facilities | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262092","2026-08-11",FALSE
-"HE","university of wyoming | bus driver, team lead - transportation services | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262965","2026-11-13",FALSE
 "HE","university of wyoming | clinical assistant professor - uw family medicine cheyenne | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262742","2026-09-25",FALSE
 "HE","university of wyoming | compensation analyst - human resources | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262897","2026-10-23",FALSE
 "HE","university of wyoming | construction laborer - equipment services | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262870","2026-10-16",FALSE
 "HE","university of wyoming | cook i - dining center | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260510","2026-08-14",FALSE
 "HE","university of wyoming | custodian - custodial services | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262388","2026-08-28",FALSE
 "HE","university of wyoming | custodian - housing | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262778","2026-10-02",FALSE
+"HE","university of wyoming | digital marketing specialist - university public relations | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262829","2026-10-16",FALSE
 "HE","university of wyoming | director, early care & education center | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263182","2026-12-02",FALSE
 "HE","university of wyoming | director, law school career services - college of law deans office | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262516","2026-09-18",FALSE
-"HE","university of wyoming | director, university protocol - office of the president | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263022","2026-11-13",FALSE
 "HE","university of wyoming | electronic access technician - lock shop | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/253245","2026-08-14",FALSE
 "HE","university of wyoming | employee relations specialist, senior - human resources | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263019","2026-11-13",FALSE
 "HE","university of wyoming | engineer - physics & astronomy | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263095","2026-12-02",FALSE
@@ -995,6 +998,7 @@
 "HE","university of wyoming | hourly pooled - academic athletic tutor | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262633","2026-09-18",FALSE
 "HE","university of wyoming | hourly pooled - academic operations & customer relations student technician | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261524","2026-08-14",FALSE
 "HE","university of wyoming | hourly pooled - am food service attendant, athletic training table | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261800","2026-08-14",FALSE
+"HE","university of wyoming | hourly pooled - archives aide, reference department | american heritage center | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261166","2026-08-14",FALSE
 "HE","university of wyoming | hourly pooled - bi digital webmaster, student media | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261915","2026-08-14",FALSE
 "HE","university of wyoming | hourly pooled - branding iron assistant editor/lead copy editor, student media | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261913","2026-08-14",FALSE
 "HE","university of wyoming | hourly pooled - branding iron copy editor, student media | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262182","2026-08-21",FALSE
@@ -1014,7 +1018,6 @@
 "HE","university of wyoming | hourly pooled - compliance, proposals, agreements and strategic services intern, research services   | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261942","2026-08-04",FALSE
 "HE","university of wyoming | hourly pooled - computer lab assistant, academic operations & customer relations | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262887","2026-10-16",FALSE
 "HE","university of wyoming | hourly pooled - convenience store attendant, retail dining | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263210","2026-12-02",FALSE
-"HE","university of wyoming | hourly pooled - cowboy coach peer mentor | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263102","2026-11-20",FALSE
 "HE","university of wyoming | hourly pooled - crook county extension office aide | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262911","2026-10-16",FALSE
 "HE","university of wyoming | hourly pooled - cross-platform media coordinator, student media | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261771","2026-08-14",FALSE
 "HE","university of wyoming | hourly pooled - culinary assistant, n. hall dining center | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261838","2026-08-07",FALSE
@@ -1033,6 +1036,7 @@
 "HE","university of wyoming | hourly pooled - jacoby golf course maintenance | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262372","2026-08-28",FALSE
 "HE","university of wyoming | hourly pooled - marketing intern, website - institutional advancement & uw foundation | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261746","2026-08-14",FALSE
 "HE","university of wyoming | hourly pooled - materials handler, dining services | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262494","2026-09-04",FALSE
+"HE","university of wyoming | hourly pooled - medical director | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263223","2026-12-08",FALSE
 "HE","university of wyoming | hourly pooled - multimedia reporter-anchor, student media | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262173","2026-08-11",FALSE
 "HE","university of wyoming | hourly pooled - multimedia sports writer, student media | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262174","2026-08-21",FALSE
 "HE","university of wyoming | hourly pooled - nude model for visual arts courses | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261700","2026-08-14",FALSE
@@ -1058,7 +1062,6 @@
 "HE","university of wyoming | hourly pooled - student educational opportunity (seo) tutor | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262834","2026-10-16",FALSE
 "HE","university of wyoming | hourly pooled - student office aide - college of education deans office | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263076","2026-11-13",FALSE
 "HE","university of wyoming | hourly pooled - student research assistant | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262480","2026-09-04",FALSE
-"HE","university of wyoming | hourly pooled - student success services (sss) office aide | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263134","2026-11-27",FALSE
 "HE","university of wyoming | hourly pooled - technology transfer office internship | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262571","2026-09-04",FALSE
 "HE","university of wyoming | hourly pooled - tennis complex desk clerk | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261401","2026-08-14",FALSE
 "HE","university of wyoming | hourly pooled - transportation services assistant supervisor, demand response | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262341","2026-08-28",FALSE
@@ -1097,15 +1100,17 @@
 "HE","university of wyoming | post doc res assoc - leakage-aware hydrogen supply chain, civil & architectural engineering & construction management | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261551","2026-08-14",FALSE
 "HE","university of wyoming | post doc res assoc - physics & astronomy | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243071","2026-08-14",FALSE
 "HE","university of wyoming | post doc res assoc - physics & astronomy | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262919","2026-10-23",FALSE
+"HE","university of wyoming | post doc res assoc - zoology & physiology (giery lab) | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263227","2026-12-08",FALSE
 "HE","university of wyoming | post doc res assoc - zoology & physiology | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262822","2026-10-16",FALSE
 "HE","university of wyoming | post doctoral research associate - molecular biology | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263058","2026-11-20",FALSE
 "HE","university of wyoming | post doctoral research associate - school of pharmacy | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263101","2026-11-24",FALSE
 "HE","university of wyoming | preventive mt technician - preventive maintenance | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261379","2026-11-20",FALSE
 "HE","university of wyoming | research associate ii - sarec r&e center | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262043","2026-08-21",FALSE
-"HE","university of wyoming | research scientist, associate - merkle research group | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261705","2026-08-14",FALSE
 "HE","university of wyoming | research scientist, associate - wyoming coop unit | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263091","2026-11-24",FALSE
+"HE","university of wyoming | security officer - university police | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263232","2026-12-08",FALSE
 "HE","university of wyoming | senior manager, fleet & transit maintenance | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262932","2026-10-23",FALSE
-"HE","university of wyoming | ser research professional i - geoscience laboratory analyst | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263021","2026-11-20",FALSE
+"HE","university of wyoming | ser research professional i - reservoir engineer/geoscientist | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263196","2026-12-08",FALSE
+"HE","university of wyoming | ser research professional ii - stratigrapher | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/263197","2026-12-08",FALSE
 "HE","university of wyoming | student activities officer i - wyoming union | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262744","2026-09-25",FALSE
 "HE","university of wyoming | student activities officer ii - civic engagement, wyoming union | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262788","2026-10-02",FALSE
 "HE","university of wyoming | student activities officer ii - student orgs, wyoming union | https://eeik.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/262787","2026-10-02",FALSE
