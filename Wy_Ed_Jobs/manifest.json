@@ -212,7 +212,7 @@
       "description": {
         "Package": "S7",
         "Title": "An Object Oriented System Meant to Become a Successor to S3 and\nS4",
-        "Version": "1.0.0",
+        "Version": "1.0.1",
         "Authors@R": "c(\n    person(\"Object-Oriented Programming Working Group\", role = \"cph\"),\n    person(\"Davis\", \"Vaughan\", role = \"aut\"),\n    person(\"Jim\", \"Hester\", role = \"aut\",\n           comment = c(ORCID = \"0000-0002-2739-7082\")),\n    person(\"Tomasz\", \"Kalinowski\", role = \"aut\"),\n    person(\"Will\", \"Landau\", role = \"aut\"),\n    person(\"Michael\", \"Lawrence\", role = \"aut\"),\n    person(\"Martin\", \"Maechler\", role = \"aut\",\n           comment = c(ORCID = \"0000-0002-8685-9910\")),\n    person(\"Luke\", \"Tierney\", role = \"aut\"),\n    person(\"Hadley\", \"Wickham\", , \"hadley@posit.co\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0003-4757-117X\"))\n  )",
         "Description": "A new object oriented programming system designed to be a\n    successor to S3 and S4. It includes formal class, generic, and method\n    specification, and a limited form of multiple dispatch. It has been\n    designed and implemented collaboratively by the R Consortium\n    Object-Oriented Programming Working Group, which includes\n    representatives from R-Core, 'Bioconductor', 'Posit'/'tidyverse', and\n    the wider R community.",
         "License": "MIT + file LICENSE",
@@ -230,12 +230,12 @@
         "Encoding": "UTF-8",
         "Config/roxygen2/version": "8.1.1",
         "NeedsCompilation": "yes",
-        "Packaged": "2026-11-16 14:24:07 UTC; hadleywickham",
+        "Packaged": "2026-12-04 19:49:01 UTC; hadleywickham",
         "Author": "Object-Oriented Programming Working Group [cph],\n  Davis Vaughan [aut],\n  Jim Hester [aut] (ORCID: <https://orcid.org/0000-0002-2739-7082>),\n  Tomasz Kalinowski [aut],\n  Will Landau [aut],\n  Michael Lawrence [aut],\n  Martin Maechler [aut] (ORCID: <https://orcid.org/0000-0002-8685-9910>),\n  Luke Tierney [aut],\n  Hadley Wickham [aut, cre] (ORCID:\n    <https://orcid.org/0000-0003-4757-117X>)",
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-11-19 08:40:02 UTC",
-        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-11-20 03:55:10 UTC; unix"
+        "Date/Publication": "2026-12-04 23:10:13 UTC",
+        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-05 03:32:54 UTC; unix"
       }
     },
     "askpass": {
@@ -1014,7 +1014,7 @@
         "Depends": "R (>= 4.5.0)",
         "Encoding": "UTF-8",
         "Roxygen": "list(markdown = TRUE)",
-        "Imports": "datasets, dplyr, htmltools, httr2, jsonlite, lubridate,\nmagrittr, readxl, rvest, scales, stringr, stats, survival,\ntidyr, utils, xml2",
+        "Imports": "datasets, dplyr, htmltools, httr2, jsonlite, lubridate,\nmagrittr, readxl, rvest, scales, stringr, stats, survival,\ntidyr, tools, utils, xml2",
         "Suggests": "bslib, chromote, codetools, curl, DT, ggplot2, grid, knitr,\nleaflet, plotly, rmarkdown, shiny, shinycssloaders,\nshinyWidgets, testthat (>= 3.0.0), withr, writexl, yaml",
         "VignetteBuilder": "knitr",
         "Config/testthat/edition": "3",
@@ -1034,10 +1034,10 @@
         "GithubRef": "v0.174.0",
         "GithubSHA1": "f4e6e2103fb4db646f9aca56da574698a1c6025d",
         "NeedsCompilation": "no",
-        "Packaged": "2026-12-05 06:01:21 UTC; mikebostick",
+        "Packaged": "2026-12-08 16:02:43 UTC; runner",
         "Author": "Mike Bostick [aut, cre]",
         "Maintainer": "Mike Bostick <michael.bostick@montana.edu>",
-        "Built": "R 4.6.2; ; 2026-12-05 06:01:22 UTC; unix"
+        "Built": "R 4.6.2; ; 2026-12-08 16:02:46 UTC; unix"
       }
     },
     "evaluate": {
@@ -2148,7 +2148,7 @@
         "Package": "openssl",
         "Type": "Package",
         "Title": "Toolkit for Encryption, Signatures and Certificates Based on\nOpenSSL",
-        "Version": "2.6.0",
+        "Version": "3.0.0",
         "Authors@R": "c(person(\"Jeroen\", \"Ooms\", role = c(\"aut\", \"cre\"), email = \"jeroenooms@gmail.com\",\n    comment = c(ORCID = \"0000-0002-4035-0289\")),\n    person(\"Oliver\", \"Keyes\", role = \"ctb\"))",
         "Description": "Bindings to OpenSSL libssl and libcrypto, plus custom SSH key parsers.\n    Supports RSA, DSA and EC curves P-256, P-384, P-521, and curve25519. Cryptographic\n    signatures can either be created and verified manually or via x509 certificates. \n    AES can be used in cbc, ctr or gcm mode for symmetric encryption; RSA for asymmetric\n    (public key) encryption or EC for Diffie Hellman. High-level envelope functions \n    combine RSA and AES for encrypting arbitrary sized data. Other utilities include key\n    generators, hash functions (md5, sha1, sha256, etc), base64 encoder, a secure random\n    number generator, and 'bignum' math methods for manually performing crypto \n    calculations on large multibyte integers.",
         "License": "MIT + file LICENSE",
@@ -2161,12 +2161,12 @@
         "Encoding": "UTF-8",
         "Config/roxygen2/version": "8.0.0",
         "NeedsCompilation": "yes",
-        "Packaged": "2026-11-16 17:49:35 UTC; jeroen",
+        "Packaged": "2026-12-07 03:02:49 UTC; jeroen",
         "Author": "Jeroen Ooms [aut, cre] (ORCID: <https://orcid.org/0000-0002-4035-0289>),\n  Oliver Keyes [ctb]",
         "Maintainer": "Jeroen Ooms <jeroenooms@gmail.com>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-11-17 07:50:17 UTC",
-        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-11-18 04:34:53 UTC; unix"
+        "Date/Publication": "2026-12-07 05:00:03 UTC",
+        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-08 03:29:41 UTC; unix"
       }
     },
     "otel": {
@@ -3948,79 +3948,79 @@
   },
   "files": {
     "allnow_he.csv": {
-      "checksum": "7a2d478eefb18e0e023f3eed50bcfdd2"
+      "checksum": "a6f607081d0add05abe3c54d65be8d62"
     },
     "allnow.csv": {
-      "checksum": "4029684d7a5ae460463c1b08aa9e7d54"
+      "checksum": "a6353a0aa2b98ad7344bf5e28e4e38b8"
     },
     "allsum_he.csv": {
-      "checksum": "33d6b94dbd50ee435daac0f17ba85efb"
+      "checksum": "ff631b2827122c4406d64fb0f5178f5a"
     },
     "allsum.csv": {
-      "checksum": "a4aa48ae03d13c7f032711c90a0fcbc4"
+      "checksum": "a4ac0f0a0ee7e98cbbe771879044f683"
     },
     "app.R": {
       "checksum": "16557c63955e0cccec6c98e5fec01bfc"
     },
     "combinedclean.csv": {
-      "checksum": "378923726512f74b124dde7dd9ada045"
+      "checksum": "18b23be5dbaf8f3218095852dcca7a6a"
     },
     "data_dictionary.csv": {
-      "checksum": "e957f129f517bb4b6f15e93f9f76abe4"
+      "checksum": "dd16eb39b1a60ea3a7b365de590e196d"
     },
     "district_towns.csv": {
       "checksum": "4c3e42367b0d2eec257546168e3cfeb2"
     },
     "facultydata.csv": {
-      "checksum": "2cf8376a0ff6d7c0be26d49b5b1d04dc"
+      "checksum": "01051ebdf12264d510a5634b234d330b"
     },
     "he_institution_weekly_totals.csv": {
-      "checksum": "3db3549ab32a568c2cba654e8a77b4a3"
+      "checksum": "ab863c6b82eb7d60f89e615b48024030"
     },
     "he_job_duration_spells.csv": {
-      "checksum": "cecae1d3ddba4f7e4c12898c2911b742"
+      "checksum": "39e7b81b9c0b636600193bb8f10c66e4"
     },
     "he_jobtype_weekly_totals.csv": {
-      "checksum": "8fc60f25db026f54ee974d3c3c35a487"
+      "checksum": "06aaa4da9311df39e3aa9f83fcf0c821"
     },
     "he_recent_postings.csv": {
-      "checksum": "da09bbffc1126a345e57f59dcf702a83"
+      "checksum": "997b2b758e698924b541b32ddb48de85"
     },
     "hedata.xlsx": {
-      "checksum": "c697e31416c6dee77d43d4d4c8b67d7f"
+      "checksum": "22e507e3e74707262962c7341e6f15cf"
     },
     "ipeds_staff_salaries.csv": {
       "checksum": "b5a8e82b453c6862ca3cea904094a171"
     },
     "job_duration_spells.csv": {
-      "checksum": "7b313c27c1ee2e973030c37e13a35c0a"
+      "checksum": "cb4e7e3cf871b00048410d5e68253e97"
     },
     "k12_district_weekly_totals.csv": {
-      "checksum": "72f6b9bab4dfcb86b5663a7bf2dca8b1"
+      "checksum": "4fed09244e474d4a5833a73b76f9dd7e"
     },
     "k12_jobtype_weekly_totals.csv": {
-      "checksum": "9bc04949c650b756dae7e55907c8c913"
+      "checksum": "3e49915650bd229e0ffa52f21e94fe20"
     },
     "k12_recent_postings.csv": {
-      "checksum": "7e1dc20f0bff257cd490b03d4a4d5fc8"
+      "checksum": "2223807b904a5a23ef6edff62b592d1b"
     },
     "k12_salary_history.csv": {
       "checksum": "9e49d9d39ad05d745044d4a2cbea6e9b"
     },
     "k12jobanalysis.csv": {
-      "checksum": "2661a79898fee2f500ee6154353b84f2"
+      "checksum": "65188d1068770df39632e06426b3be9f"
     },
     "listing_durations_he.csv": {
-      "checksum": "1e05155e1844125fa7aeaf0814e4fde2"
+      "checksum": "11c95f920306c64a19ab39305ef5049a"
     },
     "listing_durations_k12.csv": {
-      "checksum": "afb3a28f8055fef03e629e7ee85527b4"
+      "checksum": "c2819245096711cb309ea20e46b70ec7"
     },
     "oews_role_wages.csv": {
       "checksum": "e76d522f393eef5f4b3d04f6b08c35da"
     },
     "posting_first_seen.csv": {
-      "checksum": "50dc88df7b1a67c07a419ed5c0be2eec"
+      "checksum": "12e9912faf40e79ea88c0fb41788d655"
     },
     "qcew_county_school_pay.csv": {
       "checksum": "878f496a43d7d58b3cad681aa38ea910"
@@ -4032,7 +4032,7 @@
       "checksum": "2991fda22fcc4e916323a110ecdce53e"
     },
     "source_retrieved_dates.csv": {
-      "checksum": "3ee1c731eda5df958c5a7e1efd6e6326"
+      "checksum": "3f40ef8c8052cb536a4871197102059e"
     },
     "uw_salary_book.csv": {
       "checksum": "56027ba3824b3367afc2b83495196c86"
