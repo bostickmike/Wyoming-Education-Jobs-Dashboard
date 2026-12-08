@@ -1903,6 +1903,10 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   2026-12-06. `live-check.yml`'s push trigger follows `deploy` (a merge to main no longer redeploys; the weekly run's
   move is covered by its `workflow_run` trigger). Takes effect when Connect Cloud's Source -> Branch is set to `deploy` (Mike's
   step). Suite 1,476 passed, 0 failed. No pipeline or app change.
+- [x] The 2026-12-08 weekly run (manual dispatch 48100460572, 16:00 UTC; the 07:17 cron had not started 9 h later)
+  wrote `Board_Unchanged_Since` (0 of 726 combinedclean.csv rows set, as expected: only 7 archives, from 2026-11-13,
+  carry `Posting_Source`, short of the 8 weeks; recomputed from the archives, 0) and published to `data` (bda581c;
+  `deploy` = main 7d01ded; live check 48105800645 passed). `test-data-dictionary.R`'s `pending` list is empty again.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
