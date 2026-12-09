@@ -1931,6 +1931,12 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   this repo's `.github/actions/setup-r-env` removed (`apt-mirror-fallback` stays: the weekly run uses it).
   `presence.yml`, `live-check.yml`, `upkeep.yml` call edjobs at the pin (were v0.15.0 / v0.104.0 / v0.12.1; same
   files). New test: every edjobs reference in `.github/` is at the pin. Suite 1,477 passed, 0 failed.
+- [x] App K-12 data loading from edjobs 0.181.0 (2026-12-09; bostickmike/edjobs#187): pin 0.180.0 -> 0.181.0. app.R builds the
+  Jobs tab's K-12 rows with edjobs `k12_postings_table()` and takes `k12sum` (trend lines) from `k12_history_tables()`
+  (58 lines out). Checked: app.R's top through the K-12 data, old and new, gives 39 identical objects on the committed
+  data. `scripts/rebuild_k12_history_from_archive.R` now marks the latest run's unchanged boards as the weekly run does
+  (`add_board_unchanged_since()`), so combinedclean.csv keeps rebuilding exactly once boards reach 8 weeks (all 11
+  files reproduced). Manifest: edjobs entry + app.R checksum. Suite 1,531 passed, 0 failed (with the app boot smoke).
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.

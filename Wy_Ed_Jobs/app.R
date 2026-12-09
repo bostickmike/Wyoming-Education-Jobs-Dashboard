@@ -78,40 +78,9 @@ PAY_BANDS <- list(
 # Load K-12 data
 #--------------------------------------------------
 combineddata <- read.csv(data_file("combinedclean.csv"), fileEncoding = "UTF-8")
-# Posted-pay columns are optional (absent from files written before the
-# pipeline captured pay) -- padded here rather than in validate_and_pad_schema(),
-# which would flag their absence as a schema problem on the Home tab.
-# The BLS estimate columns (Est_*) are optional the same way.
-for (col in c("Pay_Min", "Pay_Max", "Pay_Unit", "Pay_Text",
-              "Est_Pay", "Est_Pay_Unit", "Est_Occupation", "Est_Area", "Est_Year", "Role_Hint", "Archive_Date",
-              "Board_Unchanged_Since")) {
-  if (!col %in% names(combineddata)) combineddata[[col]] <- NA
-}
 oews_year <- na.omit(combineddata$Est_Year)[1]
-combineddata <- combineddata %>%
-  validate_and_pad_schema(c("District", "title", "position", "location", "date_posted", "url", "Posting_ID"), "combinedclean.csv",
-                          on_missing = note_load_issue) %>%
-  mutate(`Posted Pay` = format_posted_pay(Pay_Min, Pay_Max, Pay_Unit),
-         `Typical pay (BLS est.)` = format_bls_estimate(Est_Pay, Est_Pay_Unit, Est_Occupation, Est_Area, !is.na(Pay_Min)),
-         # Home page job-type tables: TRUE unless edjobs classify_work_schedule() marks the posting as a substitute,
-         # extra duty, part-time, student or temporary job (the same call as the pipeline's
-         # k12_jobtype_weekly_totals.csv, so the counts agree; WY has no role hints, so Role_Hint is NA).
-         .Not_Marked = is.na(classify_work_schedule(title, k12_position = position, role_hint = Role_Hint)),
-         # "Last seen on its board" (edjobs 0.168.0): the daily presence check's key and the run date.
-         .Link_Key = k12_link_posting_id(url), .Run_Date = Archive_Date) %>%
-  select(District, title, position, location, `Posted Pay`, `Typical pay (BLS est.)`, date_posted, url,
-         Posting_ID, Pay_Min, Pay_Max, Pay_Unit, Est_Pay, Est_Pay_Unit, .Not_Marked, .Link_Key, .Run_Date,
-         Board_Unchanged_Since) %>%
-  mutate(District = str_squish(as.character(District))) %>%
-  mutate(date_posted = format_posted_or_listed_date(date_posted)) %>%
-  mutate(date_posted = fill_first_seen(date_posted, District, title, url, "K-12", lookup = first_seen_table)) %>%
-  # An undated posting on a board whose postings haven't changed in 8+ weeks (edjobs 0.170.0; Mike 12-05, option B).
-  mutate(date_posted = note_board_unchanged(date_posted, Board_Unchanged_Since)) %>%
-  select(-Board_Unchanged_Since) %>%
-  arrange(District, title) %>%
-  mutate(url = paste0('<a href="', url, '" target="_blank">', url, '</a>')) %>%
-  rename(Title = title, Position = position, Location = location,
-         `Posted / listed` = date_posted, Link = url)
+# The Jobs tab's rows (edjobs k12_postings_table(), 0.181.0).
+combineddata <- k12_postings_table(combineddata, first_seen_table, on_missing = note_load_issue)
 
 mapdata2_k12 <- read.csv(data_file("salarymap2.csv"), fileEncoding = "UTF-8")
 # Optional columns (absent before the first run that writes them, 2026-11-09):
@@ -255,36 +224,12 @@ if (file.exists(wde_staff_file)) {
 # Twice-weekly runs (2026-11-17): every history file the charts read is rolled up to each ISO week's last run
 # (latest_snapshot_per_week()), so a chart has one point a week and "new this week" compares with a week ago.
 # k12_district_weekly_totals, job_duration_spells, k12nowsum, k12_history and k12_teacher_current_counts: edjobs
-# k12_history_tables() (0.158.0).
+# k12_history_tables() (0.158.0; k12sum, the trend lines, since 0.181.0).
 list2env(k12_history_tables(app_dir = DATA_DIR, on_missing = note_load_issue), environment())
 
 
 
 
-k12sum <- read.csv(data_file("allsum.csv"), fileEncoding = "UTF-8") %>%
-  validate_and_pad_schema(c("Broad_Category", "Archive_Date", "District", "sum"), "allsum.csv", on_missing = note_load_issue) %>%
-  mutate(District = str_squish(as.character(District)),
-         Broad_Category = dplyr::recode(Broad_Category,
-                                        "English Language Arts Secondary" = "Engl. LA",
-                                        "Secondary Social Studies" = "Soc. St.",
-                                        "Special Education - General" = "SpEd - General",
-                                        "Special Education - Resource/Life Skills" = "SpEd - Resource/LS",
-                                        "CTE - Trades, Ag & Technical" = "CTE - Trades/Ag",
-                                        "CTE - Business & Family Sciences" = "CTE - Biz/Family")) %>%
-  filter(Broad_Category != "Other")
-
-k12sum$Archive_Date <- as.Date(k12sum$Archive_Date)
-k12sum <- latest_snapshot_per_week(k12sum)
-
-# The source aggregation (group_by + summarize) only produces a row for a
-# Broad_Category/Archive_Date/District combination that actually had at
-# least one posting -- a week with zero postings for a category is simply
-# absent, not an explicit 0. geom_line() then draws straight through that
-# gap, silently connecting the surrounding weeks and making it look like
-# the count never dropped. tidyr::complete() fills every combination that
-# doesn't exist with a real 0 so the line actually dips.
-k12sum <- k12sum %>%
-  tidyr::complete(Broad_Category, Archive_Date, District, fill = list(sum = 0))
 
 
 
