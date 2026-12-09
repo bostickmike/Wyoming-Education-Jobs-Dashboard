@@ -15,8 +15,12 @@ covers the choices behind them and their limits.
 - **How the boards are read:** most districts use a job-board platform (AppliTrack, SchoolSpring, Red Rover,
   TedK12, Paylocity). Thirteen post on their own websites, which are read directly, together with WSBA; their
   counts are marked "Partial" because a website read can miss postings.
-- **Higher education:** the job boards of 9 colleges: the University of Wyoming's own careers site and the community
-  colleges' NEOGOV and PeopleAdmin boards.
+- **Higher education:** the job boards of 11 colleges: the University of Wyoming's own careers site, the community
+  colleges' NEOGOV and PeopleAdmin boards and, from 2026-12-09, the two private colleges with a Wyoming campus
+  (every degree-granting college in the state, nonprofit or for-profit, except online-only schools): WyoTech in
+  Laramie (its Paylocity board; only its Laramie jobs, since the board also lists field recruiters in other states)
+  and Wyoming Catholic College in Lander (its own employment page). Wyoming Catholic College takes no federal student
+  aid and is not in IPEDS, so it has no IPEDS context figures.
 - **When:** every board is read twice a week, Tuesdays and Fridays (Fridays only before 2026-11-17). Each reading is
   an *update*, and every file records its date (`Archive_Date`).
 - **Since:** August 2024.

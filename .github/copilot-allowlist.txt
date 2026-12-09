@@ -45,3 +45,5 @@ wyoclassical.org
 # these per platform.
 5il.co
 apptegy.net
+wyomingcatholic.edu
+wyotech.edu

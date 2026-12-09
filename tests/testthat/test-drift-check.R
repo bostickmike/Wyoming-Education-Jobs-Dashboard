@@ -26,7 +26,7 @@ test_that("build_source_url_lookup covers the k12 registry, the misc districts, 
   # Every K-12 target's page is its registry Job_Link (the district sites' too, since 2026-11-16).
   expect_equal(unname(lookup[k12$District]), k12$Job_Link)
   expect_equal(lookup[names(he_institution_urls)], he_institution_urls)
-  expect_length(he_institution_urls, 9)
+  expect_length(he_institution_urls, 11)   # 9 public + WyoTech, Wyoming Catholic College (2026-12-09)
   expect_equal(unname(lookup[WSBA_STATEWIDE_SOURCE]), WSBA_VACANCIES_URL)
   expect_false(anyDuplicated(names(lookup)) > 0)
 })
@@ -93,20 +93,26 @@ test_that("every misc_district_registry district resolves to a fetch_* with the 
 
 test_that("every he_institution_registry.csv college resolves to the call the Rmd's stage makes", {
   he <- read_he_registry()
-  expect_equal(nrow(he), 9)
+  expect_equal(nrow(he), 11)   # 9 public + WyoTech and Wyoming Catholic College (2026-12-09)
   # Wy_ED_Jobs.Rmd scrapes the colleges with edjobs::scrape_he() (2026-11-28; scrape_registry_platforms() before):
   # WY_HE_CONFIG has no platform groups, so one group per row in file order, each row's spec: the spec IS the call.
   rmd <- paste(readLines(here::here("Wy_ED_Jobs.Rmd"), warn = FALSE), collapse = "\n")
   expect_match(rmd, "he_frames <- scrape_he(registry = he_registry)", fixed = TRUE)
   expect_null(current_state_config()$he$platforms)
-  expect_setequal(unique(he$Platform), c("Neogov", "PeopleAdmin", "UWHeuristic"))
+  expect_setequal(unique(he$Platform), c("Neogov", "PeopleAdmin", "UWHeuristic", "Paylocity", "CSSBoard"))
   for (i in seq_len(nrow(he))) {
     call <- resolve_scraper_call(he$Institution[i])
     want <- switch(he$Platform[i],
       Neogov = list(fn = "fetch_neogov_postings", args = list(he$Feed_URL[i])),
       PeopleAdmin = list(fn = "fetch_peopleadmin_atom", args = list(he$Feed_URL[i], he$Location_Label[i], location_from_author = FALSE)),
-      UWHeuristic = list(fn = "fetch_uw_postings", args = list()))
+      UWHeuristic = list(fn = "fetch_uw_postings", args = list()),
+      Paylocity = list(fn = "fetch_paylocity_postings", args = list(he$Feed_URL[i])),
+      CSSBoard = list(fn = "fetch_css_board_postings", args = call$args))
     expect_equal(call[c("fn", "args")], want, info = he$Institution[i])
+    if (he$Platform[i] == "CSSBoard") {
+      expect_equal(call$args[1:2], list(he$Feed_URL[i], he$Town[i]), info = he$Institution[i])
+      expect_equal(call$args[[3]]$Title_CSS, ".e-n-accordion-item-title-text")
+    }
   }
   w <- he[he$Platform == "PeopleAdmin", ][1, ]
   expect_equal(resolve_scraper_call(w$Institution)$args,
@@ -239,13 +245,19 @@ test_that("he_salarymap_rows takes salarymap.csv's place and link columns from t
   sm <- read.csv(here::here("Wy_Ed_Jobs", "salarymap.csv"), fileEncoding = "UTF-8")
   he <- read_he_registry()
   source(here::here("ipeds_unitids.R"), local = TRUE)
-  expect_silent(out <- he_salarymap_rows(sm, he, IPEDS_UNITID_MAP))   # every college has a unitid, the lists match
+  # Every college has a unitid but Wyoming Catholic College (not in IPEDS), which he_salarymap_rows() names.
+  expect_message(out <- he_salarymap_rows(sm, he, IPEDS_UNITID_MAP), "Wyoming Catholic College")
   i <- match(out$Name, he$Institution)
   expect_equal(out$Link, he$Job_Link[i])
   expect_equal(out$Latitude, he$Latitude[i])
   keep <- setdiff(names(sm), c("County", "Latitude", "Longitude", "Link"))
-  expect_equal(out[, keep], sm[, keep])
+  # The file's own rows keep every other column; a registry college not in it yet (added to the registry before the
+  # weekly run writes its row: WyoTech and Wyoming Catholic College on 2026-12-09) comes back as a new row.
+  old <- out[out$Name %in% sm$Name, keep]
+  rownames(old) <- NULL
+  expect_equal(old[match(sm$Name, old$Name), ], sm[, keep], ignore_attr = TRUE)
+  expect_setequal(out$Name, he$Institution)
   # A registry college missing from the file comes back as a row, named (the registry is the list, Mike 2026-11-28).
   expect_message(back <- he_salarymap_rows(sm[-1, ], he, IPEDS_UNITID_MAP), sm$Name[1])
-  expect_setequal(back$Name, sm$Name)
+  expect_setequal(back$Name, he$Institution)
 })

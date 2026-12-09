@@ -325,9 +325,9 @@ test_that("county-level Census context is present for both K-12 and HE, and K-12
   # County column, added 2026-08-06), and two K-12 districts in the same
   # county (e.g. Weston County SD1 and SD7) must show the EXACT same
   # county-level figures, not two different ones -- this is a county-level
-  # join, not a district-level one. No equivalent sibling check for HE:
-  # Wyoming's 9 public HE institutions each sit in a different county, so
-  # there's no case of two HE rows legitimately sharing one county's figures.
+  # join, not a district-level one. The same holds for colleges: until
+  # 2026-12-09 every college sat in its own county; WyoTech (Albany, with UW)
+  # and Wyoming Catholic College (Fremont, with CWC) now share one.
   env <- load_app()
   census_cols <- c("Median_Household_Income", "Median_Gross_Rent", "Mining_Employment_Share", "Population_Change_Pct")
   expect_true(all(census_cols %in% names(env$combined_map_data)))
@@ -335,12 +335,11 @@ test_that("county-level Census context is present for both K-12 and HE, and K-12
   he <- env$combined_map_data[env$combined_map_data$Type == "Higher Ed Institution", ]
   skip_if(nrow(he) == 0, "no HE rows in committed data -- skipping")
   expect_true(any(!is.na(he$Median_Household_Income)))
-  # No two HE institutions share a county, so no two main-campus HE rows
-  # should share an identical (County, Median_Household_Income) figure by
-  # coincidence. Campus dots (Campus_Of set) sit in other institutions'
-  # counties and carry that county's figures, so they're left out here.
+  # Main-campus HE rows in one county carry that county's one figure (campus
+  # dots, Campus_Of set, sit in other institutions' counties and are left out).
   he_with_income <- he[!is.na(he$Median_Household_Income) & is.na(he$Campus_Of), ]
-  expect_equal(length(unique(he_with_income$County)), nrow(he_with_income))
+  per_county <- tapply(he_with_income$Median_Household_Income, he_with_income$County, function(x) length(unique(x)))
+  expect_true(all(per_county == 1))
 
   k12 <- env$combined_map_data[env$combined_map_data$Type == "K-12 District", ]
   skip_if(nrow(k12) == 0, "no K-12 rows in committed data -- skipping")

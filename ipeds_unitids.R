@@ -15,11 +15,13 @@
 # edjobs::parse_ipeds_he_salaries()) says so on the dashboard; app.R also
 # suppresses Vacancy_Rate for both on that note.
 
+# WyoTech (for-profit, Laramie) joined 2026-12-09. Wyoming Catholic College (Lander) has no unitid: it takes no
+# federal student aid and isn't in IPEDS, so it has no IPEDS context columns.
 IPEDS_UNITID_MAP <- data.frame(
-  unitid = c(240505L, 240514L, 240596L, 240620L, 240657L, 240666L, 240666L, 240693L, 240727L),
+  unitid = c(240505L, 240514L, 240596L, 240620L, 240657L, 240666L, 240666L, 240693L, 240727L, 240718L),
   Name = c("Casper College", "Central Wyoming College", "Eastern Wyoming Community College",
            "Laramie County Community College", "Northwest College", "Sheridan College",
-           "Gillette College", "Western Wyoming Community College", "University of Wyoming"),
+           "Gillette College", "Western Wyoming Community College", "University of Wyoming", "WyoTech"),
   stringsAsFactors = FALSE
 )
 IPEDS_UNITID_MAP$Salary_Note <- ifelse(
