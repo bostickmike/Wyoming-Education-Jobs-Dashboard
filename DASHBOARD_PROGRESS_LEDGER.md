@@ -1764,11 +1764,18 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   column and replaces only its own (as MT). Simulated on the committed file (salary fetch ok, the rest failing):
   25 columns, values identical. Re-rehearsal on 0.12.0: all steps passed
   (`claude-notes/2026-11-13_rehearsal-wy-edjobs-0.12.0.log`; the failed one is `...-run1.log`).
-- [ ] Real posting dates, what's left (`claude-notes/2026-11-03_posting-dates-plan.md`): daily presence check for
+- [x] Real posting dates, what's left (`claude-notes/2026-11-03_posting-dates-plan.md`): daily presence check for
   day-precision ends (spells, coverage calendar and page-confirmed closings are done; plan
   `claude-notes/2026-11-09_daily-presence-check-plan.md`). Phase 0 built 2026-11-13 (all 38 districts plus
-  WSBA's statewide list, edjobs 0.15.0; runs daily once the PR merges): the audit after two weeks, then phase 1 (the
-  spells read the sightings).
+  WSBA's statewide list, edjobs 0.15.0). Audit rerun and phase 1 done 2026-12-09 (Mike chose A 2026-12-03: MT first,
+  WY after this rerun; `claude-notes/2026-12-09_wy-presence-audit/README.md`): data 11-14..12-08, 0 errors, all
+  misses timing, 7 of 894 keys back after a gap (rule kept: one answered check without it = ended, back within 3 days
+  = same stretch). `scripts/build_posting_spells.R` passes `presence = read_presence_branch(".")` (edjobs 0.162.0+;
+  pin unchanged at 0.174.0): on AppliTrack, SchoolSpring, Red Rover and TedK12 boards an ending is dated between the
+  last daily sighting and the board's next answered check. Measured: 89 endings dated to the day, window 3.9 -> 1.15
+  days, end dates move -2.5 to +3 days (mean +0.25), median days listed 26.5 both ways, no position moves, no weekly
+  ending contradicted. Live run of the spells step on v0.174.0 (pak): same 89, median 26.5, HE files unchanged (data
+  files left for the next update). Suite with `NOT_CRAN=true`: 1,530 passed, 0 failed. METHODS.md's End bullet says so.
 - [ ] What the paused Listing Duration tabs show (both states; spells and durations now rebuilt weekly).
   Update (Mike, 2026-11-14): no "paused" banner: the tabs show the current table with one footnote at the
   bottom; the duration KPI boxes and charts stay out until the checks below. For when this resumes (Mike): a way to
@@ -1911,7 +1918,8 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
   The presence check writes `presence_sightings.csv` (one row per posting: `First_Day`, `Last_Day`, `Days_Seen`) on
-  the `presence` branch; nothing on the dashboard reads it yet.
+  the `presence` branch; since 2026-12-09 the K-12 posting spells read it (endings dated to the day; entry
+  above), and nothing on the dashboard reads it yet.
   **Check ~2026-01-15 (about 8 weeks of twice-weekly runs):** do the two runs in a week differ by more than noise (new
   postings, endings, totals, by day of week)? If not, the history charts could plot every run on a date axis (back to
   the first twice-weekly run; nothing is lost by waiting). If there is a day-of-week pattern, keep one point a week.
