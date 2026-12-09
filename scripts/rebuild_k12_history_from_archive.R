@@ -93,7 +93,9 @@ rebuild_k12_history_from_archive <- function(archive_dir = "Archivek12_Data",
     bind_rows() %>%
     filter(!is_placeholder_posting(title))
 
-  c(list(combinedclean = combinedclean %>% filter(Archive_Date == max(Archive_Date))),
+  # The weekly run marks undated postings on a board unchanged for 8+ weeks (edjobs add_board_unchanged_since(), in
+  # build_k12()); the rebuild does the same to the latest run, so combinedclean.csv rebuilds exactly (2026-12-09).
+  c(list(combinedclean = add_board_unchanged_since(combinedclean %>% filter(Archive_Date == max(Archive_Date)), archive_dir)),
     build_k12_history(combinedclean))
 }
 
