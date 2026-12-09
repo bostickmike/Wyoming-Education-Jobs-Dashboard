@@ -31,7 +31,13 @@ statuses <- if (file.exists("posting_status.csv")) read.csv("posting_status.csv"
 panel <- use_earliest_posted_date(split_posting_gaps(bridge_posting_ids(k12_posting_panel("Archivek12_Data"), WY_SPELL_RULES)))
 k12_cal <- if (is.null(calendar)) NULL else calendar[calendar$Segment %in% c("K-12", "Feed"), , drop = FALSE]
 frozen_k12 <- frozen_board_runs(panel)
-spells <- build_posting_spells(panel, k12_cal, endings, frozen = frozen_k12, statuses = statuses, rules = WY_SPELL_RULES)
+# The daily presence check (its `presence` branch, fetched by the weekly workflow) dates K-12 endings on its boards to
+# the day (edjobs 0.162.0; measured for Wyoming 2026-12-09, as Montana 2026-12-03). NULL without the branch: endings
+# dated between runs, as before.
+presence <- read_presence_branch(".")
+if (is.null(presence)) cat("No origin/presence branch here: K-12 endings dated between runs only.\n")
+spells <- build_posting_spells(panel, k12_cal, endings, frozen = frozen_k12, statuses = statuses, rules = WY_SPELL_RULES,
+                               presence = presence)
 teacher <- spells[spells$Position == "Teacher", ]
 durations <- bind_rows(summarize_posting_durations(spells),
                        summarize_posting_durations(spells, "Position"),
@@ -41,7 +47,8 @@ durations <- bind_rows(summarize_posting_durations(spells),
 write.csv(spells, "posting_spells_k12.csv", row.names = FALSE)
 write.csv(durations, "posting_durations_k12.csv", row.names = FALSE)
 cat("posting_spells_k12.csv:", nrow(spells), "postings,", sum(spells$In_Durations), "in durations,",
-    sum(spells$Event & spells$In_Durations), "endings. Median days listed (all):",
+    sum(spells$Event & spells$In_Durations), "endings,", sum(spells$End_Precision %in% "day"), "dated to the day.",
+    "Median days listed (all):",
     durations$Median_Days[durations$Group == "All"], "\n")
 
 # ---- Higher ed: each institution is its own source in the calendar's HE rows ----
