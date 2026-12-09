@@ -1919,6 +1919,12 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   was due (GitHub delays reached ~26 h: Utah's Wed 2026-12-02 run started Thu 02:03 MST and wrote a Thursday update).
   Two backup crons on the run days, 13:17 and 19:17 UTC (06:17 / 12:17 MST); the same-day guard skips them once the
   day's update is on main. Manifest pinned by hand (edjobs entry only). edjobs suite 4,248 passed, 0 failed.
+- [x] Maintenance scripts in edjobs 0.179.0 (2026-12-09; bostickmike/edjobs#185; workspace `claude-notes/2026-12-09_common-code-scan/README.md`): pin 0.178.0 -> 0.179.0.
+  `scripts/probe_district.R`, `classifier_archive_diff.R`, `reclassify_committed_data.R`, `repro_scraper.R` (MT's and
+  WY's merged) and the two Vacancy Spells generators are short calls to edjobs functions (spells byte-identical: 1,917
+  K-12, 742 HE); new `scripts/rebuild_history_from_archive.R` is the rebuild entry the reclassify runs (Utah's design:
+  previous pin as guard, new pin as result). Reclassify checked: guard reproduces all 11 files under 0.174.0, nothing
+  to write. Suite 1,476 passed, 0 failed (same as main).
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
