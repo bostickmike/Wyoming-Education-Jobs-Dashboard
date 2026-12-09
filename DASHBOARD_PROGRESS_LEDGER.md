@@ -1914,6 +1914,11 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   wrote `Board_Unchanged_Since` (0 of 726 combinedclean.csv rows set, as expected: only 7 archives, from 2026-11-13,
   carry `Posting_Source`, short of the 8 weeks; recomputed from the archives, 0) and published to `data` (bda581c;
   `deploy` = main 7d01ded; live check 48105800645 passed). `test-data-dictionary.R`'s `pending` list is empty again.
+- [x] A scheduled update belongs to its own weekday (Mike chose A, 2026-12-09): pin edjobs 0.178.0 (#178;
+  bostickmike/edjobs#184). The guard skips a scheduled run that GitHub started on a later Mountain day than its cron
+  was due (GitHub delays reached ~26 h: Utah's Wed 2026-12-02 run started Thu 02:03 MST and wrote a Thursday update).
+  Two backup crons on the run days, 13:17 and 19:17 UTC (06:17 / 12:17 MST); the same-day guard skips them once the
+  day's update is on main. Manifest pinned by hand (edjobs entry only). edjobs suite 4,248 passed, 0 failed.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
