@@ -1925,6 +1925,12 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   K-12, 742 HE); new `scripts/rebuild_history_from_archive.R` is the rebuild entry the reclassify runs (Utah's design:
   previous pin as guard, new pin as result). Reclassify checked: guard reproduces all 11 files under 0.174.0, nothing
   to write. Suite 1,476 passed, 0 failed (same as main).
+- [x] Shared CI from edjobs 0.180.0 (2026-12-09; bostickmike/edjobs#186): pin 0.179.0 -> 0.180.0. `pr-tests.yml` and
+  `claude-autofix.yml` call edjobs's reusable workflows of the same names (the auto-fix passes this repo's
+  `allowed_paths` and `secrets: inherit`); `copilot-setup-steps.yml` uses edjobs's `setup-r-env` at the pin;
+  this repo's `.github/actions/setup-r-env` removed (`apt-mirror-fallback` stays: the weekly run uses it).
+  `presence.yml`, `live-check.yml`, `upkeep.yml` call edjobs at the pin (were v0.15.0 / v0.104.0 / v0.12.1; same
+  files). New test: every edjobs reference in `.github/` is at the pin. Suite 1,477 passed, 0 failed.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
