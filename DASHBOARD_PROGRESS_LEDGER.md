@@ -1937,6 +1937,21 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   data. `scripts/rebuild_k12_history_from_archive.R` now marks the latest run's unchanged boards as the weekly run does
   (`add_board_unchanged_since()`), so combinedclean.csv keeps rebuilding exactly once boards reach 8 weeks (all 11
   files reproduced). Manifest: edjobs entry + app.R checksum. Suite 1,531 passed, 0 failed (with the app boot smoke).
+- [x] Private colleges (2026-12-09, edjobs 0.182.0, bostickmike/edjobs#188; Mike: every degree-granting college with a
+  campus in the state, nonprofit or for-profit, except online-only schools;
+  `claude-notes/2026-12-09_private-colleges/DECISION_private-colleges.md`): 9 -> 11 colleges. WyoTech, Laramie
+  (`Paylocity`; `Location_Pattern` "WY$" keeps its 11 Laramie jobs and leaves out 9 field recruiters in other states,
+  12-09) and Wyoming Catholic College, Lander (`CSSBoard`, its employment page's accordion titles in the new
+  `css_board_rules.csv`; 3 on 12-09, "Opportunities at COR Expeditions" left out as a heading). IPEDS unitid for
+  WyoTech (240718); Wyoming Catholic takes no federal aid and isn't in IPEDS, so it has no IPEDS figures. Tests: 11
+  colleges, their calls, and colleges sharing a county (WyoTech with UW, Wyoming Catholic with CWC) carry one county
+  figure. METHODS and the Copilot allowlist updated. Run expectations from 12-11. Laramie Montessori's local Paylocity
+  parser is renamed `parse_paylocity_k12_jobs()` (edjobs 0.182.0 now exports a `parse_paylocity_jobs()`, which it
+  masked). It stays local: its links (lowercase "/recruiting/jobs/Details/") feed that school's Posting_ID, so moving to
+  the edjobs reader would make its posting read as new. Merging the two readers is open (below).
+- [ ] One Paylocity reader: Laramie Montessori (K-12, `parse_paylocity_k12_jobs()`) onto edjobs
+  `fetch_paylocity_postings()` with its Posting_ID kept (a link normalization or an ID-change entry), then delete the
+  local one. (Pin 0.181.0 -> 0.182.0, manifest edjobs entry; suite 1,543 passed, 0 failed.)
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.

@@ -49,7 +49,8 @@ WY_MISC_SCRAPER_SPECS <- list(
   PrairieViewHeuristic = scraper_spec("fetch_prairieview_postings", "Job_Link", session = TRUE, fixture_prefix = "prairieview")
 )
 WY_OTHER_K12_SCRAPER_SPECS <- list(
-  Paylocity = scraper_spec("fetch_paylocity_jobs", list("Platform_Key", function(row) basename(row$Job_Link)))
+  Paylocity = scraper_spec("fetch_paylocity_jobs", list("Platform_Key", function(row) basename(row$Job_Link)),
+                           parse_fn = "parse_paylocity_k12_jobs")
 )
 # Colleges. `Job_Link`: the page a person would visit (the drift check's
 # corroboration step), not necessarily the endpoint the scraper reads.
@@ -60,7 +61,11 @@ WY_OTHER_K12_SCRAPER_SPECS <- list(
 WY_HE_SCRAPER_SPECS <- list(
   PeopleAdmin = scraper_spec("fetch_peopleadmin_atom", list("Feed_URL", "Location_Label",
                                                             location_from_author = function(row) FALSE)),
-  UWHeuristic = scraper_spec("fetch_uw_postings")
+  UWHeuristic = scraper_spec("fetch_uw_postings"),
+  # Private colleges from 2026-12-09 (Mike: every degree-granting college with a campus in the state): Wyoming Catholic
+  # College's own page, by its row of css_board_rules.csv. WyoTech's Paylocity board is edjobs's default spec
+  # (0.182.0); its row's Location_Pattern keeps the Laramie jobs (the board also lists field recruiters elsewhere).
+  CSSBoard = css_board_spec(css_board_rules, "Feed_URL", "Town", "Institution")
 )
 # The colleges' pages by name.
 he_institution_urls <- local({ he <- read_he_registry(); stats::setNames(he$Job_Link, he$Institution) })

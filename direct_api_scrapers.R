@@ -210,15 +210,19 @@ if (!exists("extract_posted_pay", mode = "function")) source("k12_he_classificat
 # page, not fetched via a separate API call
 # ---------------------------------------------------------------------------
 
+# parse_paylocity_k12_jobs() was parse_paylocity_jobs() until 2026-12-09, when edjobs 0.182.0 added its own
+# parse_paylocity_jobs() for the colleges (WyoTech). Kept here under this name: its links and Location differ from
+# edjobs's (lowercase "/recruiting/jobs/Details/", the location's name), and the link feeds Laramie Montessori's
+# Posting_ID, so moving to edjobs's reader would read as a new posting. Merging the two is open in the ledger.
 # company_guid and company_slug come from the org's own recruiting URL:
 # https://recruiting.paylocity.com/recruiting/jobs/All/<company_guid>/<company_slug>
 fetch_paylocity_jobs <- function(company_guid, company_slug) {
   url <- paste0("https://recruiting.paylocity.com/recruiting/jobs/All/", company_guid, "/", company_slug)
   resp <- request(url) %>% perform_with_retry()
-  parse_paylocity_jobs(resp_body_string(resp))
+  parse_paylocity_k12_jobs(resp_body_string(resp))
 }
 
-parse_paylocity_jobs <- function(html_text) {
+parse_paylocity_k12_jobs <- function(html_text) {
   m <- regmatches(html_text, regexpr("window\\.pageData\\s*=\\s*\\{", html_text))
   if (length(m) == 0) {
     return(data.frame(Title = character(0), Location = character(0),

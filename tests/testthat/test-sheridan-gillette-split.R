@@ -47,7 +47,7 @@ test_that("IPEDS_UNITID_MAP gives Sheridan and Gillette the shared unitid and th
   expect_setequal(shared$Name, c("Sheridan College", "Gillette College"))
   expect_true(all(grepl("Northern Wyoming Community College District", shared$Salary_Note)))
   expect_true(all(is.na(IPEDS_UNITID_MAP$Salary_Note[IPEDS_UNITID_MAP$unitid != 240666L])))
-  expect_equal(nrow(IPEDS_UNITID_MAP), 9)
+  expect_equal(nrow(IPEDS_UNITID_MAP), 10)   # 9 public + WyoTech (Wyoming Catholic College isn't in IPEDS)
 })
 
 test_that("the salary check's split-watch lines: nothing when still joint, a note when the call failed, the new unitid", {
