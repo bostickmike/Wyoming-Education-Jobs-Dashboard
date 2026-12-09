@@ -1951,7 +1951,7 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   the edjobs reader would make its posting read as new. Merging the two readers is open (below).
 - [ ] One Paylocity reader: Laramie Montessori (K-12, `parse_paylocity_k12_jobs()`) onto edjobs
   `fetch_paylocity_postings()` with its Posting_ID kept (a link normalization or an ID-change entry), then delete the
-  local one. (Pin 0.181.0 -> 0.182.0, manifest edjobs entry; suite 1,543 passed, 0 failed.)
+  local one. (Pin 0.181.0 -> 0.182.1, manifest edjobs entry; 0.182.1 blanks a Pell share over 1, none in WY; suite 1,543 passed, 0 failed.)
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.
