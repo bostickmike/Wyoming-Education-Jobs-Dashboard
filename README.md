@@ -19,8 +19,8 @@ A live dashboard of K-12 and higher education job openings across Wyoming, with 
 
 | Data | Source |
 |---|---|
-| K-12 job postings | Each district's own job board (AppliTrack, Red Rover, SchoolSpring, TedK12, Paylocity, and school-site CMSs: Apptegy, Edlio, SmartSites, Educational Networks, SchoolBlocks, plus a few district-specific sites), plus WSBA's statewide vacancy feed for districts without their own structured board |
-| Higher ed job postings | Each institution's own job board (NEOGOV, PeopleAdmin, and the University of Wyoming's own Oracle careers site) |
+| K-12 job postings | Each district's own job board (AppliTrack, Red Rover, SchoolSpring, TedK12, Paylocity, and school-site CMSs: Apptegy, Edlio, SmartSites, Educational Networks, SchoolBlocks, plus a few district-specific sites; St. Stephens Indian School from the Bureau of Indian Education's vacancies page), plus WSBA's statewide vacancy feed for districts without their own structured board |
+| Higher ed job postings | Each of the 11 colleges' own job boards (NEOGOV, PeopleAdmin, Paylocity, a college website, and the University of Wyoming's own Oracle careers site) |
 | K-12 salary | [WSBA](https://sites.google.com/wsba-wy.org/my-wsba/wy-education-salaries) (Wyoming School Boards Association) annual teacher salary settlement and superintendent salary documents |
 | K-12 staff salaries by position | Wyoming Dept. of Education's WDE602 staff salary collection (`wde602_district_staff_salaries.csv`) |
 | K-12 teacher staffing (for vacancy rate) | NCES Common Core of Data (CCD), via the [Urban Institute Education Data Portal](https://educationdata.urban.org) |
@@ -35,7 +35,7 @@ WSBA publishes only the current year's salary settlement with no public archive,
 
 ## Automation
 
-A GitHub Actions workflow runs twice a week (Tuesdays and Fridays since 2026-11-17; Fridays only before; never on Montana's Mondays and Thursdays, since the two projects share one `CENSUS_API_KEY`), re-scrapes every source, regenerates every derived dataset, and commits and pushes if anything changed, which also redeploys the dashboard on Posit Connect Cloud. The workflow is a short caller of edjobs's reusable `weekly-run.yml`.
+A GitHub Actions workflow runs twice a week just after midnight Mountain time (Tuesdays and Fridays since 2026-11-17; Fridays only before; never on Montana's Mondays and Thursdays or Utah's Wednesdays and Saturdays, since the three dashboards share one `CENSUS_API_KEY`), re-scrapes every source, regenerates every derived dataset, and commits the new files to `main`. It then publishes the app's data files to the `data` branch, which the live dashboard reads when it starts, and moves the `deploy` branch (the one Posit Connect Cloud deploys from) up to `main`, so the app redeploys once per update rather than on every push. The workflow is a short caller of edjobs's reusable `weekly-run.yml`.
 
 These steps stop the run before anything is committed:
 
@@ -50,14 +50,14 @@ These only report (in a rolling "Scraper drift check" GitHub issue), so one find
 - Posted pay that stopped arriving from a source, titles that aren't job titles, sources with no rows in recent runs, and frozen boards (a board whose list hasn't changed in weeks).
 - A rebuild from the raw archives must reproduce the committed files; the run is checked against `run_expectations.csv`; and a meta-check reports any of these steps that crashed.
 
-Two smaller workflows: `presence.yml` records once a day which postings the platform boards and WSBA's statewide list carry (list pages only; nothing uses it yet: the plan is to date postings' endings to the day), and `upkeep.yml` keeps the schedule from being switched off by GitHub's 60-day inactivity rule and warns before a token expires.
+Two smaller workflows: `presence.yml` records once a day which postings the platform boards and WSBA's statewide list carry (list pages only): it gives the Jobs table's "Last seen on its board" and, from December 2026, dates a posting's end to the day on the boards it reads (see METHODS.md), and `upkeep.yml` keeps the schedule from being switched off by GitHub's 60-day inactivity rule and warns before a token expires.
 
 ## Repository layout
 
 - `Wy_ED_Jobs.Rmd` — the single pipeline entry point: scrapes every source, classifies and cleans postings, and adds each update's new rows to the accumulated datasets in `Wy_Ed_Jobs/`.
 - `Wy_Ed_Jobs/app.R` — the Shiny dashboard itself. Its tabs and most of its server come from edjobs (one function per tab, such as `home_tab_panel()`, and `dashboard_server_shared()`); app.R loads the data, passes Wyoming's text and settings, and keeps the one server block only Wyoming has (the WDE staff salary download).
 - `*_scrapers.R`, `k12_he_classification.R`, `drift_check.R`, `scrape_helpers.R` — Wyoming's own scrapers and its parts of classification and monitoring (name corrections, posting identity); each attaches edjobs, which holds the shared platform scrapers, classifier and checks.
-- `EDJOBS_VERSION` — the [edjobs](https://github.com/bostickmike/edjobs) version this repo pins: the R package with the code Wyoming and Montana share (platform scrapers, classifier, posting spells, the weekly run's checks, the dashboard's tabs).
+- `EDJOBS_VERSION` — the [edjobs](https://github.com/bostickmike/edjobs) version this repo pins: the R package with the code Wyoming, Montana and Utah share (platform scrapers, classifier, posting spells, the weekly run's checks, the dashboard's tabs).
 - `METHODS.md` — how the numbers are made: what counts as a posting, WSBA de-duplication, categories, pay, vacancy rate, listing duration, context data.
 - `DATA_DICTIONARY.md` (and `Wy_Ed_Jobs/data_dictionary.csv`, shown on the dashboard's Data tab) — every published file and column.
 - `history_accumulator.R` — adds each update's newly classified rows to the accumulated datasets (a same-day re-run replaces that day's rows; a column mismatch stops the run) instead of reprocessing the whole raw archive each time.
@@ -109,6 +109,17 @@ The Census county-context chunk needs a free `CENSUS_API_KEY` environment variab
 ```r
 testthat::test_dir("tests/testthat")
 ```
+
+## Other states
+
+| State | Dashboard | Repository |
+|---|---|---|
+| Montana | [live](https://bostickmike-montana-education-jobs-dashboard.share.connect.posit.cloud) | [bostickmike/Montana-Education-Jobs-Dashboard](https://github.com/bostickmike/Montana-Education-Jobs-Dashboard) |
+| Wyoming | [live](https://bostickmike-wyoming-education-jobs-dashboard.share.connect.posit.cloud) | [bostickmike/Wyoming-Education-Jobs-Dashboard](https://github.com/bostickmike/Wyoming-Education-Jobs-Dashboard) |
+| Utah | [live](https://bostickmike-utah-education-jobs-dashboard.share.connect.posit.cloud) (since 2026-12-10) | [bostickmike/Utah-Education-Jobs-Dashboard](https://github.com/bostickmike/Utah-Education-Jobs-Dashboard) |
+
+All three run on [edjobs](https://github.com/bostickmike/edjobs). The plan is to add more Mountain West states, then
+work toward national coverage.
 
 ## Licensing
 
