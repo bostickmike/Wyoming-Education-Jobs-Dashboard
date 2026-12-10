@@ -31,7 +31,7 @@
 "Casper College","KEY Camp Classroom Aide","Support Services","Uncategorized","2025-02-13","board posted date","2025-04-14",60.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","KEY Camp Counselor","Advising and Student Services","Human Services","2025-02-13","board posted date","2025-05-26",102.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","KEY Camp Instructor","Instructor/Teacher/Faculty","Uncategorized","2025-02-13","board posted date","2025-04-28",74.5,1,TRUE,"No longer listed",FALSE,TRUE
-"Casper College","KEY Camp Nurse","Healthcare","Uncategorized","2025-02-13","board posted date","2025-05-05",81.5,1,TRUE,"No longer listed",FALSE,TRUE
+"Casper College","KEY Camp Nurse","Healthcare","CTE - Health Sciences","2025-02-13","board posted date","2025-05-05",81.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","Western History Center Specialist","Professional","History","2025-02-13","board posted date","2025-03-03",18.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","Security Officer","Support Services","Uncategorized","2025-02-28","board posted date","2025-03-10",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","Bus Driver","Support Services","Uncategorized","2025-03-07","board posted date","2025-04-28",52.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -112,7 +112,7 @@
 "Casper College","KEY Camp Counselor","Advising and Student Services","Human Services","2025-12-19","board posted date","2026-04-06",108.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","KEY Camp Instructor","Instructor/Teacher/Faculty","Uncategorized","2025-12-19","board posted date","2026-04-06",108.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","KEY Camp Lead Counselor","Advising and Student Services","Human Services","2025-12-19","board posted date","2026-01-26",38.5,0,TRUE,"No longer listed",FALSE,TRUE
-"Casper College","KEY Camp Nurse","Healthcare","Uncategorized","2025-12-19","board posted date","2026-04-06",108.5,0,TRUE,"No longer listed",FALSE,TRUE
+"Casper College","KEY Camp Nurse","Healthcare","CTE - Health Sciences","2025-12-19","board posted date","2026-04-06",108.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","Security Officer","Support Services","Uncategorized","2025-12-19","board posted date","2026-02-02",45.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","CRM / Communications Coordinator","Professional","Humanities","2025-12-26","board posted date","2026-01-12",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Casper College","Early Childhood Learning Center Teacher Assistant","Support Services","Education","2026-01-06","board posted date (approximate)","2026-01-19",13.5,3,TRUE,"No longer listed",FALSE,TRUE
@@ -429,7 +429,7 @@
 "Eastern Wyoming Community College","Adjunct Health Sciences Instructor","Adjunct/Part-Time Faculty","CTE - Health Sciences","2026-06-01","board posted date",,190,25,FALSE,"Still listed",TRUE,FALSE
 "Eastern Wyoming Community College","CCRC Director","Management","Uncategorized","2026-06-02","board posted date (approximate)","2026-06-22",20.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Eastern Wyoming Community College","Assistant Rodeo Coach","Coaching or Athletics","Physical Education","2026-06-03","board posted date (approximate)","2026-07-13",40.5,2,TRUE,"No longer listed",FALSE,TRUE
-"Eastern Wyoming Community College","College Career & Readiness Center (CCRC) Director","Management","Uncategorized","2026-06-05","board posted date (approximate)","2026-07-27",52.5,21,TRUE,"No longer listed",FALSE,TRUE
+"Eastern Wyoming Community College","College Career & Readiness Center (CCRC) Director","Management","Education","2026-06-05","board posted date (approximate)","2026-07-27",52.5,21,TRUE,"No longer listed",FALSE,TRUE
 "Eastern Wyoming Community College","Adjunct Agriculture Instructor","Adjunct/Part-Time Faculty","Science","2026-06-15","board posted date",,176,11,FALSE,"Still listed",TRUE,FALSE
 "Eastern Wyoming Community College","Adjunct Arts, Humantities, Social & Behavioral Sciences Instructor","Adjunct/Part-Time Faculty","Social Science","2026-06-15","board posted date",,176,11,FALSE,"Still listed",TRUE,FALSE
 "Eastern Wyoming Community College","Adjunct College Instructor","Adjunct/Part-Time Faculty","Uncategorized","2026-06-15","board posted date",,176,11,FALSE,"Still listed",TRUE,FALSE
@@ -440,7 +440,7 @@
 "Eastern Wyoming Community College","Adjunct Physics Instructor","Adjunct/Part-Time Faculty","Science","2026-07-07","board posted date","2026-08-17",41.5,3,TRUE,"No longer listed",TRUE,FALSE
 "Eastern Wyoming Community College","Cosmetology Instructor","Instructor/Teacher/Faculty","CTE - Trades & Engineering","2026-07-22","board posted date (approximate)","2026-07-27",5.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Eastern Wyoming Community College","Custodian (Full-Time)","Maintenance & Service","Uncategorized","2026-08-03","board posted date","2026-09-14",42.5,1,TRUE,"No longer listed",FALSE,TRUE
-"Eastern Wyoming Community College","College Career & Readiness Center (CCRC) Director","Management","Uncategorized","2026-08-06","board posted date","2026-08-17",11.5,1,TRUE,"No longer listed",FALSE,TRUE
+"Eastern Wyoming Community College","College Career & Readiness Center (CCRC) Director","Management","Education","2026-08-06","board posted date","2026-08-17",11.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Eastern Wyoming Community College","Operations and Compliance Coordinator - Workforce Solutions","Professional","Uncategorized","2026-08-14","board posted date","2026-09-21",38.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Eastern Wyoming Community College","GEAR UP Director","Advising and Student Services","Education","2026-10-16","board posted date","2026-11-22",37,7,TRUE,"No longer listed",FALSE,TRUE
 "Eastern Wyoming Community College","Vet Tech (Large Animal) Instructor","Instructor/Teacher/Faculty","Science","2026-10-19","board posted date",,39,4,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
@@ -448,7 +448,7 @@
 "Eastern Wyoming Community College","Math Instructor","Instructor/Teacher/Faculty","Math","2026-10-21","board posted date",,48,2,FALSE,"Still listed",FALSE,TRUE
 "Eastern Wyoming Community College","Human Resources Coordinator","Professional","Uncategorized","2026-11-09","board posted date",,29,4,FALSE,"Still listed",FALSE,TRUE
 "Eastern Wyoming Community College","Construction Technology & Construction Management Instructor","Instructor/Teacher/Faculty","CTE - Business & Computing","2026-11-13","board posted date",,25,7,FALSE,"Still listed",FALSE,TRUE
-"Eastern Wyoming Community College","College Career & Readiness Center (CCRC) Coordinator/Instructor","Instructor/Teacher/Faculty","Uncategorized","2026-11-17","board posted date",,21,3,FALSE,"Still listed",FALSE,TRUE
+"Eastern Wyoming Community College","College Career & Readiness Center (CCRC) Coordinator/Instructor","Instructor/Teacher/Faculty","Education","2026-11-17","board posted date",,21,3,FALSE,"Still listed",FALSE,TRUE
 "Gillette College","Adjunct Instructor – Part-Time","Adjunct/Part-Time Faculty","Uncategorized","2024-08-09","board posted date","2025-04-14",248.5,0,TRUE,"No longer listed",TRUE,FALSE
 "Gillette College","Administrative Assistant to the Vice President of Academic and Student Affairs","Staff","Uncategorized","2024-08-09","board posted date","2024-09-23",45.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Gillette College","Assistant Director of Financial Aid","Advising and Student Services","Uncategorized","2024-08-09","board posted date","2024-09-09",31.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -645,7 +645,7 @@
 "Gillette College","Electrical Apprenticeship Adjunct Instructor","Adjunct/Part-Time Faculty","CTE - Trades & Engineering","2026-11-15","board posted date",,23,5,FALSE,"Still listed",TRUE,FALSE
 "Gillette College","Economics Instructor Adjunct","Adjunct/Part-Time Faculty","CTE - Business & Computing","2026-11-30","board posted date",,8,2,FALSE,"Still listed",TRUE,FALSE
 "Gillette College","MSHA Instructor","Instructor/Teacher/Faculty","CTE - Trades & Engineering","2026-11-30","board posted date",,8,2,FALSE,"Still listed",FALSE,TRUE
-"Laramie County Community College","Specialist, Building Automation Systems Control","Professional","Uncategorized","2024-05-01","board posted date","2024-09-09",131.5,100,TRUE,"No longer listed",FALSE,TRUE
+"Laramie County Community College","Specialist, Building Automation Systems Control","Professional","CTE - Trades & Engineering","2024-05-01","board posted date","2024-09-09",131.5,100,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Technician, HVAC/R","Maintenance & Service","CTE - Trades & Engineering","2024-05-10","board posted date","2024-09-09",122.5,91,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Technician, HVAC","Maintenance & Service","CTE - Trades & Engineering","2024-05-14","board posted date","2024-09-09",118.5,87,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Custodian ll (RAC)","Maintenance & Service","Uncategorized","2024-06-03","board posted date","2024-08-12",70.5,67,TRUE,"No longer listed",FALSE,TRUE
@@ -679,7 +679,7 @@
 "Laramie County Community College","Custodian I","Maintenance & Service","Uncategorized","2024-08-20","board posted date","2024-09-30",41.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Custodian I, Resident Hall","Maintenance & Service","Uncategorized","2024-09-04","board posted date","2025-01-06",124.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Journeyman Plumber","Maintenance & Service","Uncategorized","2024-09-16","board posted date","2024-11-18",63.5,4,TRUE,"No longer listed",FALSE,TRUE
-"Laramie County Community College","Specialist, Building Automation Systems Control","Professional","Uncategorized","2024-09-16","board posted date","2024-10-21",35.5,4,TRUE,"No longer listed",FALSE,TRUE
+"Laramie County Community College","Specialist, Building Automation Systems Control","Professional","CTE - Trades & Engineering","2024-09-16","board posted date","2024-10-21",35.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Technician, HVAC","Maintenance & Service","CTE - Trades & Engineering","2024-09-16","board posted date","2024-11-04",49.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Technician, HVAC/R","Maintenance & Service","CTE - Trades & Engineering","2024-09-16","board posted date","2024-11-04",49.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Director, Enrollment Services","Management","Uncategorized","2024-09-18","board posted date","2024-11-25",68.5,2,TRUE,"No longer listed",FALSE,TRUE
@@ -762,7 +762,7 @@
 "Laramie County Community College","Adjunct Instructor, Political Science - Laramie Campus","Adjunct/Part-Time Faculty","Social Science","2025-05-01","board posted date (approximate)","2026-10-19",536.5,1,TRUE,"No longer listed",TRUE,FALSE
 "Laramie County Community College","Proctor, Testing Center (Part-Time)","Advising and Student Services","Uncategorized","2025-05-01","board posted date (approximate)","2025-06-23",53.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Instructor, Economics & Public Policy; Director, WCBEA","Instructor/Teacher/Faculty","Social Science","2025-05-02","board posted date (approximate)","2025-06-16",45.5,0,TRUE,"No longer listed",FALSE,TRUE
-"Laramie County Community College","Substitute Teacher","Instructor/Teacher/Faculty","Uncategorized","2025-05-02","board posted date (approximate)","2025-06-23",52.5,0,TRUE,"No longer listed",TRUE,FALSE
+"Laramie County Community College","Substitute Teacher","Instructor/Teacher/Faculty","Education","2025-05-02","board posted date (approximate)","2025-06-23",52.5,0,TRUE,"No longer listed",TRUE,FALSE
 "Laramie County Community College","Adjunct Instructor, Cybersecurity","Adjunct/Part-Time Faculty","CTE - Business & Computing","2025-05-08","board posted date",,579,8,FALSE,"Still listed",TRUE,FALSE
 "Laramie County Community College","Adjunct Instructor, Telecommunications","Adjunct/Part-Time Faculty","Humanities","2025-05-08","board posted date",,579,8,FALSE,"Still listed",TRUE,FALSE
 "Laramie County Community College","Library Assistant (Student & Part-Time)","Staff","Library","2025-05-08","board posted date (approximate)","2025-08-04",88.5,1,TRUE,"No longer listed",FALSE,TRUE
@@ -790,7 +790,7 @@
 "Laramie County Community College","Learning Experience Coordinator","Professional","Uncategorized","2025-05-28","board posted date (approximate)","2025-07-14",47.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Marketing Campaign Specialist","Professional","CTE - Business & Computing","2025-05-28","board posted date (approximate)","2025-08-18",82.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Systems & Technology Support Specialist","Professional","Uncategorized","2025-05-28","board posted date (approximate)","2025-07-14",47.5,2,TRUE,"No longer listed",FALSE,TRUE
-"Laramie County Community College","Teacher","Instructor/Teacher/Faculty","Uncategorized","2025-05-28","board posted date (approximate)","2025-06-23",26.5,2,TRUE,"No longer listed",FALSE,TRUE
+"Laramie County Community College","Teacher","Instructor/Teacher/Faculty","Education","2025-05-28","board posted date (approximate)","2025-06-23",26.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Coordinator, Student Engagement","Professional","Uncategorized","2025-05-30","board posted date (approximate)","2025-06-23",24.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Adjunct Instructor, SEEK (Subject Matter Expert)","Adjunct/Part-Time Faculty","Uncategorized","2025-06-03","board posted date (approximate)","2025-06-09",6.5,3,TRUE,"No longer listed",TRUE,FALSE
 "Laramie County Community College","Associate Teacher","Support Services","Uncategorized","2025-06-03","board posted date (approximate)","2025-07-07",34,3,TRUE,"No longer listed",FALSE,TRUE
@@ -820,7 +820,7 @@
 "Laramie County Community College","Plant Operations Office Assistant (Part-Time)","Staff","Uncategorized","2025-06-30","board posted date (approximate)","2025-07-28",28.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Instructor/Clinical Coordinator, Physical Therapy Assistant (Open to Current HSW Employees Only)","Instructor/Teacher/Faculty","CTE - Health Sciences","2025-07-01","board posted date (approximate)","2025-07-07",6,2,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Student Assistant, Institutional Research (FWS Eligible Only)","Student Positions","Uncategorized","2025-07-01","board posted date (approximate)",,66,2,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
-"Laramie County Community College","Adjunct Instructor, Essential Systems Technology","Adjunct/Part-Time Faculty","Uncategorized","2025-07-02","board posted date (approximate)","2026-04-27",299.5,1,TRUE,"No longer listed",TRUE,FALSE
+"Laramie County Community College","Adjunct Instructor, Essential Systems Technology","Adjunct/Part-Time Faculty","CTE - Trades & Engineering","2025-07-02","board posted date (approximate)","2026-04-27",299.5,1,TRUE,"No longer listed",TRUE,FALSE
 "Laramie County Community College","Manager, Adult Education","Management","Education","2025-07-02","board posted date (approximate)","2025-08-18",47.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Pathway Coordinator, IT","Professional","Uncategorized","2025-07-02","board posted date (approximate)","2025-07-14",12.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Program Director, Respiratory Therapy","Management","CTE - Health Sciences","2025-07-02","board posted date (approximate)","2025-08-18",47.5,1,TRUE,"No longer listed",FALSE,TRUE
@@ -863,7 +863,7 @@
 "Laramie County Community College","Adjunct Instructor, Kinesiology & Health Promotion","Adjunct/Part-Time Faculty","Physical Education","2025-08-12","board posted date (approximate)","2026-07-13",335.5,3,TRUE,"No longer listed",TRUE,FALSE
 "Laramie County Community College","Baker, Talon’s Table (Part-Time & Student)","Culinary","Uncategorized","2025-08-14","board posted date (approximate)","2025-11-17",95.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Barista, Café 1968 (Part-Time)","Culinary","Uncategorized","2025-08-14","board posted date (approximate)","2026-11-02",445.5,1,TRUE,"No longer listed",FALSE,TRUE
-"Laramie County Community College","Adjunct Instructor, ACES","Adjunct/Part-Time Faculty","Uncategorized","2025-08-15","first sighting","2025-10-20",66.5,0,TRUE,"No longer listed",TRUE,FALSE
+"Laramie County Community College","Adjunct Instructor, ACES","Adjunct/Part-Time Faculty","Education","2025-08-15","first sighting","2025-10-20",66.5,0,TRUE,"No longer listed",TRUE,FALSE
 "Laramie County Community College","Stall Assistant (Part-Time + Student)","Support Services","Uncategorized","2025-08-18","board posted date (approximate)","2026-11-11",450,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "Laramie County Community College","Lab Assistant, Physical Therapy (Part-Time)","Research & Science","CTE - Health Sciences","2025-08-19","board posted date",,476,3,FALSE,"Still listed",FALSE,TRUE
 "Laramie County Community College","Student Assistant, Concept Forge/AMMC (FWS Students Only)","Student Positions","Uncategorized","2025-08-20","board posted date (approximate)","2026-08-24",369.5,2,TRUE,"No longer listed",FALSE,TRUE
@@ -899,7 +899,7 @@
 "Laramie County Community College","Program Director, Emergency Medical Services","Management","CTE - Health Sciences","2025-10-21","board posted date (approximate)","2025-11-17",27.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Instructor, Kinesiology & Health Promotion","Instructor/Teacher/Faculty","Physical Education","2025-10-22","board posted date (approximate)","2026-04-06",166.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Student Success Coach","Advising and Student Services","Physical Education","2025-10-22","board posted date (approximate)","2025-12-08",47.5,2,TRUE,"No longer listed",FALSE,TRUE
-"Laramie County Community College","Teacher","Instructor/Teacher/Faculty","Uncategorized","2025-10-24","board posted date (approximate)","2025-11-24",31.5,7,TRUE,"No longer listed",FALSE,TRUE
+"Laramie County Community College","Teacher","Instructor/Teacher/Faculty","Education","2025-10-24","board posted date (approximate)","2025-11-24",31.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Assistant, Mail Room Services (Part-Time)","Maintenance & Service","Uncategorized","2025-10-27","board posted date (approximate)","2025-12-15",49.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Director, Institutional Research","Management","Uncategorized","2025-10-27","board posted date (approximate)","2025-12-22",56.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Sports Information Coordinator/Esports Head Coach","Professional","Physical Education","2025-10-27","board posted date (approximate)","2026-01-05",70.5,4,TRUE,"No longer listed",FALSE,TRUE
@@ -980,7 +980,7 @@
 "Laramie County Community College","Executive Assistant ll (Student Services)","Professional","Uncategorized","2026-05-07","board posted date (approximate)","2026-06-22",46.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Facilities & Events Specialist","Maintenance & Service","Uncategorized","2026-05-07","board posted date (approximate)","2026-06-01",25.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Instructor/Coordinator, Electrical Workforce (Open to Current LCCC Employees Only)","Instructor/Teacher/Faculty","CTE - Trades & Engineering","2026-05-07","board posted date (approximate)","2026-05-11",4.5,1,TRUE,"No longer listed",FALSE,TRUE
-"Laramie County Community College","Lead Teacher","Instructor/Teacher/Faculty","Uncategorized","2026-05-07","board posted date (approximate)","2026-06-08",32.5,1,TRUE,"No longer listed",FALSE,TRUE
+"Laramie County Community College","Lead Teacher","Instructor/Teacher/Faculty","Education","2026-05-07","board posted date (approximate)","2026-06-08",32.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Instructor, Diesel Technology","Instructor/Teacher/Faculty","CTE - Trades & Engineering","2026-05-08","board posted date (approximate)","2026-07-27",80.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Instructor, Emerging Ag Technology","Instructor/Teacher/Faculty","CTE - Trades & Engineering","2026-05-08","board posted date (approximate)","2026-06-08",31.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Instructor, CNA","Instructor/Teacher/Faculty","CTE - Health Sciences","2026-05-13","board posted date (approximate)","2026-06-22",40.5,2,TRUE,"No longer listed",FALSE,TRUE
@@ -1009,7 +1009,7 @@
 "Laramie County Community College","Specialist, Senior Enterprise Applications","Professional","Uncategorized","2026-06-05","board posted date (approximate)","2026-07-13",38.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Adjunct Instructor, Computer Science","Adjunct/Part-Time Faculty","CTE - Business & Computing","2026-06-10","board posted date",,181,2,FALSE,"Still listed",TRUE,FALSE
 "Laramie County Community College","Retail & Training Coordinator","Professional","Uncategorized","2026-06-11","board posted date (approximate)","2026-06-22",11.5,1,TRUE,"No longer listed",FALSE,TRUE
-"Laramie County Community College","Program Director, Fine and Performing Arts","Management","Uncategorized","2026-06-12","board posted date (approximate)","2026-08-31",80.5,14,TRUE,"No longer listed",FALSE,TRUE
+"Laramie County Community College","Program Director, Fine and Performing Arts","Management","The Arts","2026-06-12","board posted date (approximate)","2026-08-31",80.5,14,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Adjunct Instructor, Engineering","Adjunct/Part-Time Faculty","CTE - Trades & Engineering","2026-06-16","board posted date",,175,3,FALSE,"Still listed",TRUE,FALSE
 "Laramie County Community College","Instructor, Health Sciences","Instructor/Teacher/Faculty","CTE - Health Sciences","2026-06-25","board posted date (approximate)","2026-07-20",25.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County Community College","Adjunct Instructor, Speech Language Pathology Assistant (SLPA)","Adjunct/Part-Time Faculty","CTE - Health Sciences","2026-06-26","board posted date (approximate)","2026-11-02",129.5,7,TRUE,"No longer listed",TRUE,FALSE
@@ -1133,11 +1133,11 @@
 "Northwest College","Senior Office Assistant for Athletics and Agriculture/Business/Communications/Equine Division","Staff","Humanities","2025-06-25","board posted date",,51,2,FALSE,"Back after a gap (not counted)",FALSE,TRUE
 "Northwest College","Adjunct - Instructor of Nursing","Adjunct/Part-Time Faculty","CTE - Health Sciences","2025-06-26","board posted date","2025-09-08",74.5,1,TRUE,"No longer listed",TRUE,FALSE
 "Northwest College","Fixed Term Instructor/Assistant Professor of Business","Instructor/Teacher/Faculty","CTE - Business & Computing","2025-07-09","board posted date","2025-08-18",40.5,2,TRUE,"No longer listed",FALSE,TRUE
-"Northwest College","Adjunct - Instructor of Ski Area Operations Courses","Adjunct/Part-Time Faculty","Uncategorized","2025-07-14","board posted date","2025-12-15",154.5,95,TRUE,"No longer listed",TRUE,FALSE
+"Northwest College","Adjunct - Instructor of Ski Area Operations Courses","Adjunct/Part-Time Faculty","Physical Education","2025-07-14","board posted date","2025-12-15",154.5,95,TRUE,"No longer listed",TRUE,FALSE
 "Northwest College","Campus Services Technician","Maintenance & Service","Uncategorized","2025-07-29","board posted date","2025-08-18",20.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Northwest College","Interim Tourism and Outdoor Recreation Specialist","Professional","Culinary/Hospitality","2025-08-25","board posted date","2026-04-20",238.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Northwest College","Network Administrator - Computing Services Coordinator","Professional","CTE - Business & Computing","2025-09-12","board posted date","2025-12-01",80.5,7,TRUE,"No longer listed",FALSE,TRUE
-"Northwest College","Visual and Performing Arts and Humanities Program Specialist","Professional","Humanities","2025-10-13","board posted date","2025-12-15",63.5,4,TRUE,"No longer listed",FALSE,TRUE
+"Northwest College","Visual and Performing Arts and Humanities Program Specialist","Professional","The Arts","2025-10-13","board posted date","2025-12-15",63.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Northwest College","Interim -TRIO Student Success Program Associate - Academic Success","Advising and Student Services","Uncategorized","2025-10-16","board posted date","2025-11-10",25.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Northwest College","Adjunct - Instructor of CAD","Adjunct/Part-Time Faculty","CTE - Trades & Engineering","2025-10-30","board posted date","2026-09-07",312.5,1,TRUE,"No longer listed",TRUE,FALSE
 "Northwest College","Facilities Technician - General Carpentry","Maintenance & Service","CTE - Trades & Engineering","2025-12-12","board posted date",,28,7,FALSE,"Board not read that update (not counted)",FALSE,TRUE
@@ -1242,7 +1242,7 @@
 "Sheridan College","Enrollment Counselor","Advising and Student Services","Human Services","2024-09-06","board posted date","2025-07-14",311.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","Enrollment Specialist/Receptionist","Administration","Uncategorized","2024-09-06","board posted date","2025-02-10",157.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","Part-time Faculty Pool - Advanced Manufacturing Instructor","Adjunct/Part-Time Faculty","CTE - Trades & Engineering","2024-09-06","board posted date",,823,0,FALSE,"Still listed",TRUE,FALSE
-"Sheridan College","(Student Position) Afterschool Group Leader - YMCA","Student Positions","Uncategorized","2024-09-13","board posted date","2025-04-14",213.5,0,TRUE,"No longer listed",FALSE,TRUE
+"Sheridan College","(Student Position) Afterschool Group Leader - YMCA","Student Positions","Education","2024-09-13","board posted date","2025-04-14",213.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Barista, The Hub on Smith","Student Positions","Uncategorized","2024-09-13","board posted date","2024-11-25",73.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Childcare Preschool Assistant-YMCA","Student Positions","Education","2024-09-13","board posted date","2025-04-14",213.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Student Workshop Manager","Student Positions","Uncategorized","2024-09-13","board posted date","2024-11-25",73.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -1327,7 +1327,7 @@
 "Sheridan College","Dental Hygiene Clinic Manager","Management","CTE - Health Sciences","2025-06-20","board posted date","2025-08-11",52.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","Mailroom Clerk (Part-Time)","Maintenance & Service","Uncategorized","2025-06-20","board posted date","2025-08-18",59.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Box Office Assistant","Student Positions","Uncategorized","2025-06-27","board posted date","2025-09-22",87.5,0,TRUE,"No longer listed",FALSE,TRUE
-"Sheridan College","(Student Position) Afterschool Group Leader - YMCA","Student Positions","Uncategorized","2025-07-11","board posted date","2025-09-22",73.5,0,TRUE,"No longer listed",FALSE,TRUE
+"Sheridan College","(Student Position) Afterschool Group Leader - YMCA","Student Positions","Education","2025-07-11","board posted date","2025-09-22",73.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Cat Care Specialist, Second Chance Sheridan Cat Rescue","Student Positions","Uncategorized","2025-07-11","board posted date","2026-01-19",192.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Childcare Preschool Assistant-YMCA","Student Positions","Education","2025-07-11","board posted date","2026-01-19",192.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Financial Aid Office Assistant","Student Positions","Uncategorized","2025-07-11","board posted date","2025-09-08",59.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -1347,7 +1347,7 @@
 "Sheridan College","(Student Position) Production Assistant- Piney Island Native Plants","Student Positions","Uncategorized","2025-08-29","board posted date",,161,0,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
 "Sheridan College","(Student Position) Student Workshop Manager","Student Positions","Uncategorized","2025-08-29","board posted date","2025-09-08",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Mailroom Assistant","Student Positions","Uncategorized","2025-09-19","board posted date","2025-09-22",3.5,0,TRUE,"No longer listed",FALSE,TRUE
-"Sheridan College","(Student Position) Afterschool Group Leader (K-5th Grade) - YMCA","Student Positions","Uncategorized","2025-09-26","board posted date","2026-01-19",115.5,0,TRUE,"No longer listed",FALSE,TRUE
+"Sheridan College","(Student Position) Afterschool Group Leader (K-5th Grade) - YMCA","Student Positions","Education","2025-09-26","board posted date","2026-01-19",115.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Construction Technology Lab Assistant","Student Positions","CTE - Trades & Engineering","2025-10-03","board posted date","2025-12-01",59.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Student Workshop Manager","Student Positions","Uncategorized","2025-10-03","board posted date","2025-12-01",59.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) TRIO/College Success Program Peer Leader","Student Positions","Education","2025-10-03","board posted date","2025-10-13",10.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -1446,7 +1446,7 @@
 "Sheridan College","Hospitality Faculty Coordinator","Instructor/Teacher/Faculty","Culinary/Hospitality","2026-07-20","board posted date","2026-08-12",23.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","Custodial Manager","Maintenance & Service","Uncategorized","2026-07-24","first sighting",,0,0,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
 "Sheridan College","Custodial Manager","Maintenance & Service","Uncategorized","2026-07-29","board posted date",,23,2,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
-"Sheridan College","(Student Position) Afterschool Group Leader (K-5th Grade) - YMCA","Student Positions","Uncategorized","2026-08-03","board posted date",,127,1,FALSE,"Still listed",FALSE,TRUE
+"Sheridan College","(Student Position) Afterschool Group Leader (K-5th Grade) - YMCA","Student Positions","Education","2026-08-03","board posted date",,127,1,FALSE,"Still listed",FALSE,TRUE
 "Sheridan College","(Student Position) Childcare Preschool Assistant-YMCA","Student Positions","Education","2026-08-03","board posted date",,127,1,FALSE,"Still listed",FALSE,TRUE
 "Sheridan College","(Student Position) WCA Production Assistant","Student Positions","Uncategorized","2026-08-03","board posted date","2026-10-12",70.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Youth Soccer Referee - YMCA","Student Positions","Human Services","2026-08-03","board posted date",,127,1,FALSE,"Still listed",FALSE,TRUE
@@ -1489,7 +1489,7 @@
 "Sheridan College","Adult Education Director","Management","Education","2026-10-06","board posted date",,10,3,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
 "Sheridan College","(Student Position) Maintenance Assistant","Student Positions","Uncategorized","2026-10-19","board posted date",,50,4,FALSE,"Still listed",FALSE,TRUE
 "Sheridan College","Part Time Adult Education Instructor","Adjunct/Part-Time Faculty","Education","2026-10-28","board posted date",,41,23,FALSE,"Still listed",FALSE,TRUE
-"Sheridan College","Part Time HSE/ELA Instructor","Adjunct/Part-Time Faculty","Uncategorized","2026-10-28","board posted date","2026-11-16",19.5,2,TRUE,"No longer listed",FALSE,TRUE
+"Sheridan College","Part Time HSE/ELA Instructor","Adjunct/Part-Time Faculty","Education","2026-10-28","board posted date","2026-11-16",19.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Education Assistant","Student Positions","Education","2026-11-03","board posted date","2026-11-29",26.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","(Student Position) Agriculture Office Assistant","Student Positions","Science","2026-11-13","board posted date","2026-11-29",16.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan College","Facilities Specialist (Temporary)","Temporary Position","Uncategorized","2026-11-17","board posted date","2026-11-25",8.5,3,TRUE,"No longer listed",FALSE,TRUE
@@ -1563,7 +1563,7 @@
 "University of Wyoming","Marketing and Communications Specialist III - Business Enterprises","Professional","Humanities","2024-08-09","board posted date","2024-08-12",3.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Mental Health Counselor - University Counseling Center","Healthcare","Human Services","2024-08-09","board posted date","2025-02-10",185.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Nurse Practitioner - Family Medicine Residency Programs Cheyenne","Healthcare","CTE - Health Sciences","2024-08-09","board posted date","2024-10-28",80.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Nurse, Registered - Albany Community Health Clinic","Healthcare","Uncategorized","2024-08-09","board posted date","2024-10-14",66.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Nurse, Registered - Albany Community Health Clinic","Healthcare","CTE - Health Sciences","2024-08-09","board posted date","2024-10-14",66.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate-School of Nursing","Staff","CTE - Health Sciences","2024-08-09","board posted date","2024-11-18",101.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate, Senior - Student Media","Staff","Uncategorized","2024-08-09","board posted date","2024-09-02",24.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate, Senior - UW Extension","Staff","Extension/Outreach","2024-08-09","board posted date","2024-08-12",3.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -1626,7 +1626,7 @@
 "University of Wyoming","Pooled Position Limited Tempor - Production/Custom Fulfillment Coordinator","Temporary Position","Uncategorized","2024-08-09","board posted date","2024-10-14",66.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor - Recycling Crew Position","Temporary Position","Uncategorized","2024-08-09","board posted date","2024-10-14",66.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor - Research Aide - ADA","Temporary Position","Uncategorized","2024-08-09","board posted date","2024-12-16",129.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Pooled Position Limited Tempor - Research Nurse","Healthcare","Uncategorized","2024-08-09","board posted date","2024-09-30",52.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Pooled Position Limited Tempor - Research Nurse","Healthcare","CTE - Health Sciences","2024-08-09","board posted date","2024-09-30",52.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor - Retail Dining Barista","Temporary Position","Uncategorized","2024-08-09","board posted date","2024-12-23",136.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor - Retail Dining Dishwasher","Temporary Position","Uncategorized","2024-08-09","board posted date","2024-10-28",80.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor - Safety and Laboratory Student Technician","Temporary Position","Science","2024-08-09","board posted date","2024-08-26",17.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -1757,14 +1757,14 @@
 "University of Wyoming","Hourly Pooled-Academic Athletic Tutor","Advising and Student Services","Uncategorized","2024-08-16","board posted date","2024-10-28",73.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Lecturer Assistant - Agricultural Communications","Instructor/Teacher/Faculty","Humanities","2024-08-16","board posted date","2024-12-30",136.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Marketing Coordinator - Institutional Marketing","Professional","CTE - Business & Computing","2024-08-16","board posted date","2024-10-07",52.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Nurse, Registered - Student Health Services","Healthcare","Uncategorized","2024-08-16","board posted date","2025-01-27",164.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Nurse, Registered - Student Health Services","Healthcare","CTE - Health Sciences","2024-08-16","board posted date","2025-01-27",164.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Nursing Supervisor - Student Health Services","Healthcare","CTE - Health Sciences","2024-08-16","board posted date","2024-09-30",45.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate, Senior - 4-H Youth Development Program","Staff","Extension/Outreach","2024-08-16","board posted date","2024-08-26",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor - Basketball Table Crew","Temporary Position","Uncategorized","2024-08-16","board posted date","2024-10-28",73.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor-Outdoor Program Field Instructor-Campus Rec","Instructor/Teacher/Faculty","Physical Education","2024-08-16","board posted date","2024-09-23",38.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Program Coordinator, Senior - ASUW","Professional","Uncategorized","2024-08-16","board posted date","2024-10-07",52.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Programmer Analyst - Applications & Customer Relations","Technical","Uncategorized","2024-08-16","board posted date","2024-11-18",94.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Psychiatric Nurse Practitioner - Student Health Services","Healthcare","Uncategorized","2024-08-16","board posted date","2024-12-16",122.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Psychiatric Nurse Practitioner - Student Health Services","Healthcare","CTE - Health Sciences","2024-08-16","board posted date","2024-12-16",122.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Research Pilot - Atmospheric Science","Research & Science","CTE - Trades & Engineering","2024-08-16","board posted date","2024-09-23",38.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Testing Coordinator - Disability Support Services","Professional","Education","2024-08-16","board posted date","2024-12-23",129.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Work Study - HR Employment Office Aide","Student Positions","Uncategorized","2024-08-16","board posted date","2024-08-26",10.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -1796,13 +1796,13 @@
 "University of Wyoming","Data Control Specialist - UW Foundation","Technical","Uncategorized","2024-08-30","board posted date","2024-09-23",24.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Design Engineer - Facilities Engineering","Technical","The Arts","2024-08-30","board posted date","2024-09-16",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Grants Manager- EPSCoR/IDEA Office","Management","Uncategorized","2024-08-30","board posted date","2024-09-16",17.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Hourly Pooled - ACES Part-Time Front Office Assistant","Staff","Uncategorized","2024-08-30","board posted date","2024-09-16",17.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Hourly Pooled - ACES Part-Time Front Office Assistant","Staff","Education","2024-08-30","board posted date","2024-09-16",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Chemistry Research Lab Aid","Staff","Science","2024-08-30","board posted date","2024-10-07",38.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Lecturer,Asst,-BSW Program Director-Division of Social Work","Instructor/Teacher/Faculty","Human Services","2024-08-30","board posted date","2024-12-30",122.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Library Specialist - Studio Coe, UW Libraries User Services Division","Professional","Library","2024-08-30","board posted date","2024-09-09",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Licensed Clinical Social Worker - Albany Community Health Clinic","Healthcare","Human Services","2024-08-30","board posted date",,14,0,FALSE,"Back after a gap (not counted)",FALSE,TRUE
 "University of Wyoming","Makerspace Coordinator - Engineering & Physical Sciences Deans Office","Professional","Education","2024-08-30","board posted date","2024-10-14",45.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Marketing & Comm Spec. - VP for Research & Economic Development Office","Professional","CTE - Business & Computing","2024-08-30","board posted date","2024-09-16",17.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Marketing & Comm Spec. - VP for Research & Economic Development Office","Professional","Humanities","2024-08-30","board posted date","2024-09-16",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Assistant, Senior - Accounting Office","Staff","CTE - Business & Computing","2024-08-30","board posted date","2024-09-09",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate - Albany Community Health Clinic","Healthcare","Uncategorized","2024-08-30","board posted date","2024-09-02",3.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate - Visual Arts","Staff","The Arts","2024-08-30","board posted date","2024-09-02",3.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -2124,7 +2124,7 @@
 "University of Wyoming","Administrative Associate - Science Institute","Staff","Science","2025-01-17","board posted date","2025-01-27",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Assistant Athletic Director, Academics","Coaching or Athletics","Uncategorized","2025-01-17","board posted date","2025-01-27",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Asst Professor - Applied Artificial Intelligence","Instructor/Teacher/Faculty","CTE - Business & Computing","2025-01-17","board posted date","2025-05-19",122.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Business Manager, Executive - Visual and Performing Arts","Administration","CTE - Business & Computing","2025-01-17","board posted date","2025-03-03",45.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Business Manager, Executive - Visual and Performing Arts","Administration","The Arts","2025-01-17","board posted date","2025-03-03",45.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","College Relations Rep - College of Arts & Sciences","Professional","Science","2025-01-17","board posted date","2025-02-17",31.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Community Outreach Coordinator II - Botany","Professional","Science","2025-01-17","board posted date","2025-01-20",3.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Cook I - Chick-fil-A","Culinary","Uncategorized","2025-01-17","board posted date","2025-01-27",10.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -2214,7 +2214,7 @@
 "University of Wyoming","Nurse, Registered - Family Medicine Residency Programs Casper","Healthcare","CTE - Health Sciences","2025-02-13","board posted date","2025-03-03",18.5,1,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate - UW Ross Hall Shared Staff Center","Staff","Uncategorized","2025-02-13","board posted date","2025-02-17",4.5,1,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate, Senior - 4-H Youth Development Program","Staff","Extension/Outreach","2025-02-13","board posted date","2025-03-03",18.5,1,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Office Associate, Senior - ACES","Staff","Uncategorized","2025-02-13","board posted date","2025-02-17",4.5,1,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Office Associate, Senior - ACES","Staff","Education","2025-02-13","board posted date","2025-02-17",4.5,1,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor - News Director","Temporary Position","Uncategorized","2025-02-13","board posted date","2025-08-04",172.5,1,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Preventive Maintenance Technician","Maintenance & Service","Uncategorized","2025-02-13","board posted date","2025-02-24",11.5,1,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Program Coordinator, Senior - Wyoming Conservation Corps","Professional","Science","2025-02-13","board posted date","2025-09-15",214.5,1,TRUE,"No longer listed",FALSE,TRUE
@@ -2414,7 +2414,7 @@
 "University of Wyoming","Office Associate, Senior - Cowboy Joe Club","Staff","Uncategorized","2025-05-09","board posted date","2025-06-02",24.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Pooled Position Limited Tempor-Athletic Training Aid","Temporary Position","Physical Education","2025-05-09","board posted date","2025-11-03",178.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Program Coordinator - MBA & Professional Graduate Programs","Professional","CTE - Business & Computing","2025-05-09","board posted date","2025-06-09",31.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Academic Advising Professional - ACES","Advising and Student Services","Uncategorized","2025-05-16","board posted date","2025-06-30",45,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Academic Advising Professional - ACES","Advising and Student Services","Education","2025-05-16","board posted date","2025-06-30",45,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Area Supervisor - Chick-fil-A","Management","Uncategorized","2025-05-16","board posted date","2025-09-29",136.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Coordinator, Prospect & Donor Strategy - UW Foundation","Professional","Uncategorized","2025-05-16","board posted date","2025-06-02",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Custodian - Washakie Dining Center","Maintenance & Service","Uncategorized","2025-05-16","board posted date","2025-08-18",94.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -2612,7 +2612,7 @@
 "University of Wyoming","Nurse, Licensed Practical - Family Medicine Residency Programs Casper","Healthcare","CTE - Health Sciences","2025-07-25","board posted date","2025-08-04",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate, Senior - Early Care & Education Center","Staff","Education","2025-07-25","board posted date","2025-08-04",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Program Manager, Small Business Development Center","Management","CTE - Business & Computing","2025-07-25","board posted date","2025-08-11",17.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Work Study - ACES Office Aide","Student Positions","Uncategorized","2025-07-25","board posted date","2025-08-18",24.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Work Study - ACES Office Aide","Student Positions","Education","2025-07-25","board posted date","2025-08-18",24.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Work Study - Business Office Student Staff, Campus Recreation","Student Positions","Physical Education","2025-07-25","board posted date","2025-09-01",38.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Work Study - ECTL Office Aide, Ellbogen Center for Teaching & Learning","Student Positions","Uncategorized","2025-07-25","board posted date","2025-10-13",80.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Work Study - HR Employment Office Aide","Student Positions","Uncategorized","2025-07-25","board posted date","2025-10-27",94.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -2627,9 +2627,9 @@
 "University of Wyoming","Hourly Pooled - Life Drawing / Croquis Nude Model","Staff","The Arts","2025-08-01","board posted date","2026-02-02",185.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - WWAMI Exam Proctor/Office Aide","Professional","Uncategorized","2025-08-01","board posted date","2025-08-25",24.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled -Academic Athletic Tutor","Advising and Student Services","Uncategorized","2025-08-01","board posted date","2026-02-02",185.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Marketing & Comm Specialist - University Store","Professional","CTE - Business & Computing","2025-08-01","board posted date","2025-08-18",17.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Marketing & Comm Specialist - University Store","Professional","Humanities","2025-08-01","board posted date","2025-08-18",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Medical Assistant - Family Medicine Residency Programs Casper","Healthcare","CTE - Health Sciences","2025-08-01","board posted date","2025-08-11",10.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Nurse, Registered - Albany Community Health Clinic","Healthcare","Uncategorized","2025-08-01","board posted date","2025-08-18",17.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Nurse, Registered - Albany Community Health Clinic","Healthcare","CTE - Health Sciences","2025-08-01","board posted date","2025-08-18",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate - Ross Hall Shared Staff Center","Staff","Uncategorized","2025-08-01","board posted date","2025-08-11",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Preventive Mt Technician - Preventive Maintenance","Maintenance & Service","Uncategorized","2025-08-01","board posted date","2025-08-11",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Work Study - Animal Science Lab Assistant","Student Positions","Science","2025-08-01","board posted date","2025-11-03",94.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -2769,7 +2769,7 @@
 "University of Wyoming","Project Coordinator, Senior - Pokes Center for Community Resources","Professional","Uncategorized","2025-09-12","board posted date","2025-12-01",80.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Property Manager, UW Apartments - Housing","Management","Uncategorized","2025-09-12","board posted date","2025-09-22",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Security Officer - University Police","Support Services","Criminal Justice","2025-09-12","board posted date","2025-12-15",94.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Student Health Services Practitioner - Physician's Assistant or Primary Care Nurse Practitioner","Healthcare","Uncategorized","2025-09-12","board posted date","2025-09-22",10.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Student Health Services Practitioner - Physician's Assistant or Primary Care Nurse Practitioner","Healthcare","CTE - Health Sciences","2025-09-12","board posted date","2025-09-22",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Work Study - Sculpture Assistant, Visual Arts","Student Positions","The Arts","2025-09-12","board posted date","2025-11-03",52.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Assistant Librarian - Scholarly Communications & Open Publishing Librarian","Instructor/Teacher/Faculty","Library","2025-09-19","board posted date","2026-01-05",108.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Assistant Professor – Nuclear Science/Engineering, School of Energy Resources Directors Office","Instructor/Teacher/Faculty","CTE - Trades & Engineering","2025-09-19","board posted date","2026-03-16",178.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -2798,7 +2798,7 @@
 "University of Wyoming","Library Assistant, Senior - Processing, Collection Management Unit, UW Libraries","Staff","Library","2025-09-19","board posted date","2025-09-29",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Marketing/Graphic Design Specialist - VP for Research & Economic Development Office","Professional","The Arts","2025-09-19","board posted date","2025-10-06",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Medical Assistant - Family Medicine Residency Programs Casper","Healthcare","CTE - Health Sciences","2025-09-19","board posted date","2025-09-29",10.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Nurse, Registered - Albany Community Health Clinic","Healthcare","Uncategorized","2025-09-19","board posted date","2025-10-20",31.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Nurse, Registered - Albany Community Health Clinic","Healthcare","CTE - Health Sciences","2025-09-19","board posted date","2025-10-20",31.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Open Rank Professor - College of Law, Energy, Environmental, and Natural Resources Law","Instructor/Teacher/Faculty","Legal","2025-09-19","board posted date","2025-10-20",31.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Project Manager, Info Tech","Management","Uncategorized","2025-09-19","board posted date","2025-10-06",17.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Regional Director - Small Business Development Center","Management","CTE - Business & Computing","2025-09-19","board posted date","2025-10-06",17.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -2818,7 +2818,7 @@
 "University of Wyoming","Office Assistant, Senior - Family Medicine Residency Programs Cheyenne","Healthcare","CTE - Health Sciences","2025-09-26","board posted date","2026-02-16",143.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Post Doc Res Assoc - Atmospheric Science","Research & Science","Science","2025-09-26","board posted date",,98,0,FALSE,"Back after a gap (not counted)",FALSE,TRUE
 "University of Wyoming","Research Scientist, Asst - Haub School of Environment & Natural Resources","Research & Science","Science","2025-09-26","board posted date","2025-10-27",31.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Student Health Services Practitioner - Physician's Assistant or Nurse Practitioner","Healthcare","Uncategorized","2025-09-26","board posted date","2026-02-02",129.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Student Health Services Practitioner - Physician's Assistant or Nurse Practitioner","Healthcare","CTE - Health Sciences","2025-09-26","board posted date","2026-02-02",129.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Work Study - ATS","Student Positions","Uncategorized","2025-09-26","board posted date","2026-01-26",122.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Academic Advising Professional, Senior - Haub School of Environment & Natural Resources","Advising and Student Services","Science","2025-10-03","board posted date","2025-12-15",73.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Administrative Associate - Dean of Student Office","Staff","Uncategorized","2025-10-03","board posted date","2025-11-03",31.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -2886,7 +2886,7 @@
 "University of Wyoming","Hourly Pooled - Social Media Manager, Student Media","Student Positions","Uncategorized","2025-10-31","board posted date","2026-04-27",178.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Wyoming State Vet Lab (WSVL) Student Employee","Student Positions","Science","2025-10-31","board posted date","2026-04-27",178.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Medical Assistant - Family Medicine Residency Programs Casper","Healthcare","CTE - Health Sciences","2025-10-31","board posted date","2025-11-10",10.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Nurse, Registered - Albany Community Health Clinic","Healthcare","Uncategorized","2025-10-31","board posted date","2026-01-12",73.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Nurse, Registered - Albany Community Health Clinic","Healthcare","CTE - Health Sciences","2025-10-31","board posted date","2026-01-12",73.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Office Associate - School of Teacher Education","Instructor/Teacher/Faculty","Education","2025-10-31","board posted date","2025-11-10",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Radiation Safety Officer - UW Safety Office","Professional","Uncategorized","2025-10-31","board posted date","2026-01-19",80.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","SEO Project Coordinator - Upward Bound Laramie County Coordinator","Professional","Education","2025-10-31","board posted date",,70,0,FALSE,"Back after a gap (not counted)",FALSE,TRUE
@@ -2975,7 +2975,7 @@
 "University of Wyoming","Hourly Pooled - Part-Time Custodian - UW Housing","Maintenance & Service","Uncategorized","2025-12-19","board posted date","2026-01-26",38.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Research Aide - Collaboration Program in Natural Resources","Support Services","Science","2025-12-19","board posted date","2026-02-09",52.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled- Research Assistant Sheridan (IMAGINE/Mealor)","Research & Science","Uncategorized","2025-12-19","board posted date","2026-04-27",129.5,0,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Nurse, Registered - Student Health Services","Healthcare","Uncategorized","2025-12-19","board posted date","2026-02-23",66.5,0,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Nurse, Registered - Student Health Services","Healthcare","CTE - Health Sciences","2025-12-19","board posted date","2026-02-23",66.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","SEO Project Coordinator - Upward Bound Fremont County Coordinator","Professional","Education","2025-12-19","board posted date","2026-03-30",101.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Work Study Posn Student - Library Aide, Stacks Maintenance, University Libraries","Student Positions","Library","2025-12-19","board posted date","2026-03-16",87.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Associate Lecturer - BSN Program Director, School of Nursing","Instructor/Teacher/Faculty","CTE - Health Sciences","2025-12-26","board posted date",,217,0,FALSE,"Board not read that update (not counted)",FALSE,TRUE
@@ -3066,7 +3066,7 @@
 "University of Wyoming","Work Study Posn Student - Front Desk Attendant, Training Table","Student Positions","Uncategorized","2026-01-30","board posted date (approximate)","2026-05-04",94.5,0,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Extension Educator,Asst - Sublette Co. Ag & Natural Resources","Instructor/Teacher/Faculty","Extension/Outreach","2026-02-03","board posted date (approximate)","2026-04-06",62.5,3,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Preventive Mt Technician - Preventive Maintenance","Maintenance & Service","Uncategorized","2026-02-03","board posted date (approximate)","2026-03-23",48.5,3,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Business Manager, Executive - Visual and Performing Arts","Administration","CTE - Business & Computing","2026-02-04","board posted date (approximate)","2026-03-16",40.5,2,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Business Manager, Executive - Visual and Performing Arts","Administration","The Arts","2026-02-04","board posted date (approximate)","2026-03-16",40.5,2,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Asst Professor - School of Teacher Education","Instructor/Teacher/Faculty","Education","2026-02-06","board posted date (approximate)","2026-04-27",80.5,7,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Clinical Asst Professor - School of Pharmacy","Instructor/Teacher/Faculty","CTE - Health Sciences","2026-02-06","board posted date (approximate)",,175,7,FALSE,"Board not read that update (not counted)",FALSE,TRUE
 "University of Wyoming","Extension Educator, Asst - 4-H Youth Development, Uinta Co.","Instructor/Teacher/Faculty","Extension/Outreach","2026-02-06","board posted date (approximate)","2026-03-09",31.5,7,TRUE,"No longer listed",FALSE,TRUE
@@ -3188,7 +3188,7 @@
 "University of Wyoming","Visiting Assistant Professor - Photography","Instructor/Teacher/Faculty","The Arts","2026-03-20","board posted date (approximate)","2026-05-11",52.5,7,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Student Educational Opportunity (SEO) Tutor","Student Positions","Education","2026-03-24","board posted date (approximate)",,129,3,FALSE,"Board not read that update (not counted)",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Student Educational Opportunity (SEO) Tutor","Student Positions","Education","2026-03-24","board posted date","2026-09-21",181.5,143,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Psychiatric Nurse Practitioner - Albany Community Health Clinic","Healthcare","Uncategorized","2026-03-24","board posted date (approximate)","2026-05-11",48.5,3,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Psychiatric Nurse Practitioner - Albany Community Health Clinic","Healthcare","CTE - Health Sciences","2026-03-24","board posted date (approximate)","2026-05-11",48.5,3,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Campus Recreation - Outdoor Program Climbing Wall Assistant","Staff","Physical Education","2026-03-25","board posted date (approximate)","2026-05-18",54.5,2,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Campus Recreation - Outdoor Program Climbing Wall Route Setter","Staff","Physical Education","2026-03-25","board posted date (approximate)","2026-04-27",33.5,2,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Campus Recreation - Outdoor Program Office Assistant","Staff","Physical Education","2026-03-25","board posted date (approximate)","2026-04-27",33.5,2,TRUE,"No longer listed",FALSE,TRUE
@@ -3334,7 +3334,7 @@
 "University of Wyoming","Academic Advising Professional - College of Arts and Sciences Advising Center","Advising and Student Services","Science","2026-05-12","board posted date (approximate)","2026-06-01",20.5,3,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Administrative Associate - Institutional Advancement & UW Foundation","Staff","Uncategorized","2026-05-12","board posted date (approximate)","2026-06-01",20.5,3,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Pokes Center for Community Resources (PCCR) Assistant","Staff","Uncategorized","2026-05-12","board posted date (approximate)",,80,3,FALSE,"Board not read that update (not counted)",FALSE,TRUE
-"University of Wyoming","Nurse Practitioner - Albany Community Health Clinic","Healthcare","Uncategorized","2026-05-12","board posted date (approximate)","2026-06-29",48.5,3,TRUE,"No longer listed",FALSE,TRUE
+"University of Wyoming","Nurse Practitioner - Albany Community Health Clinic","Healthcare","CTE - Health Sciences","2026-05-12","board posted date (approximate)","2026-06-29",48.5,3,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Medical Laboratory Technician, Family Medicine Residency Programs Casper","Healthcare","CTE - Health Sciences","2026-05-13","board posted date (approximate)","2026-05-25",12.5,2,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Manager, State Seed Certification Service","Management","Uncategorized","2026-05-13","board posted date (approximate)","2026-06-15",33.5,2,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Marketing and Communications Specialist III - Wyoming Institute for Disabilities","Professional","CTE - Health Sciences","2026-05-13","board posted date (approximate)",,16,2,FALSE,"Back after a gap (not counted)",FALSE,TRUE
@@ -3497,7 +3497,7 @@
 "University of Wyoming","Assistant Equipment Manager - Athletics","Coaching or Athletics","Uncategorized","2026-07-08","board posted date (approximate)","2026-07-27",19.5,2,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Career Services Professional - College of Agriculture, Life Sciences, and Natural Resources","Professional","CTE - Trades & Engineering","2026-07-08","board posted date","2026-11-22",137,37,TRUE,"Closed (its page says)",FALSE,TRUE
 "University of Wyoming","Computer Maintenance Technician, Senior - Academic Technology Services","Technical","CTE - Business & Computing","2026-07-08","board posted date (approximate)","2026-07-20",12.5,2,TRUE,"No longer listed",FALSE,TRUE
-"University of Wyoming","Physician, Student Health - Student Health Services","Healthcare","Uncategorized","2026-07-08","board posted date",,153,37,FALSE,"Still listed",FALSE,TRUE
+"University of Wyoming","Physician, Student Health - Student Health Services","Healthcare","CTE - Health Sciences","2026-07-08","board posted date",,153,37,FALSE,"Still listed",FALSE,TRUE
 "University of Wyoming","Assoc Professor-Graduate Program Coordinator-FWWSON","Instructor/Teacher/Faculty","CTE - Health Sciences","2026-07-09","board posted date",,152,36,FALSE,"Still listed",FALSE,TRUE
 "University of Wyoming","Assoc Professor-Graduate Program Director (Clinical-Fixed term)-FWWSON","Instructor/Teacher/Faculty","CTE - Health Sciences","2026-07-09","board posted date",,152,36,FALSE,"Still listed",FALSE,TRUE
 "University of Wyoming","GEAR-UP Wyoming Grant Manager - Student Educational Opportunity","Management","Education","2026-07-09","board posted date","2026-09-21",74.5,36,TRUE,"No longer listed",FALSE,TRUE
@@ -3513,7 +3513,7 @@
 "University of Wyoming","Hourly Pooled - Office Aide, Scheduler - General Counsels Office","Support Services","Uncategorized","2026-07-10","board posted date (approximate)","2026-07-27",17.5,7,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Lecturer, Asst-Nursing","Instructor/Teacher/Faculty","CTE - Health Sciences","2026-07-10","board posted date","2026-11-02",115.5,35,TRUE,"No longer listed",FALSE,TRUE
 "University of Wyoming","Logistics Handler I - Material Services","Maintenance & Service","CTE - Trades & Engineering","2026-07-10","board posted date (approximate)",,21,0,FALSE,"Board not read that update (not counted)",FALSE,TRUE
-"University of Wyoming","Physician, Student Health - Student Health Services","Healthcare","Uncategorized","2026-07-10","board posted date (approximate)",,21,0,FALSE,"Board not read that update (not counted)",FALSE,TRUE
+"University of Wyoming","Physician, Student Health - Student Health Services","Healthcare","CTE - Health Sciences","2026-07-10","board posted date (approximate)",,21,0,FALSE,"Board not read that update (not counted)",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Research Intern - Sheridan, WY (Dr. Harris)","Student Positions","Uncategorized","2026-07-13","board posted date",,148,32,FALSE,"Still listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled-ECEC Kitchen Coordinator","Culinary","Uncategorized","2026-07-13","board posted date",,148,32,FALSE,"Still listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Nude Model for Visual Arts Courses","Staff","The Arts","2026-07-14","board posted date",,147,31,FALSE,"Still listed",FALSE,TRUE
@@ -3791,7 +3791,7 @@
 "University of Wyoming","Hourly Pooled - Office Aide and Delivery Driver, Student Media","Student Positions","Uncategorized","2026-09-11","board posted date",,88,7,FALSE,"Still listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Part Time Bus Driver, Transportation Services","Support Services","CTE - Trades & Engineering","2026-09-11","board posted date","2026-11-16",66.5,0,TRUE,"Closed (its page says)",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Sales Representative, Student Media","Student Positions","Uncategorized","2026-09-11","board posted date",,88,0,FALSE,"Still listed",FALSE,TRUE
-"University of Wyoming","Nurse, Registered - Wyoming Family Practice, Casper","Healthcare","Uncategorized","2026-09-11","board posted date",,88,7,FALSE,"Still listed",FALSE,TRUE
+"University of Wyoming","Nurse, Registered - Wyoming Family Practice, Casper","Healthcare","CTE - Health Sciences","2026-09-11","board posted date",,88,7,FALSE,"Still listed",FALSE,TRUE
 "University of Wyoming","Facilities Specialist - Housing","Maintenance & Service","Uncategorized","2026-09-14","board posted date","2026-11-29",76.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Academic Athletic Tutor","Advising and Student Services","Uncategorized","2026-09-14","board posted date",,85,4,FALSE,"Still listed",FALSE,TRUE
 "University of Wyoming","Hourly Pooled - Cowboy Coach Peer Mentor","Student Positions","Physical Education","2026-09-14","board posted date",,60,4,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
@@ -4199,7 +4199,7 @@
 "Western Wyoming Community College","Adjunct Faculty - Engineering","Adjunct/Part-Time Faculty","CTE - Trades & Engineering","2026-03-03","board posted date",,280,3,FALSE,"Still listed",TRUE,FALSE
 "Western Wyoming Community College","Adjunct Faculty - Physics","Adjunct/Part-Time Faculty","Science","2026-03-03","board posted date",,280,3,FALSE,"Still listed",TRUE,FALSE
 "Western Wyoming Community College","Information Systems Lab Assistant (Part Time)","Research & Science","CTE - Business & Computing","2026-03-03","board posted date (approximate)","2026-04-13",41.5,3,TRUE,"No longer listed",FALSE,TRUE
-"Western Wyoming Community College","Performing Arts Office Assistant (Part Time Benefited)","Staff","Uncategorized","2026-03-03","board posted date (approximate)","2026-03-23",20.5,3,TRUE,"No longer listed",FALSE,TRUE
+"Western Wyoming Community College","Performing Arts Office Assistant (Part Time Benefited)","Staff","The Arts","2026-03-03","board posted date (approximate)","2026-03-23",20.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Western Wyoming Community College","Adjunct Faculty - Powerline Technology","Adjunct/Part-Time Faculty","CTE - Trades & Engineering","2026-03-04","board posted date",,279,2,FALSE,"Still listed",TRUE,FALSE
 "Western Wyoming Community College","Adjunct Faculty - Yoga Instructor","Adjunct/Part-Time Faculty","Physical Education","2026-03-12","board posted date (approximate)","2026-07-27",137.5,1,TRUE,"No longer listed",TRUE,FALSE
 "Western Wyoming Community College","GEAR UP Outreach Advisor (Part Time) - Pinedale","Advising and Student Services","Education","2026-03-13","board posted date (approximate)","2026-04-13",31.5,7,TRUE,"No longer listed",FALSE,TRUE
