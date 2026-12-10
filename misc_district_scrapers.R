@@ -555,7 +555,7 @@ parse_educational_networks_postings <- function(html_text) {
 # A modern client-side-rendered app (built with "Manus", per its own
 # window.__MANUS_HOST_DEV__ global -- confirmed via a plain fetch: raw HTML
 # has no posting text, only a JS bundle with no embedded job data baked in
-# at build time, unlike e.g. fetch_paylocity_jobs()'s window.pageData).
+# at build time, unlike e.g. edjobs::fetch_paylocity_postings()'s window.pageData).
 # Real job titles are genuine <h1>-<h5> headings, unlike Apptegy's free
 # prose -- confirmed via a live DOM query, not just innerText, since
 # innerText's flattened line order didn't reliably put each title
@@ -627,7 +627,7 @@ misc_district_registry <- local({
 # supplement to one. Snowy Range Academy is the one confirmed case
 # (Laramie Montessori Charter School, the other real charter school found,
 # has its own clean Paylocity source instead -- see
-# direct_api_scrapers.R::fetch_paylocity_jobs() and Wy_ED_Jobs.Rmd's
+# edjobs::fetch_paylocity_postings() and Wy_ED_Jobs.Rmd's
 # charter-school block). Previously this project's own comments claimed
 # Snowy Range "already surfaces via WSBA with no extra code needed," which
 # turned out to be wrong: fetch_all_misc_district_postings() below only
