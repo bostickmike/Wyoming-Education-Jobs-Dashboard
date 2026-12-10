@@ -1949,9 +1949,17 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   parser is renamed `parse_paylocity_k12_jobs()` (edjobs 0.182.0 now exports a `parse_paylocity_jobs()`, which it
   masked). It stays local: its links (lowercase "/recruiting/jobs/Details/") feed that school's Posting_ID, so moving to
   the edjobs reader would make its posting read as new. Merging the two readers is open (below).
-- [ ] One Paylocity reader: Laramie Montessori (K-12, `parse_paylocity_k12_jobs()`) onto edjobs
-  `fetch_paylocity_postings()` with its Posting_ID kept (a link normalization or an ID-change entry), then delete the
-  local one. (Pin 0.181.0 -> 0.182.1, manifest edjobs entry; 0.182.1 blanks a Pell share over 1, none in WY; suite 1,543 passed, 0 failed.)
+- [x] Pin edjobs 0.182.1 (2026-12-09, 2b22ac8): 0.181.0 -> 0.182.1, manifest edjobs entry; 0.182.1 blanks a Pell share
+  over 1, none in WY; suite 1,543 passed, 0 failed.
+- [x] One Paylocity reader (2026-12-10): Laramie Montessori (K-12) reads its board with edjobs
+  `fetch_paylocity_postings(Job_Link)` (the Rmd and its `state_config.R` spec); WY's `fetch_paylocity_jobs()` /
+  `parse_paylocity_k12_jobs()` are deleted. No ID change was needed: `k12_link_posting_id()` lower-cases the link, so
+  edjobs's ".../Recruiting/Jobs/Details/<id>" gives the same "paylocity:<id>" (checked on the fixture and live 12-10:
+  4 jobs, the 3 in `posting_spells_k12.csv` with their IDs; Intervention Teacher is new). The school's `location`
+  becomes "Laramie, WY" (the job's city) instead of the location's name, "Laramie Montessori Charter School"; nothing
+  keys on it once the ID matches (`find_k12_new_postings()` pairs by title + location only for new IDs). Tests now
+  check the K-12 ID from both link forms. Suite (testthat::test_dir) 1,491 passed, 0 failed (main 1,489 by the same
+  count).
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.

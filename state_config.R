@@ -49,8 +49,8 @@ WY_MISC_SCRAPER_SPECS <- list(
   PrairieViewHeuristic = scraper_spec("fetch_prairieview_postings", "Job_Link", session = TRUE, fixture_prefix = "prairieview")
 )
 WY_OTHER_K12_SCRAPER_SPECS <- list(
-  Paylocity = scraper_spec("fetch_paylocity_jobs", list("Platform_Key", function(row) basename(row$Job_Link)),
-                           parse_fn = "parse_paylocity_k12_jobs")
+  # Laramie Montessori: edjobs's reader (0.182.0) on the board in Job_Link (the colleges' default spec reads Feed_URL).
+  Paylocity = scraper_spec("fetch_paylocity_postings", "Job_Link", parse_fn = "parse_paylocity_jobs")
 )
 # Colleges. `Job_Link`: the page a person would visit (the drift check's
 # corroboration step), not necessarily the endpoint the scraper reads.

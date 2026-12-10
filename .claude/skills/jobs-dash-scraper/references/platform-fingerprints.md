@@ -17,7 +17,7 @@
 | Paycom | `paycomonline.net` | client key | `fetch_paycom_postings` | — |
 | ADP WFN | `workforcenow.adp.com` | cid | split-feed, see `direct_api_scrapers.R` | — |
 | isolved Hire | `<sub>.isolvedhire.com` | sub | see `direct_api_scrapers.R` | — |
-| Paylocity | `recruiting.paylocity.com` | company GUID | — | `fetch_paylocity_jobs` |
+| Paylocity | `recruiting.paylocity.com` | company GUID | — | `fetch_paylocity_postings` (edjobs) |
 | SimpleHire / Oracle Cloud | `simplehire.com`, `*.oraclecloud.com` | — | — | HE-specific |
 
 The most common win: a district's own "Employment" page is just a link out to one of the rows above. **Follow outbound links**, because the ATS is the target and the district page isn't.

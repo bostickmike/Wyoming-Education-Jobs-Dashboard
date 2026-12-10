@@ -191,7 +191,7 @@ test_that("the raw row fills Pay_* with NA for a source that states no pay (edjo
   expect_type(normalized$Pay_Min, "double")
 })
 
-test_that("parse_paylocity_k12_jobs extracts the embedded window.pageData JSON from a real fixture", {
+test_that("edjobs parse_paylocity_jobs reads Laramie Montessori's board and keeps its Posting_ID; extracts the embedded window.pageData JSON from a real fixture", {
   # Real fixture: Laramie Montessori Charter School's Paylocity recruiting
   # page. Confirmed the full job list is embedded as JSON directly in the
   # raw HTML (window.pageData = {...}) rather than fetched via a separate
@@ -199,19 +199,22 @@ test_that("parse_paylocity_k12_jobs extracts the embedded window.pageData JSON f
   # needed despite the page being a React app.
   html <- paste(readLines(test_path("fixtures", "paylocity_laramie_montessori.html"), warn = FALSE, encoding = "UTF-8"), collapse = "\n")
 
-  result <- parse_paylocity_k12_jobs(html)
+  result <- parse_paylocity_jobs(html)
 
   expect_equal(nrow(result), 1)
   expect_equal(result$Title, "School Custodian-evening")
-  expect_equal(result$Location, "Laramie Montessori Charter School")
+  expect_equal(result$Location, "Laramie, WY")
   expect_equal(result$Posted_Date, "2026-06-24")
-  expect_equal(result$Link, "https://recruiting.paylocity.com/recruiting/jobs/Details/4263561")
+  expect_equal(result$Link, "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4263561")
+  # WY's own reader (until 2026-12-09) wrote ".../recruiting/jobs/Details/<id>"; the K-12 ID is the same either way.
+  expect_equal(k12_link_posting_id(result$Link), "paylocity:4263561")
+  expect_equal(k12_link_posting_id("https://recruiting.paylocity.com/recruiting/jobs/Details/4263561"), "paylocity:4263561")
 })
 
-test_that("parse_paylocity_k12_jobs returns zero rows (not an error) when window.pageData is absent", {
-  result <- parse_paylocity_k12_jobs("<html><body>Not a Paylocity page</body></html>")
+test_that("edjobs parse_paylocity_jobs returns zero rows (not an error) when window.pageData is absent", {
+  result <- parse_paylocity_jobs("<html><body>Not a Paylocity page</body></html>")
   expect_equal(nrow(result), 0)
-  expect_equal(names(result), c("Title", "Location", "Posted_Date", "Link"))
+  expect_true(all(c("Title", "Location", "Posted_Date", "Link") %in% names(result)))
 })
 
 test_that("AppliTrack postings carry their job ID, per-posting link and closing date", {
