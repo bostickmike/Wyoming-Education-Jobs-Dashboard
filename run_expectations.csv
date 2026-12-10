@@ -17,3 +17,4 @@
 "private_wyotech","2026-12-11","2027-01-15","Wy_Ed_Jobs/hedata.xlsx","Institution == ""WyoTech""","","5","","WyoTech's Paylocity board, Laramie jobs (11 on 2026-12-09; edjobs 0.182.0)"
 "private_wyotech_laramie_only","2026-12-11","2027-01-15","Wy_Ed_Jobs/hedata.xlsx","Institution == ""WyoTech"" & !grepl(""WY$"", Location)","","","0","WyoTech's out-of-state field recruiters are left out (Location_Pattern ""WY$"")"
 "private_wcc","2026-12-11","2027-01-15","Wy_Ed_Jobs/hedata.xlsx","Institution == ""Wyoming Catholic College""","","1","","Wyoming Catholic College's page (3 on 2026-12-09)"
+"bie_st_stephens_ccd","2026-12-11","2027-01-15","Wy_Ed_Jobs/salarymap2.csv","District == ""St. Stephens Indian School"" & !is.na(Enrollment) & !is.na(Teachers_Total_FTE)","","1","1","St. Stephens Indian School is on the map with its CCD figures from the BIE list (edjobs 0.184.0; 193 students, 13 teacher FTE in the 2026-12-10 rehearsal)"

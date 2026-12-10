@@ -1,1 +1,2 @@
-"Type","Source","Reason","Acknowledged"
+"Type","Source","Reason","Acknowledged","Empty_Text"
+"K-12","St. Stephens Indian School","BIE's national vacancies page; the school posts about 7-10 jobs a year, so most weeks it has none. Empty_Text: the page doesn't name its town (claude-notes/2026-12-10_tribal-bie-schools)","2026-12-10","(?s)^(?!.*\b(St\.?|Saint) Stephens\b)"

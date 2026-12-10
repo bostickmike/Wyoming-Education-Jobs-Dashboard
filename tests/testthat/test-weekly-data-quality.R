@@ -157,7 +157,10 @@ test_that("percentage / rate columns are stored as proportions in [0, 1] (not 0-
   for (col in c("Mining_Employment_Share", "Pell_Recipient_Share")) {
     expect_true(in_band(dh[[col]], 0, 1), info = paste("salarymap", col))
   }
-  expect_true(all(is.na(dh$Enrollment_Change_Pct) | abs(dh$Enrollment_Change_Pct) <= 1),
+  # WyoTech (private, added 2026-12-09) reopened in 2018 and has grown since: IPEDS undergraduate fall enrollment 38
+  # (2018), 253, 585, 742, 993, 1,206 (2023); +442% over five years in the 2026-12-10 rehearsal. 5 still catches a
+  # misread (a lost digit is +900%). Utah's sweep raised its bound for Ensign College the same way (2.5).
+  expect_true(all(is.na(dh$Enrollment_Change_Pct) | abs(dh$Enrollment_Change_Pct) <= 5),
               info = "salarymap Enrollment_Change_Pct")
   expect_true(all(is.na(dh$Population_Change_Pct) | abs(dh$Population_Change_Pct) <= 0.5),
               info = "salarymap Population_Change_Pct")

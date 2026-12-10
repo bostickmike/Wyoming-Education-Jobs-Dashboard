@@ -288,9 +288,15 @@ test_that("Enrollment_Change_Pct is a real institution-level 5-year trend for HE
   expect_true(any(!is.na(he$Enrollment_Change_Pct)))
   # Loose sanity range -- a real 5-year FTE swing of more than 90% at any
   # WY public HE institution would be implausible and more likely a units
-  # error than genuine enrollment collapse/boom.
-  he_values <- he$Enrollment_Change_Pct[!is.na(he$Enrollment_Change_Pct)]
+  # error than genuine enrollment collapse/boom. The private colleges (from
+  # 2026-12-09) can move more: WyoTech reopened in 2018 and grew +442% over
+  # five years (IPEDS 38 -> 1,206 undergraduates, 2018-2023), so they get the
+  # sweep's bound, 5 (a lost digit is +900%).
+  private <- he$Name %in% c("WyoTech", "Wyoming Catholic College")
+  he_values <- he$Enrollment_Change_Pct[!is.na(he$Enrollment_Change_Pct) & !private]
   expect_true(all(he_values > -0.9 & he_values < 0.9))
+  private_values <- he$Enrollment_Change_Pct[!is.na(he$Enrollment_Change_Pct) & private]
+  expect_true(all(abs(private_values) <= 5))
   # Not every institution moved the same direction (real data, not a
   # hardcoded sign) -- Central Wyoming College grew while most others
   # shrank over this window.
