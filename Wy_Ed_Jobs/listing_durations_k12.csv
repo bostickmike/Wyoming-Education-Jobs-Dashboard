@@ -588,7 +588,7 @@
 "Big Horn School District 1","MS Head Track Coach","Athletics","Other","2026-08-24","board posted date","2026-09-21",28.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Big Horn School District 1","Middle School Assistant Boys Basketball Coach-Rocky","Athletics","Other","2026-10-12","board posted date","2026-10-26",14.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Big Horn School District 1","Middle School Head Wrestling Coach","Athletics","Other","2026-10-12","board posted date","2026-10-26",14.5,4,TRUE,"No longer listed",FALSE,TRUE
-"Big Horn School District 1","CAREER AND TECHNICAL EDUCATION TEACHER (Grades 6-12)","Teacher","CTE - Trades, Ag & Technical","2026-10-14","board posted date","2026-11-29",46.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Big Horn School District 1","CAREER AND TECHNICAL EDUCATION TEACHER (Grades 6-12)","Teacher","CTE - Trades, Ag & Technical","2026-10-14","board posted date","2026-12-01",48,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Big Horn School District 1","RMES Special Education Para Educator","Paraprofessional","Special Education - General","2026-10-27","board posted date","2026-11-16",20.5,3,TRUE,"Closed (its page says)",FALSE,TRUE
 "Big Horn School District 1","Assistant Girls/Boys High School Wrestling Coach-RMHS","Athletics","Other","2026-11-06","board posted date","2026-11-29",23.5,0,TRUE,"Closed (its page says)",FALSE,TRUE
 "Big Horn School District 1","Custodian-Burlington 40hrs/week","Custodial/Maintenance","Other","2026-11-24","board posted date",,14,3,FALSE,"Still listed",FALSE,TRUE
@@ -722,7 +722,7 @@
 "Big Horn School District 3","Paraprofessional- Elementary School","Paraprofessional","Elementary","2026-08-04","board posted date","2026-08-09",5,0,TRUE,"No longer listed",FALSE,TRUE
 "Big Horn School District 3","Paraprofessional- Elementary School","Paraprofessional","Elementary","2026-08-21","board posted date","2026-09-07",17.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Big Horn School District 3","Custodian","Custodial/Maintenance","Other","2026-10-14","board posted date","2026-10-26",12.5,2,TRUE,"No longer listed",FALSE,TRUE
-"Big Horn School District 3","Industrial Arts Education Teacher","Teacher","CTE - Trades, Ag & Technical","2026-10-19","board posted date","2026-12-03",45,4,TRUE,"Closed (its page says)",FALSE,TRUE
+"Big Horn School District 3","Industrial Arts Education Teacher","Teacher","CTE - Trades, Ag & Technical","2026-10-19","board posted date","2026-12-02",44.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "Big Horn School District 3","Industrial Arts Teacher","Teacher","CTE - Trades, Ag & Technical","2026-10-20","board posted date",,17,3,FALSE,"Moved to another board (not counted)",FALSE,TRUE
 "Big Horn School District 3","Industrial Arts Teacher","Teacher","CTE - Trades, Ag & Technical","2026-10-20","board posted date","2026-12-06",47,24,TRUE,"No longer listed",FALSE,TRUE
 "Big Horn School District 3","Paraprofessional- Elementary School","Paraprofessional","Elementary","2026-11-20","board posted date",,18,4,FALSE,"Still listed",FALSE,TRUE
@@ -774,8 +774,8 @@
 "Big Horn School District 4","21 CCLC After School Program Activity Leaders","Child Care","Other","2026-08-03","first sighting","2026-10-26",84.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Big Horn School District 4","Bus Driver","Transportation","Other","2026-08-03","first sighting","2026-10-26",84.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Big Horn School District 4","Substitute","Substitute","Other","2026-08-03","first sighting","2026-10-26",84.5,0,TRUE,"No longer listed",TRUE,FALSE
-"Big Horn School District 4","Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-09-16","board posted date","2026-11-29",74.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
-"Big Horn School District 4","PreK Paraprofessional","Paraprofessional","Early Childhood","2026-10-09","board posted date","2026-11-29",51.5,0,TRUE,"Closed (its page says)",FALSE,TRUE
+"Big Horn School District 4","Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-09-16","board posted date","2026-12-01",76,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Big Horn School District 4","PreK Paraprofessional","Paraprofessional","Early Childhood","2026-10-09","board posted date","2026-12-01",53,0,TRUE,"Closed (its page says)",FALSE,TRUE
 "Big Horn School District 4","PreK Paraprofessional","Paraprofessional","Early Childhood","2026-12-03","board posted date",,5,1,FALSE,"Still listed",FALSE,TRUE
 "Big Horn School District 4","Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-12-03","board posted date",,5,1,FALSE,"Still listed",FALSE,TRUE
 "Campbell County School District 1","Substitute School Nurse","Substitute","Other","2024-06-04","board posted date",,248,80,FALSE,"Moved to another board (not counted)",TRUE,FALSE
@@ -2106,12 +2106,12 @@
 "Campbell County School District 1","Elementary Head Custodian","Custodial/Maintenance","Elementary","2026-11-11","board posted date","2026-11-24",13,2,TRUE,"Canceled (board says)",FALSE,TRUE
 "Campbell County School District 1","Instructional Assistant - SPEA Hearing Impaired","Paraprofessional","Other","2026-11-11","board posted date","2026-11-24",13,2,TRUE,"Canceled (board says)",FALSE,TRUE
 "Campbell County School District 1","Nutrition Service Assistant","Food Services","Other","2026-11-11","board posted date","2026-11-25",14,2,TRUE,"Canceled (board says)",FALSE,TRUE
-"Campbell County School District 1","Custodian","Custodial/Maintenance","Other","2026-11-12","board posted date","2026-11-22",10,1,TRUE,"Canceled (board says)",FALSE,TRUE
+"Campbell County School District 1","Custodian","Custodial/Maintenance","Other","2026-11-12","board posted date","2026-11-22",10.5,1,TRUE,"Canceled (board says)",FALSE,TRUE
 "Campbell County School District 1","Instructional Assistant - SPEA - ASD","Paraprofessional","Special Education - General","2026-11-18","board posted date",,20,2,FALSE,"Still listed",FALSE,TRUE
 "Campbell County School District 1","Instructional Assistant - SPEA - High Needs","Paraprofessional","Other","2026-11-18","board posted date",,20,2,FALSE,"Still listed",FALSE,TRUE
 "Campbell County School District 1","Speech/Language Pathologist","Support Services","Other","2026-11-18","board posted date",,20,2,FALSE,"Still listed",FALSE,TRUE
 "Campbell County School District 1","Student Custodian","Custodial/Maintenance","Other","2026-11-18","board posted date",,20,2,FALSE,"Still listed",FALSE,TRUE
-"Campbell County School District 1","Instructional Assistant - Special Programs Education Assistant","Paraprofessional","Other","2026-11-19","board posted date","2026-12-06",17,1,TRUE,"Filled (board says)",FALSE,TRUE
+"Campbell County School District 1","Instructional Assistant - Special Programs Education Assistant","Paraprofessional","Other","2026-11-19","board posted date","2026-12-07",18.5,1,TRUE,"Filled (board says)",FALSE,TRUE
 "Campbell County School District 1","Instructional Assistant - SPEA","Paraprofessional","Other","2026-11-25","board posted date",,13,2,FALSE,"Still listed",FALSE,TRUE
 "Campbell County School District 1","Instructional Teacher Assistant","Paraprofessional","Other","2026-11-25","board posted date",,13,2,FALSE,"Still listed",FALSE,TRUE
 "Campbell County School District 1","Student Custodian","Custodial/Maintenance","Other","2026-11-25","board posted date","2026-12-01",6,2,TRUE,"Under review (board says)",FALSE,TRUE
@@ -2321,7 +2321,7 @@
 "Carbon County School District 1","Substitute Bus Driver","Substitute","Other","2026-08-03","first sighting","2026-10-26",84.5,0,TRUE,"No longer listed",TRUE,FALSE
 "Carbon County School District 1","Athletic/Activities Director","Administration","Other","2026-08-05","board posted date","2026-08-12",7.5,6,TRUE,"No longer listed",FALSE,TRUE
 "Carbon County School District 1","Athletic/Activities Director Rawlins High School","Administration","Other","2026-08-07","first sighting","2026-08-09",2,0,TRUE,"No longer listed",FALSE,TRUE
-"Carbon County School District 1","Food Service Worker","Food Services","Other","2026-08-14","board posted date","2026-11-29",107.5,7,TRUE,"Closed (its page says)",FALSE,TRUE
+"Carbon County School District 1","Food Service Worker","Food Services","Other","2026-08-14","board posted date","2026-12-02",110.5,7,TRUE,"Closed (its page says)",FALSE,TRUE
 "Carbon County School District 1","Maintenance Director","Custodial/Maintenance","Other","2026-09-03","board posted date","2026-10-05",32.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Carbon County School District 1","Special Ed. Para Professional","Paraprofessional","Special Education - General","2026-09-10","board posted date","2026-09-14",4.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Carbon County School District 1","Speech Para Professional","Paraprofessional","Other","2026-09-10","board posted date","2026-09-21",11.5,1,TRUE,"No longer listed",FALSE,TRUE
@@ -2831,7 +2831,7 @@
 "Converse County School District 2","Night Custodian","Custodial/Maintenance","Other","2026-08-20","board posted date","2026-09-07",18.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Converse County School District 2","Junior High Assistant Wrestling Coach","Athletics","Other","2026-09-14","board posted date","2026-10-05",21.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Converse County School District 2","JH Assistant Girls Basketball Coach","Athletics","Other","2026-10-20","board posted date","2026-11-02",13.5,3,TRUE,"No longer listed",FALSE,TRUE
-"Converse County School District 2","Technology Support Specialist","Support Services","Other","2026-11-04","board posted date","2026-12-06",32,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Converse County School District 2","Technology Support Specialist","Support Services","Other","2026-11-04","board posted date","2026-12-06",32.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Converse County School District 2","Intensive Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-11-19","board posted date",,19,1,FALSE,"Still listed",FALSE,TRUE
 "Converse County School District 2","Activity Bus Driver/Mechanic","Transportation","Other","2026-12-03","board posted date",,5,1,FALSE,"Still listed",FALSE,TRUE
 "Crook County School District 1","Substitute Bus Drivers","Substitute","Other","2023-11-02","board posted date",,617,295,FALSE,"Board not read that update (not counted)",TRUE,FALSE
@@ -2999,7 +2999,7 @@
 "Crook County School District 1","Head High School Track Coach - SS","Athletics","Other","2026-04-07","board posted date",,245,3,FALSE,"Still listed",FALSE,TRUE
 "Crook County School District 1","Junior High Boys Wrestling Coach - HS","Athletics","Other","2026-04-07","board posted date","2026-10-26",202.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Crook County School District 1","Junior High Girls Wrestling Coach - HS","Athletics","Other","2026-04-07","board posted date","2026-11-02",209.5,3,TRUE,"Filled (board says)",FALSE,TRUE
-"Crook County School District 1","Junior High Girls Wrestling Coach - SS","Athletics","Other","2026-04-07","board posted date","2026-11-22",229,3,TRUE,"Filled (board says)",FALSE,TRUE
+"Crook County School District 1","Junior High Girls Wrestling Coach - SS","Athletics","Other","2026-04-07","board posted date","2026-11-22",229.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Crook County School District 1","Transportation Coordinator","Transportation","Other","2026-04-07","board posted date","2026-04-27",20.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Crook County School District 1","Custodian - MES","Custodial/Maintenance","Other","2026-04-08","board posted date",,2,2,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
 "Crook County School District 1","Full-Time Summer Custodian - Hulett","Custodial/Maintenance","Other","2026-04-08","board posted date",,2,2,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
@@ -3028,7 +3028,7 @@
 "Crook County School District 1","Head High School Football Coach - Sundance","Athletics","Other","2026-04-23","board posted date","2026-05-25",32.5,8,TRUE,"No longer listed",FALSE,TRUE
 "Crook County School District 1","Full-Time Custodian - Hulett","Custodial/Maintenance","Other","2026-04-30","board posted date","2026-05-18",18.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Crook County School District 1","Junior High Boys Wrestling Coach - MS","Athletics","Other","2026-04-30","board posted date","2026-11-02",186.5,183,TRUE,"Filled (board says)",FALSE,TRUE
-"Crook County School District 1","Assistant High School Girls Basketball Coach - Sundance","Athletics","Other","2026-05-27","board posted date","2026-11-22",179,2,TRUE,"Filled (board says)",FALSE,TRUE
+"Crook County School District 1","Assistant High School Girls Basketball Coach - Sundance","Athletics","Other","2026-05-27","board posted date","2026-11-22",179.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Crook County School District 1","Assistant High School Boys Basketball Coach - MS","Athletics","Other","2026-05-29","board posted date","2026-10-12",136.5,7,TRUE,"Filled (board says)",FALSE,TRUE
 "Crook County School District 1","Head High School Golf Coach - Fall","Athletics","Other","2026-05-29","board posted date","2026-07-27",59.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Crook County School District 1","Part-Time Custodian - HS","Custodial/Maintenance","Other","2026-05-29","board posted date","2026-08-05",68.5,7,TRUE,"No longer listed",FALSE,TRUE
@@ -3065,7 +3065,7 @@
 "Crook County School District 1","Head High School Track Coach - Moorcroft","Athletics","Other","2026-09-22","board posted date","2026-10-26",34.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Crook County School District 1","Junior High Boys Basketball Coach","Athletics","Other","2026-09-22","board posted date","2026-11-09",48.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Crook County School District 1","Full-Time Custodian","Custodial/Maintenance","Other","2026-10-06","board posted date","2026-10-26",20.5,3,TRUE,"Filled (board says)",FALSE,TRUE
-"Crook County School District 1","Junior High Boys Wrestling Coach - SS","Athletics","Other","2026-11-02","board posted date","2026-11-22",20,4,TRUE,"Filled (board says)",FALSE,TRUE
+"Crook County School District 1","Junior High Boys Wrestling Coach - SS","Athletics","Other","2026-11-02","board posted date","2026-11-22",20.5,4,TRUE,"Filled (board says)",FALSE,TRUE
 "Fremont County School District 1","Assistant Coed Swim Coach","Athletics","Other","2024-05-20","board posted date","2025-02-10",266.5,74,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 1","Assistant Football Coach (2 positions)","Athletics","Other","2024-05-20","board posted date","2024-08-12",84.5,74,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 1","Assistant Girls Swim Coach - Diving","Athletics","Other","2024-05-20","board posted date","2024-08-19",91.5,74,TRUE,"No longer listed",FALSE,TRUE
@@ -3358,7 +3358,7 @@
 "Fremont County School District 1","Head 7th Grade Boys Basketball Coach","Athletics","Elementary","2026-09-04","board posted date","2026-11-16",73.5,7,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 1","Head Boys Soccer Coach","Athletics","Other","2026-09-11","board posted date","2026-11-02",52.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 1","Office Assistant - Attendance Secretary","Staff","Other","2026-09-11","board posted date","2026-09-21",10.5,0,TRUE,"No longer listed",FALSE,TRUE
-"Fremont County School District 1","7th Grade Boys Assistant Basketball Coach","Athletics","Elementary","2026-09-16","board posted date","2026-12-03",78,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 1","7th Grade Boys Assistant Basketball Coach","Athletics","Elementary","2026-09-16","board posted date","2026-12-03",78.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 1","Custodian","Custodial/Maintenance","Other","2026-09-16","board posted date","2026-10-05",19.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 1","Special Education Teacher (Resource)","Teacher","Special Education - General","2026-09-22","board posted date","2026-10-05",13.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 1","Bus Monitor - Special Education","Transportation","Special Education - General","2026-09-25","board posted date","2026-10-12",17.5,0,TRUE,"No longer listed",FALSE,TRUE
@@ -3375,7 +3375,7 @@
 "Fremont County School District 1","8th Assistant Volleyball Coach","Athletics","Other","2026-11-04","board posted date",,34,2,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 1","Assistant Track Coach","Athletics","Other","2026-11-04","board posted date","2026-11-09",5.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 1","Assistant Boys Soccer Coach","Athletics","Other","2026-11-13","board posted date",,25,7,FALSE,"Still listed",FALSE,TRUE
-"Fremont County School District 1","Assistant Girls Wrestling Coach","Athletics","Other","2026-11-23","board posted date","2026-12-06",13,1,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 1","Assistant Girls Wrestling Coach","Athletics","Other","2026-11-23","board posted date","2026-12-07",14.5,1,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 14","Bus Driver","Transportation","Other","2023-09-18","board posted date",,1177,319,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 14","Cook","Food Services","Other","2023-10-12","board posted date","2024-08-12",305.5,295,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 14","Temporary Academic Tutor","Support Services","Other","2023-11-09","board posted date","2025-03-17",494.5,267,TRUE,"No longer listed",FALSE,TRUE
@@ -3544,12 +3544,12 @@
 "Fremont County School District 2","Maintenance/Transportation/Bus Driver","Custodial/Maintenance","Other","2026-08-31","board posted date",,4,4,FALSE,"Moved to another board (not counted)",FALSE,TRUE
 "Fremont County School District 2","Maintenance/Transportation/Bus Driver","Custodial/Maintenance","Other","2026-09-01","board posted date",,45,3,FALSE,"Moved to another board (not counted)",FALSE,TRUE
 "Fremont County School District 2","Part-Time Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-09-01","board posted date","2026-11-09",69.5,3,TRUE,"No longer listed",FALSE,TRUE
-"Fremont County School District 2","Part-Time Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-09-01","board posted date","2026-11-22",82,52,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 2","Part-Time Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-09-01","board posted date","2026-11-19",79.5,52,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 2","Special Education Paraprofessional (Part-time)","Paraprofessional","Special Education - General","2026-09-01","board posted date",,45,3,FALSE,"Moved to another board (not counted)",FALSE,TRUE
 "Fremont County School District 2","2026-2027 HS Girls Basketball Assistant Coach","Athletics","Other","2026-09-24","board posted date",,75,1,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 2","Cyber Center Shift Manager","Support Services","Other","2026-10-14","board posted date","2026-11-02",19.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 2","Full Time Custodian","Custodial/Maintenance","Other","2026-11-09","board posted date",,29,4,FALSE,"Still listed",FALSE,TRUE
-"Fremont County School District 2","Full-Time Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-11-11","board posted date","2026-12-03",22,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 2","Full-Time Special Education Paraprofessional","Paraprofessional","Special Education - General","2026-11-11","board posted date","2026-12-02",21.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 21","Substitute Teacher","Substitute","Other","2023-09-12","board posted date",,1137,325,FALSE,"Relisted (not counted as an ending)",TRUE,FALSE
 "Fremont County School District 21","Family and Consumer Science Teacher","Teacher","CTE - Business & Family Sciences","2023-09-13","board posted date","2025-01-20",495.5,324,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 21","Special Education Teachers","Teacher","Special Education - General","2024-04-10","board posted date","2024-09-23",166.5,114,TRUE,"No longer listed",FALSE,TRUE
@@ -4077,7 +4077,7 @@
 "Fremont County School District 25","SUBSTITUTE TEACHER","Substitute","Other","2026-08-04","board posted date",,126,101,FALSE,"Still listed",TRUE,FALSE
 "Fremont County School District 25","FAMILY RESOURCE ADVISOR (DISTRICT 38)","Activities/Extracurricular","Other","2026-10-21","board posted date",,42,23,FALSE,"censored: still open on its page",FALSE,TRUE
 "Fremont County School District 25","HIGH SCHOOL ASSISTANT COACH (SOCCER)","Athletics","Other","2026-10-21","board posted date",,48,2,FALSE,"Still listed",FALSE,TRUE
-"Fremont County School District 25","HIGH SCHOOL HEAD COACH (SOCCER)","Athletics","Other","2026-10-21","board posted date","2026-12-03",43,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 25","HIGH SCHOOL HEAD COACH (SOCCER)","Athletics","Other","2026-10-21","board posted date","2026-12-02",42.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 25","High School Assistant Wrestling Coach","Athletics","Other","2026-10-22","board posted date","2026-11-09",18.5,1,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 25","PARA (SPED BSP)","Paraprofessional","Special Education - General","2026-10-23","board posted date",,46,21,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 25","PARA (SPED BSP)","Paraprofessional","Special Education - General","2026-10-23","board posted date",,46,21,FALSE,"Still listed",FALSE,TRUE
@@ -4085,7 +4085,7 @@
 "Fremont County School District 25","PARA (SPED IDEAL)","Paraprofessional","Special Education - General","2026-10-23","board posted date",,46,21,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 25","PARA (SPED IDEAL)","Paraprofessional","Special Education - General","2026-10-23","board posted date",,46,21,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 25","PARA (SPED IDEAL)","Paraprofessional","Special Education - General","2026-10-23","board posted date",,46,21,FALSE,"Still listed",FALSE,TRUE
-"Fremont County School District 25","PARA (SPED)","Paraprofessional","Special Education - General","2026-10-23","board posted date","2026-11-22",30,21,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 25","PARA (SPED)","Paraprofessional","Special Education - General","2026-10-23","board posted date","2026-11-22",30.5,21,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 25","HEALTH AIDE","Support Services","Other","2026-10-30","board posted date","2026-11-16",17.5,14,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 25","NATIVE AMERICAN STUDENT ADVOCATE","Support Services","Other","2026-11-02","board posted date",,36,11,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 25","CUSTODIAN FLOATER","Custodial/Maintenance","Other","2026-11-12","board posted date",,26,1,FALSE,"Still listed",FALSE,TRUE
@@ -4125,7 +4125,7 @@
 "Fremont County School District 38","Bus Monitor (2 Openings)","Transportation","Other","2026-08-04","board posted date",,126,3,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 38","Bus Driver - Substitute","Substitute","Other","2026-08-05","board posted date",,125,2,FALSE,"Still listed",TRUE,FALSE
 "Fremont County School District 38","HEAD COACH HIGH SCHOOL BOYS BASKETBALL","Athletics","Other","2026-08-21","board posted date","2026-10-19",59.5,7,TRUE,"No longer listed",FALSE,TRUE
-"Fremont County School District 38","ASSISTANT COACH HIGH SCHOOL BOYS BASKETBALL","Athletics","Other","2026-10-28","board posted date","2026-11-22",25,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 38","ASSISTANT COACH HIGH SCHOOL BOYS BASKETBALL","Athletics","Other","2026-10-28","board posted date","2026-11-19",22.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 38","HR/Payroll Specialist","Staff","Other","2026-11-13","board posted date",,25,7,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 6","Full time Custodian","Custodial/Maintenance","Other","2024-01-31","board posted date","2024-09-16",229.5,184,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 6","Assistant High School FootballCoach","Athletics","Other","2024-05-13","board posted date","2024-09-23",133.5,81,TRUE,"No longer listed",FALSE,TRUE
@@ -4173,7 +4173,7 @@
 "Fremont County School District 6","Cook","Food Services","Other","2026-04-15","board posted date","2026-04-20",5.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 6","Assistant High School Boys Basketball Coach","Athletics","Other","2026-04-22","board posted date","2026-09-14",145.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 6","Assistant HS Football Coach","Athletics","Other","2026-04-22","board posted date","2026-09-14",145.5,2,TRUE,"No longer listed",FALSE,TRUE
-"Fremont County School District 6","Grounds Keeper/Custodian","Custodial/Maintenance","Other","2026-04-23","board posted date","2026-11-29",220.5,22,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 6","Grounds Keeper/Custodian","Custodial/Maintenance","Other","2026-04-23","board posted date","2026-12-01",222,22,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 6","Temp Grounds","Custodial/Maintenance","Other","2026-04-23","board posted date","2026-05-11",18.5,8,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 6","Elementary Classroom Teacher","Teacher","Elementary","2026-04-27","board posted date","2026-05-11",14.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 6","Custodian","Custodial/Maintenance","Other","2026-05-12","board posted date","2026-10-12",153.5,3,TRUE,"No longer listed",FALSE,TRUE
@@ -4191,7 +4191,7 @@
 "Fremont County School District 6","Paraprofessional Library","Paraprofessional","Library Media","2026-08-11","first sighting","2026-09-14",34.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 6","Facilities Coordinator","Administration","Other","2026-09-15","board posted date","2026-10-12",27.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Fremont County School District 6","HS Assistant Wrestling Coach","Athletics","Other","2026-09-18","first sighting","2026-10-12",24.5,0,TRUE,"No longer listed",FALSE,TRUE
-"Fremont County School District 6","HS Assistant Wrestling Coach","Athletics","Other","2026-10-27","board posted date","2026-11-29",33.5,3,TRUE,"Closed (its page says)",FALSE,TRUE
+"Fremont County School District 6","HS Assistant Wrestling Coach","Athletics","Other","2026-10-27","board posted date","2026-12-01",35,3,TRUE,"Closed (its page says)",FALSE,TRUE
 "Fremont County School District 6","Title I Paraprofessional, Elementary","Paraprofessional","Elementary","2026-11-12","board posted date",,26,1,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 6","Bus Aide","Transportation","Other","2026-12-01","board posted date",,7,1,FALSE,"Still listed",FALSE,TRUE
 "Fremont County School District 6","Special Ed Paraprofessional","Paraprofessional","Special Education - General","2026-12-02","board posted date",,6,2,FALSE,"Still listed",FALSE,TRUE
@@ -4390,9 +4390,9 @@
 "Goshen County School District 1","Special Education Paraprofessional - Torrington High School (Reposted)","Paraprofessional","Special Education - General","2026-09-17","board posted date","2026-09-28",11.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Goshen County School District 1","Custodian (part-time) - Torrington High School","Custodial/Maintenance","Other","2026-10-05","board posted date","2026-10-12",7.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Goshen County School District 1","Special Education Paraprofessional - Office of Special Services","Paraprofessional","Special Education - General","2026-10-19","board posted date","2026-11-02",14.5,4,TRUE,"No longer listed",FALSE,TRUE
-"Goshen County School District 1","Paraprofessional - Lingle-Fort Laramie Elementary School","Paraprofessional","Elementary","2026-11-16","board posted date","2026-11-22",6,4,TRUE,"Closed (its page says)",FALSE,TRUE
+"Goshen County School District 1","Paraprofessional - Lingle-Fort Laramie Elementary School","Paraprofessional","Elementary","2026-11-16","board posted date","2026-11-23",7.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "Goshen County School District 1","Elementary Teacher - Southeast Elementary School","Teacher","Elementary","2026-11-25","board posted date",,13,2,FALSE,"Still listed",FALSE,TRUE
-"Goshen County School District 1","School Secretary - Torrington Middle School","Staff","Other","2026-11-25","board posted date","2026-12-06",11,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Goshen County School District 1","School Secretary - Torrington Middle School","Staff","Other","2026-11-25","board posted date","2026-12-07",12.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Goshen County School District 1","English Teacher - Torrington Middle School","Teacher","English Language Arts Secondary","2026-11-26","board posted date",,12,1,FALSE,"Still listed",FALSE,TRUE
 "Goshen County School District 1","Science Teacher - Torrington High School","Teacher","Science","2026-11-30","board posted date",,8,2,FALSE,"Still listed",FALSE,TRUE
 "Goshen County School District 1","Trade & Tech Education Teacher - Woods (Torrington High School)","Teacher","Other","2026-11-30","board posted date",,8,2,FALSE,"Still listed",FALSE,TRUE
@@ -6399,7 +6399,7 @@
 "Laramie County School District 1","Student Sweeper [ST05]","Custodial/Maintenance","Other","2026-04-20","board posted date",,109,4,FALSE,"Relisted (not counted as an ending)",FALSE,FALSE
 "Laramie County School District 1","Student Sweeper [ST05]","Custodial/Maintenance","Other","2026-04-20","board posted date",,109,4,FALSE,"Relisted (not counted as an ending)",FALSE,FALSE
 "Laramie County School District 1","Student Sweeper [ST05]","Custodial/Maintenance","Other","2026-04-20","board posted date","2026-08-24",126.5,113,TRUE,"Filled (board says)",FALSE,TRUE
-"Laramie County School District 1","Student Sweeper [ST05]","Custodial/Maintenance","Other","2026-04-20","board posted date","2026-12-03",227,113,TRUE,"Filled (board says)",FALSE,TRUE
+"Laramie County School District 1","Student Sweeper [ST05]","Custodial/Maintenance","Other","2026-04-20","board posted date","2026-12-02",226.5,113,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Executive Director for All-City Children's Chorus","Administration","Music","2026-04-21","board posted date","2026-05-18",27.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County School District 1","Secondary Physical Education/Health Teacher [TB07]","Teacher","Physical Education","2026-04-22","board posted date","2026-05-04",12,2,TRUE,"No longer listed",FALSE,TRUE
 "Laramie County School District 1","Special Education Resource Teacher [XT21]","Teacher","Special Education - Resource/Life Skills","2026-04-22","board posted date",,16,2,FALSE,"Relisted (not counted as an ending)",FALSE,TRUE
@@ -6909,7 +6909,7 @@
 "Laramie County School District 1","5th Grade Teacher - 2026/2027 Contract Year Only [TA11]","Teacher","Elementary","2026-10-06","board posted date","2026-10-26",20.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Resource Room [XP08]","Paraprofessional","Special Education - Resource/Life Skills","2026-10-07","board posted date",,62,2,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Resource Room [XP08]","Paraprofessional","Special Education - Resource/Life Skills","2026-10-07","board posted date","2026-11-09",33.5,2,TRUE,"Filled (board says)",FALSE,TRUE
-"Laramie County School District 1","Assistant Boys Basketball Coach [C110]","Athletics","Other","2026-10-09","board posted date","2026-12-03",55,7,TRUE,"Filled (board says)",FALSE,TRUE
+"Laramie County School District 1","Assistant Boys Basketball Coach [C110]","Athletics","Other","2026-10-09","board posted date","2026-12-02",54.5,7,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Head Track Coach","Athletics","Other","2026-10-09","board posted date",,60,7,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Special Education [XP08]","Paraprofessional","Special Education - General","2026-10-09","board posted date","2026-11-02",24.5,7,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Title I - 2026/2027 Contract Year Only [PA14]","Paraprofessional","English Language Arts Secondary","2026-10-09","board posted date","2026-11-02",24.5,7,TRUE,"Filled (board says)",FALSE,TRUE
@@ -6928,7 +6928,7 @@
 "Laramie County School District 1","Paraeducator Affective Needs [XP09]","Paraprofessional","Special Education - Resource/Life Skills","2026-10-16","board posted date",,53,7,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Title I - 2026/2027 Contract Year Only [PA14]","Paraprofessional","English Language Arts Secondary","2026-10-16","board posted date","2026-10-26",10.5,7,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Math Teacher - 2026/2027 Contract Year Only [TC23]","Teacher","Math","2026-10-19","board posted date","2026-11-02",14.5,4,TRUE,"Filled (board says)",FALSE,TRUE
-"Laramie County School District 1","Paraeducator Special Education [XP08]","Paraprofessional","Special Education - General","2026-10-20","board posted date","2026-11-29",40.5,3,TRUE,"Filled (board says)",FALSE,TRUE
+"Laramie County School District 1","Paraeducator Special Education [XP08]","Paraprofessional","Special Education - General","2026-10-20","board posted date","2026-12-01",42,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Assistant Boys Wrestling Coach","Athletics","Other","2026-10-21","board posted date",,48,2,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Custodial - Head Class 4 [CU07]","Custodial/Maintenance","Other","2026-10-21","board posted date","2026-11-02",12.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Head Dance Coach [C100]","Athletics","Other","2026-10-21","board posted date",,48,2,FALSE,"Still listed",FALSE,TRUE
@@ -6942,7 +6942,7 @@
 "Laramie County School District 1","Nutrition Services Production Kitchen Aid [NU02]","Food Services","Other","2026-11-06","board posted date",,32,0,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Special Education Teacher - 2026/2027 Contract year only [XT20]","Teacher","Special Education - General","2026-11-06","board posted date",,32,0,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Special Needs Life Skills [XP09]","Paraprofessional","Special Education - Resource/Life Skills","2026-11-09","board posted date",,29,4,FALSE,"Still listed",FALSE,TRUE
-"Laramie County School District 1","Resource Teacher - 2026/2027 Contract Year only [XT21]","Teacher","Special Education - Resource/Life Skills","2026-11-11","board posted date","2026-12-06",25,2,TRUE,"Filled (board says)",FALSE,TRUE
+"Laramie County School District 1","Resource Teacher - 2026/2027 Contract Year only [XT21]","Teacher","Special Education - Resource/Life Skills","2026-11-11","board posted date","2026-12-06",25.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Elementary Assistant Basketball Coach [C180]","Athletics","Elementary","2026-11-12","board posted date",,26,1,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Elementary Assistant Basketball Coach [C180]","Athletics","Elementary","2026-11-12","board posted date",,26,1,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Elementary Assistant Basketball Coach [C180]","Athletics","Elementary","2026-11-12","board posted date",,26,1,FALSE,"Still listed",FALSE,TRUE
@@ -6979,14 +6979,14 @@
 "Laramie County School District 1","Paraeducator Resource Room [XP08]","Paraprofessional","Special Education - Resource/Life Skills","2026-11-12","board posted date","2026-11-22",10,1,TRUE,"Under review (board says)",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Special Education - Remainder 2026/2027 contract year only [XP08]","Paraprofessional","Special Education - General","2026-11-12","board posted date",,26,1,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Special Education [XP08]","Paraprofessional","Special Education - General","2026-11-12","board posted date",,26,1,FALSE,"Still listed",FALSE,TRUE
-"Laramie County School District 1","Paraeducator Special Education [XP08]","Paraprofessional","Special Education - General","2026-11-12","board posted date","2026-11-29",17.5,1,TRUE,"Filled (board says)",FALSE,TRUE
+"Laramie County School District 1","Paraeducator Special Education [XP08]","Paraprofessional","Special Education - General","2026-11-12","board posted date","2026-12-01",19,1,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Attendance Secretary - Senior High - 2026/2027 Contract Year only [CE19]","Staff","Other","2026-11-13","board posted date","2026-11-20",7,7,TRUE,"Under review (board says)",FALSE,TRUE
 "Laramie County School District 1","Para eHelper [XP08]","Paraprofessional","Other","2026-11-13","board posted date",,25,7,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Paraeducator Special Needs Life Skills [XP09]","Paraprofessional","Special Education - Resource/Life Skills","2026-11-13","board posted date",,25,7,FALSE,"Still listed",FALSE,TRUE
-"Laramie County School District 1","Paraeducator General Study Hall [PA07]","Paraprofessional","Other","2026-11-16","board posted date","2026-11-29",13.5,4,TRUE,"Filled (board says)",FALSE,TRUE
+"Laramie County School District 1","Paraeducator General Study Hall [PA07]","Paraprofessional","Other","2026-11-16","board posted date","2026-12-01",15,4,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Nutrition Services Aid [NU02]","Food Services","Other","2026-11-19","board posted date",,19,1,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Nutrition Services Production Kitchen Aid [NU02]","Food Services","Other","2026-11-19","board posted date",,19,1,FALSE,"Still listed",FALSE,TRUE
-"Laramie County School District 1","Nutrition Services Production Kitchen Aid {NU02]","Food Services","Other","2026-11-19","board posted date","2026-12-06",17,1,TRUE,"Filled (board says)",FALSE,TRUE
+"Laramie County School District 1","Nutrition Services Production Kitchen Aid {NU02]","Food Services","Other","2026-11-19","board posted date","2026-12-04",15.5,1,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 1","Sub-Custodian [S010]","Substitute","Other","2026-11-20","board posted date",,18,4,FALSE,"Still listed",TRUE,FALSE
 "Laramie County School District 1","Title 1 Tutor - 2026/2027 Contract Year Only [M420]","Support Services","English Language Arts Secondary","2026-11-20","board posted date",,18,4,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 1","Student Sweeper [ST05]","Custodial/Maintenance","Other","2026-11-24","board posted date",,14,0,FALSE,"Still listed",FALSE,TRUE
@@ -7211,7 +7211,7 @@
 "Laramie County School District 2","Assistant High School Boys Basketball Coach (Numbers Coach)","Athletics","Other","2026-09-08","board posted date",,91,3,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 2","Bus Driver","Transportation","Other","2026-09-17","board posted date",,82,1,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 2","JH Assistant Track Coach","Athletics","Other","2026-09-23","board posted date","2026-11-16",54.5,2,TRUE,"Filled (board says)",FALSE,TRUE
-"Laramie County School District 2","Part Time School Nurse","Support Services","Other","2026-10-07","board posted date","2026-12-03",57,2,TRUE,"Filled (board says)",FALSE,TRUE
+"Laramie County School District 2","Part Time School Nurse","Support Services","Other","2026-10-07","board posted date","2026-12-02",56.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Laramie County School District 2","Head Jr High Boys Basketball Coach","Athletics","Other","2026-11-16","board posted date",,22,4,FALSE,"Still listed",FALSE,TRUE
 "Laramie County School District 2","JH Assistant Track Coach","Athletics","Other","2026-12-02","board posted date",,6,0,FALSE,"Still listed",FALSE,TRUE
 "Laramie Montessori Charter School","Montessori School Substitute Teacher","Substitute","Other","2026-08-17","board posted date",,113,4,FALSE,"Still listed",TRUE,FALSE
@@ -7858,7 +7858,7 @@
 "Lincoln County School District 2","Assistant Soccer Coach- Star Valley High School","Athletics","Other","2026-09-17","board posted date",,82,36,FALSE,"Still listed",FALSE,TRUE
 "Lincoln County School District 2","Assistant Soccer Coach- Star Valley High School","Athletics","Other","2026-09-18","first sighting",,28,0,FALSE,"Moved to another board (not counted)",FALSE,TRUE
 "Lincoln County School District 2","Permanent Substitute Bus Driver- Star Valley","Substitute","Other","2026-09-18","first sighting",,28,0,FALSE,"Board not read that update (not counted)",TRUE,FALSE
-"Lincoln County School District 2","Assistant Cheer Advisor- SVHS","Athletics","Other","2026-09-22","board posted date","2026-11-22",61,31,TRUE,"Under review (board says)",FALSE,TRUE
+"Lincoln County School District 2","Assistant Cheer Advisor- SVHS","Athletics","Other","2026-09-22","board posted date","2026-11-22",61.5,31,TRUE,"Under review (board says)",FALSE,TRUE
 "Lincoln County School District 2","Permanent Certified Substitute Teacher- Secondary Schools- Star Valley- REMAINDER OF 2026-2027 SCHOOL YEAR","Substitute","Other","2026-09-23","board posted date","2026-10-26",33.5,30,TRUE,"Under review (board says)",TRUE,FALSE
 "Lincoln County School District 2","Assistant Cheer Coach- Star Valley High School","Athletics","Other","2026-09-25","first sighting","2026-10-05",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Lincoln County School District 2","Permanent Substitute Teacher-Secondary Schools- Star Valley- 2026-2027 School Year","Substitute","Other","2026-09-25","first sighting",,21,0,FALSE,"Board not read that update (not counted)",TRUE,FALSE
@@ -8976,7 +8976,7 @@
 "Natrona School District 1","Dean Morgan Nordic Ski Aide","Athletics","Other","2026-05-22","board posted date","2026-11-02",164.5,7,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","KWHS Night Lead Custodian","Custodial/Maintenance","Other","2026-05-22","board posted date","2026-07-20",59.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Natrona School District 1","Verda James Education Support Personnel to Begin the 2026-27 School Year","Support Services","Other","2026-05-22","board posted date","2026-06-22",31.5,7,TRUE,"No longer listed",FALSE,TRUE
-"Natrona School District 1","Verda James Part-Time Education Support Personnel to Begin the 2026-27 School Year","Support Services","Other","2026-05-22","board posted date","2026-12-03",195,7,TRUE,"Under review (board says)",FALSE,TRUE
+"Natrona School District 1","Verda James Part-Time Education Support Personnel to Begin the 2026-27 School Year","Support Services","Other","2026-05-22","board posted date","2026-12-02",194.5,7,TRUE,"Under review (board says)",FALSE,TRUE
 "Natrona School District 1","Verda James Office and Records/Cafeteria Technician/Education Support Personnel to Begin the 26-27 School Year","Food Services","Other","2026-05-26","board posted date","2026-07-06",41.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Natrona School District 1","CCA Soccer Coach","Athletics","Other","2026-05-28","board posted date","2026-06-22",25.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Natrona School District 1","CCA Track Aide","Athletics","Other","2026-05-28","board posted date","2026-06-22",25.5,1,TRUE,"No longer listed",FALSE,TRUE
@@ -9134,7 +9134,7 @@
 "Natrona School District 1","Evansville/Centennial ELL Education Support Personnel","Support Services","Language","2026-09-01","board posted date",,98,3,FALSE,"Still listed",FALSE,TRUE
 "Natrona School District 1","Cottonwood Behavior and Substitute Support Personnel","Substitute","Other","2026-09-02","board posted date","2026-09-28",26.5,2,TRUE,"Filled (board says)",TRUE,FALSE
 "Natrona School District 1","Cottonwood Part Time Education Support Personnel/Cafeteria Technician","Food Services","Other","2026-09-02","board posted date",,97,2,FALSE,"Still listed",FALSE,TRUE
-"Natrona School District 1","KWHS Girls Wrestling Assistant Coach","Athletics","Other","2026-09-02","board posted date","2026-12-03",92,2,TRUE,"Under review (board says)",FALSE,TRUE
+"Natrona School District 1","KWHS Girls Wrestling Assistant Coach","Athletics","Other","2026-09-02","board posted date","2026-12-03",92.5,2,TRUE,"Under review (board says)",FALSE,TRUE
 "Natrona School District 1","KWHS Office and Records Assistant","Staff","Other","2026-09-02","board posted date","2026-09-14",12.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","NCHS Music Aide","Support Services","Music","2026-09-02","board posted date","2026-09-07",5.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","CYMS 7th Grade Girls Basketball Aide","Athletics","Elementary","2026-09-03","board posted date","2026-09-28",25.5,1,TRUE,"Filled (board says)",FALSE,TRUE
@@ -9165,7 +9165,7 @@
 "Natrona School District 1","Dean Morgan Basketball Aide - Girls 6th Grade","Athletics","Elementary","2026-09-28","board posted date",,71,4,FALSE,"Still listed",FALSE,TRUE
 "Natrona School District 1","CYMS Boys Basketball Head Coach","Athletics","Other","2026-09-30","board posted date","2026-11-16",47.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","CYMS Girls Wrestling Head Coach","Athletics","Other","2026-09-30","board posted date",,69,2,FALSE,"Still listed",FALSE,TRUE
-"Natrona School District 1","Lincoln Certified Tutor for the 2026-2027 School Year Only","Support Services","Other","2026-09-30","board posted date","2026-11-22",53,2,TRUE,"Under review (board says)",FALSE,TRUE
+"Natrona School District 1","Lincoln Certified Tutor for the 2026-2027 School Year Only","Support Services","Other","2026-09-30","board posted date","2026-11-22",53.5,2,TRUE,"Under review (board says)",FALSE,TRUE
 "Natrona School District 1","Evansville Custodian","Custodial/Maintenance","Other","2026-10-01","board posted date","2026-10-05",4.5,1,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","Lincoln Education Support Personnel/Cafeteria Technician","Food Services","Other","2026-10-01","board posted date","2026-10-05",4.5,1,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","Cottonwood Substitute on Daily Assignment","Substitute","Other","2026-10-02","board posted date",,67,7,FALSE,"Still listed",TRUE,FALSE
@@ -9174,13 +9174,13 @@
 "Natrona School District 1","Dean Morgan Custodian","Custodial/Maintenance","Other","2026-10-06","board posted date","2026-10-12",6.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","Electronics Technician","Support Services","Other","2026-10-06","board posted date","2026-10-19",13.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","Landscape and Support Services Specialist","Support Services","Other","2026-10-06","board posted date",,63,3,FALSE,"Still listed",FALSE,TRUE
-"Natrona School District 1","KWHS Education Support Specialist","Support Services","Other","2026-10-07","board posted date","2026-11-25",49.5,2,TRUE,"Filled (board says)",FALSE,TRUE
+"Natrona School District 1","KWHS Education Support Specialist","Support Services","Other","2026-10-07","board posted date","2026-11-23",47.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","Lincoln Part-Time Tutor for the 2026-27 School Year Only","Support Services","Other","2026-10-07","board posted date",,62,2,FALSE,"Still listed",FALSE,TRUE
 "Natrona School District 1","Centennial Education Support Personnel","Support Services","Other","2026-10-08","board posted date",,61,1,FALSE,"Still listed",FALSE,TRUE
 "Natrona School District 1","RHS Office and Records","Other","Other","2026-10-08","board posted date","2026-10-12",4.5,1,TRUE,"Filled (board says)",FALSE,TRUE
-"Natrona School District 1","CCA 8th Grade Boys Basketball Head Coach","Athletics","Other","2026-10-13","board posted date","2026-11-22",40,3,TRUE,"Filled (board says)",FALSE,TRUE
+"Natrona School District 1","CCA 8th Grade Boys Basketball Head Coach","Athletics","Other","2026-10-13","board posted date","2026-11-22",40.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","CCA Boys 8th Grade Basketball Aide","Athletics","Other","2026-10-13","board posted date",,56,3,FALSE,"Still listed",FALSE,TRUE
-"Natrona School District 1","CCA Girls Wrestling Head Coach","Athletics","Other","2026-10-13","board posted date","2026-11-22",40,3,TRUE,"Filled (board says)",FALSE,TRUE
+"Natrona School District 1","CCA Girls Wrestling Head Coach","Athletics","Other","2026-10-13","board posted date","2026-11-22",40.5,3,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","Day School Campus Security Officer","Support Services","Other","2026-10-14","board posted date","2026-10-26",12.5,2,TRUE,"Filled (board says)",FALSE,TRUE
 "Natrona School District 1","Centennial Cafeteria Preparation Technician","Food Services","Other","2026-10-19","board posted date",,50,4,FALSE,"Still listed",FALSE,TRUE
 "Natrona School District 1","Cottonwood Tutor for the 2026-2027 School Year Only","Support Services","Other","2026-10-19","board posted date",,50,4,FALSE,"Still listed",FALSE,TRUE
@@ -9499,11 +9499,11 @@
 "Park County School District 1","Classroom Paraeducator","Paraprofessional","Other","2026-10-06","board posted date","2026-10-26",20.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 1","Maintenance Supervisor","Custodial/Maintenance","Other","2026-10-08","board posted date","2026-11-09",32.5,1,TRUE,"Closed (its page says)",FALSE,TRUE
 "Park County School District 1","Assistant Superintendent of Teaching and Learning","Administration","Other","2026-11-09","board posted date","2026-11-30",21,4,TRUE,"Closed (its page says)",FALSE,TRUE
-"Park County School District 1","Coordinator of Special Services (Special Education)","Administration","Special Education - General","2026-11-09","board posted date","2026-12-06",27,4,TRUE,"Closed (its page says)",FALSE,TRUE
+"Park County School District 1","Coordinator of Special Services (Special Education)","Administration","Special Education - General","2026-11-09","board posted date","2026-12-06",27.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "Park County School District 1","Assistant Superintendent of Teaching and Learning Closes 11/30","Administration","Other","2026-11-10","board posted date","2026-11-29",19.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 1","Coordinator of Special Services Closes 11/30","Administration","Other","2026-11-10","board posted date","2026-11-29",19.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 1","Associate Custodian","Custodial/Maintenance","Other","2026-11-12","board posted date","2026-11-16",4.5,1,TRUE,"Closed (its page says)",FALSE,TRUE
-"Park County School District 1","Elementary Paraeducator","Paraprofessional","Elementary","2026-11-17","board posted date","2026-12-06",19,3,TRUE,"Closed (its page says)",FALSE,TRUE
+"Park County School District 1","Elementary Paraeducator","Paraprofessional","Elementary","2026-11-17","board posted date","2026-12-07",20.5,3,TRUE,"Closed (its page says)",FALSE,TRUE
 "Park County School District 1","Special Education Paraeducator","Paraprofessional","Special Education - General","2026-12-02","board posted date",,6,2,FALSE,"Still listed",FALSE,TRUE
 "Park County School District 1","Job Coach Paraeducator – Powell High School","Paraprofessional","Other","2026-12-04","board posted date",,4,4,FALSE,"Still listed",FALSE,TRUE
 "Park County School District 16","BUS DRIVERS","Transportation","Other","2024-08-02","first sighting",,371,0,FALSE,"Board not read that update (not counted)",FALSE,FALSE
@@ -9668,7 +9668,7 @@
 "Park County School District 6","Head Wrestling Coach","Athletics","Other","2026-03-18","board posted date","2026-05-04",47,2,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 6","Administrative Assistant - Athletics and Activities","Staff","Other","2026-03-27","board posted date","2026-05-04",38,7,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 6","ASD Special Education Teacher","Teacher","Special Education - General","2026-03-27","board posted date","2026-10-26",213.5,7,TRUE,"No longer listed",FALSE,TRUE
-"Park County School District 6","ASD Special Education Teacher","Teacher","Special Education - General","2026-03-27","board posted date","2026-12-06",254,210,TRUE,"Closed (its page says)",FALSE,TRUE
+"Park County School District 6","ASD Special Education Teacher","Teacher","Special Education - General","2026-03-27","board posted date","2026-12-06",254.5,210,TRUE,"Closed (its page says)",FALSE,TRUE
 "Park County School District 6","Elementary Classroom Teacher","Teacher","Elementary","2026-03-27","board posted date","2026-04-13",17.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 6","Health and Physical Education Teacher","Teacher","Physical Education","2026-03-27","board posted date","2026-04-13",17.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 6","High School Guidance Counselor","Support Services","Other","2026-03-27","board posted date","2026-05-04",38,7,TRUE,"No longer listed",FALSE,TRUE
@@ -9717,7 +9717,7 @@
 "Park County School District 6","Special Education Resource Paraeducator","Paraprofessional","Special Education - General","2026-07-16","board posted date","2026-09-07",53.5,8,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 6","School Nutrition Assistant (Part Time)","Food Services","Other","2026-07-21","board posted date","2026-09-28",69.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 6","High School Assistant Football Coach","Athletics","Other","2026-07-28","board posted date","2026-08-24",27.5,3,TRUE,"No longer listed",FALSE,TRUE
-"Park County School District 6","Kinderboost Elementary Para Educator (Part Time)","Paraprofessional","Elementary","2026-07-28","board posted date","2026-12-06",131,3,TRUE,"Closed (its page says)",FALSE,TRUE
+"Park County School District 6","Kinderboost Elementary Para Educator (Part Time)","Paraprofessional","Elementary","2026-07-28","board posted date","2026-12-06",131.5,3,TRUE,"Closed (its page says)",FALSE,TRUE
 "Park County School District 6","Middle School Assistant Football Coach","Athletics","Other","2026-07-28","board posted date","2026-08-24",27.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 6","Middle School Volleyball Coach","Athletics","Other","2026-07-28","board posted date","2026-08-24",27.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Park County School District 6","Permanent Support Specialist - Special Education","Support Services","Special Education - General","2026-07-28","board posted date","2026-08-24",27.5,3,TRUE,"No longer listed",FALSE,TRUE
@@ -9743,7 +9743,7 @@
 "Park County School District 6","High School Student Support Services/Guidance Counselor","Support Services","Other","2026-10-13","board posted date",,3,3,FALSE,"Moved to another board (not counted)",FALSE,TRUE
 "Park County School District 6","Elementary Title I Paraeducator","Paraprofessional","Elementary","2026-11-10","board posted date",,28,10,FALSE,"Still listed",FALSE,TRUE
 "Park County School District 6","Special Education Behavior Paraeducator","Paraprofessional","Special Education - General","2026-11-10","board posted date","2026-11-22",12,3,TRUE,"Closed (its page says)",FALSE,TRUE
-"Park County School District 6","Custodian (2) Positions","Custodial/Maintenance","Other","2026-11-16","board posted date","2026-12-06",20,4,TRUE,"Closed (its page says)",FALSE,TRUE
+"Park County School District 6","Custodian (2) Positions","Custodial/Maintenance","Other","2026-11-16","board posted date","2026-12-06",20.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "Park County School District 6","Elementary Para Educator","Paraprofessional","Elementary","2026-11-25","board posted date",,13,2,FALSE,"Still listed",FALSE,TRUE
 "Park County School District 6","Permanent Support Specialist - Special Education","Support Services","Special Education - General","2026-12-01","board posted date",,7,1,FALSE,"Still listed",FALSE,TRUE
 "Platte County School District 1","Assistant Cross-Country Coach","Athletics","Other","2024-08-02","first sighting","2024-08-12",10.5,0,TRUE,"No longer listed",FALSE,FALSE
@@ -10491,7 +10491,7 @@
 "Sheridan County School District 2","English Language /Special Education Paraprofessional - Highland Park Elementary","Paraprofessional","Special Education - General","2026-06-01","board posted date","2026-08-05",65.5,4,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan County School District 2","IT Summer Intern","Support Services","CTE - Business & Family Sciences","2026-06-04","board posted date","2026-08-12",69.5,8,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan County School District 2","Sheridan High School Assistant Volleyball Coach - 9th Grade B Team","Athletics","Other","2026-06-05","board posted date","2026-07-06",31.5,7,TRUE,"No longer listed",FALSE,TRUE
-"Sheridan County School District 2","Sheridan High School Assistant Girls Soccer Coach","Athletics","Other","2026-06-08","board posted date","2026-12-06",181,4,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sheridan County School District 2","Sheridan High School Assistant Girls Soccer Coach","Athletics","Other","2026-06-08","board posted date","2026-12-07",182.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sheridan County School District 2","SHS Assistant Softball Coach","Athletics","Other","2026-06-08","board posted date",,183,4,FALSE,"Still listed",FALSE,TRUE
 "Sheridan County School District 2","Boys Assistant Soccer Coach - Sheridan High School","Athletics","Other","2026-06-10","board posted date","2026-07-13",33.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan County School District 2","Kitchen Supervisor - Henry A. Coffeen Elementary","Administration","Elementary","2026-06-10","board posted date","2026-08-17",68.5,2,TRUE,"No longer listed",FALSE,TRUE
@@ -10534,7 +10534,7 @@
 "Sheridan County School District 2","Paraprofessional - Library Media Technician- Sheridan Junior High School","Paraprofessional","Library Media","2026-10-23","first sighting","2026-11-02",10.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sheridan County School District 2","Business Office Administrative Assistant - Central Office","Staff","CTE - Business & Family Sciences","2026-10-27","board posted date","2026-11-22",26,10,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sheridan County School District 2","Assistant Track Coach- Sheridan Junior high School","Athletics","Other","2026-11-14","board posted date",,24,6,FALSE,"Still listed",FALSE,TRUE
-"Sheridan County School District 2","Principals Administrative Assistant","Staff","Other","2026-11-23","board posted date","2026-12-06",13,4,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sheridan County School District 2","Principals Administrative Assistant","Staff","Other","2026-11-23","board posted date","2026-12-04",11.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sheridan County School District 2","Administrative Assistant - Story Elementary","Staff","Elementary","2026-11-24","board posted date",,14,3,FALSE,"Still listed",FALSE,TRUE
 "Sheridan County School District 2","Office Paraprofessional and After School Program Paraprofessional","Paraprofessional","Other","2026-11-30","board posted date",,8,4,FALSE,"Still listed",FALSE,TRUE
 "Sheridan County School District 2","Paraprofessional - Special Education","Paraprofessional","Special Education - General","2026-11-30","board posted date",,8,2,FALSE,"Still listed",FALSE,TRUE
@@ -11545,7 +11545,7 @@
 "Sweetwater County School District 1","Night Lead Custodian","Custodial/Maintenance","Other","2026-01-13","board posted date","2026-03-16",62.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 1","RSHS Assistant Coach - Volleyball - Freshman","Athletics","Other","2026-01-13","board posted date","2026-05-25",132.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 1","Special Programs One-on-One Paraprofessional","Paraprofessional","Other","2026-01-14","board posted date","2026-02-02",19.5,2,TRUE,"No longer listed",FALSE,TRUE
-"Sweetwater County School District 1","Part-Time Bus Driver (26 Hours/Week)","Transportation","Other","2026-01-19","board posted date","2026-11-29",314.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sweetwater County School District 1","Part-Time Bus Driver (26 Hours/Week)","Transportation","Other","2026-01-19","board posted date","2026-12-02",317.5,4,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sweetwater County School District 1","Full-Time Custodian","Custodial/Maintenance","Other","2026-01-20","board posted date","2026-03-09",48.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 1","Itinerant Paraprofessional/Testing Assistant","Paraprofessional","Other","2026-01-20","board posted date","2026-04-20",90.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 1","Nutrition Services Assistant","Food Services","Other","2026-01-27","board posted date","2026-06-08",132.5,3,TRUE,"No longer listed",FALSE,TRUE
@@ -11789,7 +11789,7 @@
 "Sweetwater County School District 1","Special Education Building Paraprofessional (2)","Paraprofessional","Special Education - General","2026-08-21","first sighting",,63,0,FALSE,"Relisted (not counted as an ending)",FALSE,FALSE
 "Sweetwater County School District 1","Assistant Girls Basketball Coach - 7th Grade","Athletics","Elementary","2026-08-25","board posted date","2026-10-19",55.5,3,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 1","Head Girls Basketball Coach - 7th Grade","Athletics","Elementary","2026-08-25","board posted date","2026-09-21",27.5,3,TRUE,"No longer listed",FALSE,TRUE
-"Sweetwater County School District 1","Head Girls Basketball Coach - 8th Grade","Athletics","Other","2026-08-25","board posted date","2026-12-03",100,3,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sweetwater County School District 1","Head Girls Basketball Coach - 8th Grade","Athletics","Other","2026-08-25","board posted date","2026-12-03",100.5,3,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sweetwater County School District 1","Payroll Specialist","Staff","Other","2026-08-25","board posted date","2026-11-09",76.5,3,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sweetwater County School District 1","Alternative Academics Program Paraprofessional","Paraprofessional","Other","2026-08-27","board posted date","2026-09-21",25.5,1,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 1","Alternative Academics Program Paraprofessional (3)","Paraprofessional","Other","2026-08-27","board posted date",,103,29,FALSE,"Still listed",FALSE,TRUE
@@ -11814,7 +11814,7 @@
 "Sweetwater County School District 1","One-On-One Paraprofessional","Paraprofessional","Other","2026-10-07","board posted date",,62,2,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 1","RSJH Assistant Coach - Boys Basketball - 7th Grade","Athletics","Elementary","2026-10-07","board posted date",,62,9,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 1","RSJH Assistant Coach - Boys Basketball - 8th Grade","Athletics","Other","2026-10-07","board posted date","2026-10-12",5.5,2,TRUE,"No longer listed",FALSE,TRUE
-"Sweetwater County School District 1","RSJH Head Coach - Boys Basketball - 7th Grade","Athletics","Elementary","2026-10-07","board posted date","2026-12-03",57,9,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sweetwater County School District 1","RSJH Head Coach - Boys Basketball - 7th Grade","Athletics","Elementary","2026-10-07","board posted date","2026-12-02",56.5,9,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sweetwater County School District 1","RSJH Head Coach - Boys Basketball - 8th Grade","Athletics","Other","2026-10-07","board posted date","2026-10-12",5.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 1","Special Programs (Alternative Communications Program) Paraprofessional","Paraprofessional","Special Education - Resource/Life Skills","2026-10-07","board posted date","2026-10-26",19.5,2,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 1","Special Programs Paraprofessional","Paraprofessional","Other","2026-10-07","board posted date","2026-11-16",40.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
@@ -11836,11 +11836,11 @@
 "Sweetwater County School District 1","Nutrition Services Fresh Fruit and Vegetables Program Assistant","Food Services","Other","2026-10-22","board posted date",,47,1,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 1","One-On-One Paraprofessional","Paraprofessional","Other","2026-10-22","board posted date",,47,1,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 1","Farson/Eden HS Assistant Basketball Girls/Boys Coach","Athletics","Other","2026-10-23","first sighting","2026-10-26",3.5,0,TRUE,"No longer listed",TRUE,FALSE
-"Sweetwater County School District 1","Elementary School Secretary","Staff","Elementary","2026-10-27","board posted date","2026-12-03",37,3,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sweetwater County School District 1","Elementary School Secretary","Staff","Elementary","2026-10-27","board posted date","2026-12-02",36.5,3,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sweetwater County School District 1","RSHS Assistant Tennis Coach","Athletics","Other","2026-10-27","board posted date",,42,3,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 1","Alternative Behavior Program (ABP) Teacher","Support Services","Other","2026-10-28","board posted date",,41,2,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 1","Night Lead Custodian","Custodial/Maintenance","Other","2026-10-28","board posted date",,41,2,FALSE,"Still listed",FALSE,TRUE
-"Sweetwater County School District 1","Part-Time Daycare Assistant (2)","Child Care","Early Childhood","2026-10-28","board posted date","2026-12-03",36,2,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sweetwater County School District 1","Part-Time Daycare Assistant (2)","Child Care","Early Childhood","2026-10-28","board posted date","2026-12-02",35.5,2,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sweetwater County School District 1","RSHS Assistant Softball Coach","Athletics","Other","2026-10-28","board posted date",,41,2,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 1","EL Parent Liaison (2)","Support Services","Other","2026-11-02","board posted date",,36,4,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 1","Resource Teacher (4)","Teacher","Special Education - Resource/Life Skills","2026-11-04","board posted date",,34,2,FALSE,"Still listed",FALSE,TRUE
@@ -12057,7 +12057,7 @@
 "Sweetwater County School District 2","GRHS Assistant Volleyball Coach","Athletics","Other","2026-08-03","board posted date","2026-08-17",14.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 2","GRHS Head Musical Director","Activities/Extracurricular","Other","2026-08-03","first sighting","2026-08-12",9.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 2","GRHS Theater Set Design Builder","Activities/Extracurricular","Art","2026-08-03","first sighting","2026-09-14",42.5,0,TRUE,"No longer listed",FALSE,TRUE
-"Sweetwater County School District 2","LMS Assistant Girls Wrestling Coach","Athletics","Other","2026-08-03","board posted date","2026-12-06",125,0,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sweetwater County School District 2","LMS Assistant Girls Wrestling Coach","Athletics","Other","2026-08-03","board posted date","2026-12-06",125.5,0,TRUE,"Closed (its page says)",FALSE,TRUE
 "Sweetwater County School District 2","Nutrition Services Worker","Food Services","Other","2026-08-11","board posted date","2026-08-17",6.5,0,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 2","Maintenance Coordinator","Custodial/Maintenance","Other","2026-08-21","board posted date","2026-09-07",17.5,7,TRUE,"No longer listed",FALSE,TRUE
 "Sweetwater County School District 2","Head Custodian","Custodial/Maintenance","Other","2026-08-24","board posted date","2026-09-07",14.5,4,TRUE,"No longer listed",FALSE,TRUE
@@ -12069,7 +12069,7 @@
 "Sweetwater County School District 2","GRHS Assistant Girls Soccer Coach","Athletics","Other","2026-10-23","first sighting",,46,0,FALSE,"Still listed",TRUE,FALSE
 "Sweetwater County School District 2","Bus Aide","Transportation","Other","2026-11-09","board posted date",,29,4,FALSE,"Still listed",FALSE,TRUE
 "Sweetwater County School District 2","School Nurse","Support Services","Other","2026-11-18","board posted date","2026-11-22",4,2,TRUE,"Closed (its page says)",FALSE,TRUE
-"Sweetwater County School District 2","Basic Life Skills Paraprofessional","Paraprofessional","Special Education - Resource/Life Skills","2026-11-23","board posted date","2026-12-06",13,1,TRUE,"Closed (its page says)",FALSE,TRUE
+"Sweetwater County School District 2","Basic Life Skills Paraprofessional","Paraprofessional","Special Education - Resource/Life Skills","2026-11-23","board posted date","2026-12-06",13.5,1,TRUE,"Closed (its page says)",FALSE,TRUE
 "Teton County School District 1","High School Assistant Volleyball Coach","Athletics","Other","2023-11-30","board posted date","2024-08-12",256.5,246,TRUE,"No longer listed",FALSE,TRUE
 "Teton County School District 1","High School Head Softball Coach","Athletics","Other","2023-12-13","board posted date","2024-09-23",285.5,233,TRUE,"No longer listed",FALSE,TRUE
 "Teton County School District 1","K-12 School Psychologist","Support Services","Other","2023-12-13","board posted date","2025-04-21",495.5,233,TRUE,"No longer listed",FALSE,TRUE
