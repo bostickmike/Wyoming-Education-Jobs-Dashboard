@@ -2005,3 +2005,4 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   2024-26 copies: 5,059 -> 5,605 rows (2024-03-01 141 -> 245). New test from real 2024 lines; suite 1,355 passed,
   0 failed (edjobs 0.17.0).
 - [x] README current (2026-12-10): platform lists add BIE (St. Stephens), Paylocity and a college website; schedule and shared Census key name all three states (MT Mon/Thu, WY Tue/Fri, UT Wed/Sat), the weekly run's `data` and `deploy` branches replace "commits, which redeploys", the presence check feeds "Last seen on its board" and day-dated endings, an Other states table links MT, WY and UT (live since 2026-12-10) and the goal (more Mountain West states, then national); edjobs docs: bostickmike/edjobs#192.
+- [x] Pin edjobs 0.184.2 from 0.184.0 (2026-12-10): docs (0.184.1) and the maintainer email (0.184.2) only; no code changes. Manifest's edjobs entry edited by hand.
