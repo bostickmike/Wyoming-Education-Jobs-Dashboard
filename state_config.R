@@ -29,7 +29,9 @@ library(edjobs)
 # org id), Job_Link, City and list rules; the specs below add Wyoming's own
 # scrapers and replace PeopleAdmin's.
 # The direct district boards: scraped in Wy_ED_Jobs.Rmd's registry loop.
-WY_DIRECT_BOARD_PLATFORMS <- c("AppliTrack", "TedK12", "SchoolSpring", "RedRoverK12")
+# BIE (edjobs 0.183.0, Mike 2026-12-10): St. Stephens Indian School, a Bureau of Indian Education school, read from
+# BIE's national vacancies page (its town in Platform_Key). Most weeks it has no opening.
+WY_DIRECT_BOARD_PLATFORMS <- c("AppliTrack", "TedK12", "SchoolSpring", "RedRoverK12", "BIE")
 # The direct-board rows only: what the Rmd's registry loop scrapes, and the
 # "registered districts" the drift check's WSBA section counts.
 read_direct_board_registry <- function() {
@@ -185,7 +187,8 @@ set_state_config(state_config(
   direct_registry = read_direct_board_registry,
   # Districts SAIPE has no child poverty rate for (a BOCES; the state's school at the Boys School), so the Census
   # check (edjobs 0.53.0) expects one for every other district in salarymap2.csv.
-  saipe_gaps = c("Northeast Wyoming BOCES", "Wyoming Boys School"),
+  # St. Stephens Indian School (BIE, 2026-12-10) isn't a Wyoming school district, so SAIPE has no row for it either.
+  saipe_gaps = c("Northeast Wyoming BOCES", "Wyoming Boys School", "St. Stephens Indian School"),
   # The weekly salary check (edjobs 0.57.0): each source's coverage against last run's committed file (it counted WSBA's
   # rows before, which passed with 10 districts lacking a base salary). Bounds are generous (2025-26 teacher base
   # $45k-$57k, superintendents $127k-$175k): they catch a misread digit, not real variation. The Sheridan/Gillette

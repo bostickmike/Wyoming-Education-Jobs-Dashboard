@@ -1960,6 +1960,20 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   keys on it once the ID matches (`find_k12_new_postings()` pairs by title + location only for new IDs). Tests now
   check the K-12 ID from both link forms. Suite (testthat::test_dir) 1,491 passed, 0 failed (main 1,489 by the same
   count).
+- [x] St. Stephens Indian School, a Bureau of Indian Education school (2026-12-10; Mike chose A in
+  `claude-notes/2026-12-10_tribal-bie-schools/DECISION_tribal-bie-schools.md`). edjobs 0.183.0 (#190) reads BIE's
+  national vacancies page (`fetch_bie_vacancies()`: USAJOBS listings and school announcements, open/closing dates,
+  posted pay); 0.184.0 (#191) adds the BIE schools located in the state to CCD's directories (CCD files them under
+  FIPS 59). Registry row `BIE`, its town in `Platform_Key`; `WY_DIRECT_BOARD_PLATFORMS` gains `BIE`; SAIPE gap;
+  `district_towns.csv` and `salarymap2.csv` gain its row (built as the run builds them); allowlist `bie.edu`; quiet-source
+  acknowledgement whose `Empty_Text` is "the page doesn't name St. Stephens" (the file gains its `Empty_Text` column).
+  St. Stephens issued 10 BIE announcements Sep-Dec 2024, 7 in 2025, 7 in 2026; none open on 12-10. Rehearsal
+  (0.184.0): scrape ok (St. Stephens "empty", 0), map row with CCD 193 students and 13 teacher FTE. It failed the
+  data-quality sweep and one app test on WyoTech (12-09's private college, first in Friday's run): 5-year enrollment
+  change +442%, which is real (reopened 2018; IPEDS undergraduates 38, 253, 585, 742, 993, 1,206 for 2018-2023). Both
+  bounds go to 5 for it (public colleges keep +/-0.9 in the app test); a lost digit is +900%. Suite on the rehearsal's
+  data with those tests 1,502 passed, 0 failed. Pin 0.182.1 -> 0.184.0 (manifest edjobs entry). METHODS; run
+  expectation from 12-11.
 - [ ] Using the twice-weekly runs and the daily presence check on the dashboard (Mike, 2026-11-18). Every run is
   stored (`Archive_Date`; two a week, Tue + Fri, first Fri 2026-11-20); the app rolls the history up to each ISO week's last
   run (`latest_snapshot_per_week()`), so the history charts stay weekly while the current counts read the newest run.

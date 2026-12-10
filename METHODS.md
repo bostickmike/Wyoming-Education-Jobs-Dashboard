@@ -11,7 +11,12 @@ covers the choices behind them and their limits.
 - **K-12:** the job boards of all 48 Wyoming school districts and four of its five charter schools, plus the
   Wyoming School Boards Association's [statewide vacancies list](https://www.wsba-wy.org/vacancies) (WSBA). WSBA
   also brings in the fifth charter school and four other employers (a BOCES, two early-childhood centers and the
-  Wyoming Boys School), so every posting has a place on the map.
+  Wyoming Boys School), so every posting has a place on the map. From 2026-12-10, St. Stephens Indian School (Fremont
+  County), run by the Bureau of Indian Education, is read from BIE's national vacancies page
+  (`bie.edu/current-vacancies`: its USAJOBS listings and the schools' own announcements, with open and closing dates
+  and posted pay), keeping the jobs in St. Stephens; it posts about 7-10 a year, so most weeks it has none. NCES files
+  BIE schools under their own code, so its enrollment and teachers come from that list; it has no Census child poverty
+  rate or WSBA salary figures.
 - **How the boards are read:** most districts use a job-board platform (AppliTrack, SchoolSpring, Red Rover,
   TedK12, Paylocity). Thirteen post on their own websites, which are read directly, together with WSBA; their
   counts are marked "Partial" because a website read can miss postings.
