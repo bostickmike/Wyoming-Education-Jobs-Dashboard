@@ -1007,7 +1007,7 @@
       "description": {
         "Package": "edjobs",
         "Title": "Shared Code for State Education Jobs Dashboards",
-        "Version": "0.189.0",
+        "Version": "0.189.1",
         "Authors@R": "person(\"Mike\", \"Bostick\", email = \"bostickmike@gmail.com\", role = c(\"aut\", \"cre\"))",
         "Description": "Code shared by state education jobs dashboards (today Montana,\n    Wyoming and Utah; more Mountain West states next, then national\n    coverage): platform and site-family scrapers, posting classification and\n    posted pay, posting spells and listing durations, federal context sources,\n    the daily presence check, the checks each weekly run makes on its own output,\n    and shared app helpers. What differs by state comes in as data through\n    state_config(). Each state repository pins a tagged version.",
         "License": "MIT + file LICENSE",
@@ -1026,18 +1026,18 @@
         "RemoteHost": "api.github.com",
         "RemoteRepo": "edjobs",
         "RemoteUsername": "bostickmike",
-        "RemotePkgRef": "bostickmike/edjobs@v0.189.0",
-        "RemoteRef": "v0.189.0",
-        "RemoteSha": "95104a58b4b84f64af7cc124988f54ebd865c26c",
+        "RemotePkgRef": "bostickmike/edjobs@v0.189.1",
+        "RemoteRef": "v0.189.1",
+        "RemoteSha": "789cc634df127d8863932e7f3eb4398bb581217c",
         "GithubRepo": "edjobs",
         "GithubUsername": "bostickmike",
-        "GithubRef": "v0.189.0",
-        "GithubSHA1": "95104a58b4b84f64af7cc124988f54ebd865c26c",
+        "GithubRef": "v0.189.1",
+        "GithubSHA1": "789cc634df127d8863932e7f3eb4398bb581217c",
         "NeedsCompilation": "no",
-        "Packaged": "2026-12-11 06:00:12 UTC; mikebostick",
+        "Packaged": "2026-12-11 06:50:44 UTC; mikebostick",
         "Author": "Mike Bostick [aut, cre]",
         "Maintainer": "Mike Bostick <bostickmike@gmail.com>",
-        "Built": "R 4.6.2; ; 2026-12-11 06:00:14 UTC; unix"
+        "Built": "R 4.6.2; ; 2026-12-11 06:50:46 UTC; unix"
       }
     },
     "evaluate": {
