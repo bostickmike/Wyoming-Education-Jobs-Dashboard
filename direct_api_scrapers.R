@@ -65,7 +65,7 @@ fetch_uw_postings <- function(
   seen_ids <- character(0)
 
   repeat {
-    resp <- request(api_base) %>%
+    resp <- edjobs::edjobs_request(api_base) %>%
       req_url_query(
         onlyData = "true",
         expand = "requisitionList",
@@ -126,7 +126,7 @@ fetch_uw_postings <- function(
   pay <- dplyr::bind_rows(lapply(as.character(reqs$Id), function(id) {
     Sys.sleep(detail_delay)
     tryCatch({
-      resp <- request(detail_base) %>%
+      resp <- edjobs::edjobs_request(detail_base) %>%
         req_url_query(onlyData = "true", expand = "requisitionFlexFields",
                       finder = paste0('ById;Id="', id, '",siteNumber=', site_number)) %>%
         perform_with_retry()
