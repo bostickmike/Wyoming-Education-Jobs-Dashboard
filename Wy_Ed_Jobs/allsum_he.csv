@@ -1121,9 +1121,9 @@
 "Education","2024-12-20","Total","Adjunct/Part-Time Faculty",2
 "Education","2024-12-20","Total","Instructor/Teacher/Faculty",3
 "Education","2024-12-27","Total","Adjunct/Part-Time Faculty",2
-"Education","2024-12-27","Total","Instructor/Teacher/Faculty",4
+"Education","2024-12-27","Total","Instructor/Teacher/Faculty",3
 "Education","2025-01-03","Total","Adjunct/Part-Time Faculty",2
-"Education","2025-01-03","Total","Instructor/Teacher/Faculty",4
+"Education","2025-01-03","Total","Instructor/Teacher/Faculty",3
 "Education","2025-01-10","Total","Adjunct/Part-Time Faculty",2
 "Education","2025-01-10","Total","Instructor/Teacher/Faculty",3
 "Education","2025-01-17","Total","Adjunct/Part-Time Faculty",1
@@ -1153,7 +1153,7 @@
 "Education","2025-04-11","Total","Adjunct/Part-Time Faculty",1
 "Education","2025-04-11","Total","Instructor/Teacher/Faculty",8
 "Education","2025-04-18","Total","Adjunct/Part-Time Faculty",1
-"Education","2025-04-18","Total","Instructor/Teacher/Faculty",7
+"Education","2025-04-18","Total","Instructor/Teacher/Faculty",6
 "Education","2025-04-25","Total","Adjunct/Part-Time Faculty",1
 "Education","2025-04-25","Total","Instructor/Teacher/Faculty",6
 "Education","2025-05-02","Total","Adjunct/Part-Time Faculty",1
@@ -1161,11 +1161,11 @@
 "Education","2025-05-09","Total","Adjunct/Part-Time Faculty",1
 "Education","2025-05-09","Total","Instructor/Teacher/Faculty",6
 "Education","2025-05-16","Total","Adjunct/Part-Time Faculty",1
-"Education","2025-05-16","Total","Instructor/Teacher/Faculty",5
+"Education","2025-05-16","Total","Instructor/Teacher/Faculty",4
 "Education","2025-05-23","Total","Adjunct/Part-Time Faculty",1
-"Education","2025-05-23","Total","Instructor/Teacher/Faculty",4
+"Education","2025-05-23","Total","Instructor/Teacher/Faculty",3
 "Education","2025-05-30","Total","Adjunct/Part-Time Faculty",1
-"Education","2025-05-30","Total","Instructor/Teacher/Faculty",5
+"Education","2025-05-30","Total","Instructor/Teacher/Faculty",4
 "Education","2025-06-06","Total","Adjunct/Part-Time Faculty",1
 "Education","2025-06-06","Total","Instructor/Teacher/Faculty",4
 "Education","2025-06-13","Total","Adjunct/Part-Time Faculty",1
@@ -1261,7 +1261,7 @@
 "Education","2026-04-24","Total","Adjunct/Part-Time Faculty",2
 "Education","2026-04-24","Total","Instructor/Teacher/Faculty",7
 "Education","2026-05-01","Total","Adjunct/Part-Time Faculty",2
-"Education","2026-05-01","Total","Instructor/Teacher/Faculty",7
+"Education","2026-05-01","Total","Instructor/Teacher/Faculty",6
 "Education","2026-05-08","Total","Adjunct/Part-Time Faculty",2
 "Education","2026-05-08","Total","Instructor/Teacher/Faculty",6
 "Education","2026-05-15","Total","Adjunct/Part-Time Faculty",2
@@ -6839,12 +6839,10 @@
 "Education","2024-12-20","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2024-12-20","University of Wyoming","Instructor/Teacher/Faculty",1
 "Education","2024-12-20","Western Wyoming Community College","Adjunct/Part-Time Faculty",1
-"Education","2024-12-27","Casper College","Instructor/Teacher/Faculty",1
 "Education","2024-12-27","Gillette College","Instructor/Teacher/Faculty",2
 "Education","2024-12-27","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2024-12-27","University of Wyoming","Instructor/Teacher/Faculty",1
 "Education","2024-12-27","Western Wyoming Community College","Adjunct/Part-Time Faculty",1
-"Education","2025-01-03","Casper College","Instructor/Teacher/Faculty",1
 "Education","2025-01-03","Gillette College","Instructor/Teacher/Faculty",2
 "Education","2025-01-03","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2025-01-03","University of Wyoming","Instructor/Teacher/Faculty",1
@@ -6900,7 +6898,6 @@
 "Education","2025-04-11","Gillette College","Instructor/Teacher/Faculty",2
 "Education","2025-04-11","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2025-04-11","University of Wyoming","Instructor/Teacher/Faculty",4
-"Education","2025-04-18","Casper College","Instructor/Teacher/Faculty",1
 "Education","2025-04-18","Central Wyoming College","Instructor/Teacher/Faculty",1
 "Education","2025-04-18","Gillette College","Instructor/Teacher/Faculty",1
 "Education","2025-04-18","Sheridan College","Adjunct/Part-Time Faculty",1
@@ -6915,14 +6912,11 @@
 "Education","2025-05-09","Gillette College","Instructor/Teacher/Faculty",2
 "Education","2025-05-09","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2025-05-09","University of Wyoming","Instructor/Teacher/Faculty",3
-"Education","2025-05-16","Casper College","Instructor/Teacher/Faculty",1
 "Education","2025-05-16","Gillette College","Instructor/Teacher/Faculty",1
 "Education","2025-05-16","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2025-05-16","University of Wyoming","Instructor/Teacher/Faculty",2
-"Education","2025-05-23","Casper College","Instructor/Teacher/Faculty",1
 "Education","2025-05-23","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2025-05-23","University of Wyoming","Instructor/Teacher/Faculty",2
-"Education","2025-05-30","Casper College","Instructor/Teacher/Faculty",1
 "Education","2025-05-30","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2025-05-30","University of Wyoming","Instructor/Teacher/Faculty",2
 "Education","2025-06-06","Sheridan College","Adjunct/Part-Time Faculty",1
@@ -7120,7 +7114,6 @@
 "Education","2026-04-24","Laramie County Community College","Instructor/Teacher/Faculty",2
 "Education","2026-04-24","Sheridan College","Adjunct/Part-Time Faculty",1
 "Education","2026-04-24","University of Wyoming","Instructor/Teacher/Faculty",5
-"Education","2026-05-01","Casper College","Instructor/Teacher/Faculty",1
 "Education","2026-05-01","Gillette College","Adjunct/Part-Time Faculty",1
 "Education","2026-05-01","Laramie County Community College","Instructor/Teacher/Faculty",2
 "Education","2026-05-01","Sheridan College","Adjunct/Part-Time Faculty",1
@@ -12396,7 +12389,7 @@
 "Criminal Justice","2026-12-02","Total","Adjunct/Part-Time Faculty",1
 "Culinary/Hospitality","2026-12-02","Total","Adjunct/Part-Time Faculty",2
 "Education","2026-12-02","Total","Adjunct/Part-Time Faculty",2
-"Education","2026-12-02","Total","Instructor/Teacher/Faculty",5
+"Education","2026-12-02","Total","Instructor/Teacher/Faculty",4
 "Extension/Outreach","2026-12-02","Total","Instructor/Teacher/Faculty",4
 "History","2026-12-02","Total","Adjunct/Part-Time Faculty",3
 "Human Services","2026-12-02","Total","Adjunct/Part-Time Faculty",1
@@ -12445,7 +12438,7 @@
 "Culinary/Hospitality","2026-12-02","Sheridan College","Adjunct/Part-Time Faculty",2
 "Education","2026-12-02","Gillette College","Instructor/Teacher/Faculty",1
 "Education","2026-12-02","Sheridan College","Adjunct/Part-Time Faculty",2
-"Education","2026-12-02","University of Wyoming","Instructor/Teacher/Faculty",2
+"Education","2026-12-02","University of Wyoming","Instructor/Teacher/Faculty",1
 "Education","2026-12-02","Western Wyoming Community College","Instructor/Teacher/Faculty",1
 "Extension/Outreach","2026-12-02","University of Wyoming","Instructor/Teacher/Faculty",4
 "History","2026-12-02","Gillette College","Adjunct/Part-Time Faculty",1
@@ -12492,7 +12485,7 @@
 "Criminal Justice","2026-12-04","Total","Adjunct/Part-Time Faculty",1
 "Culinary/Hospitality","2026-12-04","Total","Adjunct/Part-Time Faculty",2
 "Education","2026-12-04","Total","Adjunct/Part-Time Faculty",2
-"Education","2026-12-04","Total","Instructor/Teacher/Faculty",5
+"Education","2026-12-04","Total","Instructor/Teacher/Faculty",4
 "Extension/Outreach","2026-12-04","Total","Instructor/Teacher/Faculty",4
 "History","2026-12-04","Total","Adjunct/Part-Time Faculty",3
 "Human Services","2026-12-04","Total","Adjunct/Part-Time Faculty",1
@@ -12541,7 +12534,7 @@
 "Culinary/Hospitality","2026-12-04","Sheridan College","Adjunct/Part-Time Faculty",2
 "Education","2026-12-04","Gillette College","Instructor/Teacher/Faculty",1
 "Education","2026-12-04","Sheridan College","Adjunct/Part-Time Faculty",2
-"Education","2026-12-04","University of Wyoming","Instructor/Teacher/Faculty",2
+"Education","2026-12-04","University of Wyoming","Instructor/Teacher/Faculty",1
 "Education","2026-12-04","Western Wyoming Community College","Instructor/Teacher/Faculty",1
 "Extension/Outreach","2026-12-04","University of Wyoming","Instructor/Teacher/Faculty",4
 "History","2026-12-04","Gillette College","Adjunct/Part-Time Faculty",1
@@ -12588,7 +12581,7 @@
 "Criminal Justice","2026-12-08","Total","Adjunct/Part-Time Faculty",1
 "Culinary/Hospitality","2026-12-08","Total","Adjunct/Part-Time Faculty",2
 "Education","2026-12-08","Total","Adjunct/Part-Time Faculty",2
-"Education","2026-12-08","Total","Instructor/Teacher/Faculty",5
+"Education","2026-12-08","Total","Instructor/Teacher/Faculty",4
 "Extension/Outreach","2026-12-08","Total","Instructor/Teacher/Faculty",4
 "History","2026-12-08","Total","Adjunct/Part-Time Faculty",3
 "Human Services","2026-12-08","Total","Adjunct/Part-Time Faculty",1
@@ -12638,7 +12631,7 @@
 "Culinary/Hospitality","2026-12-08","Sheridan College","Adjunct/Part-Time Faculty",2
 "Education","2026-12-08","Gillette College","Instructor/Teacher/Faculty",1
 "Education","2026-12-08","Sheridan College","Adjunct/Part-Time Faculty",2
-"Education","2026-12-08","University of Wyoming","Instructor/Teacher/Faculty",2
+"Education","2026-12-08","University of Wyoming","Instructor/Teacher/Faculty",1
 "Education","2026-12-08","Western Wyoming Community College","Instructor/Teacher/Faculty",1
 "Extension/Outreach","2026-12-08","University of Wyoming","Instructor/Teacher/Faculty",4
 "History","2026-12-08","Gillette College","Adjunct/Part-Time Faculty",1
