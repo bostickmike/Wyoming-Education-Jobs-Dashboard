@@ -1,5 +1,5 @@
-# Compares one of our archive snapshots against one of Mark's, per Mark's
-# proposed 4-week audit: same-day archives, diffed record-by-record rather
+# Compares one of our archive snapshots against one of Mark's, for a
+# 4-week audit: same-day archives, diffed record-by-record rather
 # than by whole-table totals alone -- a raw count match can still hide one
 # side missing postings another side over-counted by the same amount.
 #

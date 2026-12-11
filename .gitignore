@@ -9,10 +9,8 @@
 scrape_log.csv
 /facultydata.csv
 
-# Mark's shared working folder: contains a live OpenAI API key
-# (OpenAI.txt) plus large RSelenium binaries (geckodriver.exe,
-# selenium-server-*.jar). Kept locally for reference/backfill only --
-# never committed.
+# An old local working folder (private credentials, large binaries),
+# kept locally for reference/backfill only -- never committed.
 OneDrive_1_8-4-2026/
 
 # Scratch dir for the Claude auto-fix workflow (issue text, PR body, report)
