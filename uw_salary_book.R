@@ -73,7 +73,7 @@ parse_uw_salary_book <- function(pages) {
 # check, download or parse, or a book write_reference_file() rejects, leaves
 # the existing file as it is.
 refresh_uw_salary_book <- function(path) {
-  url <- uw_salary_book_url(httr2::resp_body_string(httr2::request(UW_OPERATING_BUDGET_URL) %>% perform_with_retry()))
+  url <- uw_salary_book_url(httr2::resp_body_string(edjobs::edjobs_request(UW_OPERATING_BUDGET_URL) %>% perform_with_retry()))
   existing <- if (file.exists(path)) utils::read.csv(path, stringsAsFactors = FALSE) else NULL
   if (!is.null(existing) && nrow(existing) > 0 && identical(existing$Source_URL[1], url)) {
     message("UW salary book: ", existing$Fiscal_Year[1], " already on file")
@@ -82,7 +82,7 @@ refresh_uw_salary_book <- function(path) {
   }
   pdf <- tempfile(fileext = ".pdf")
   on.exit(unlink(pdf))
-  httr2::request(url) %>% perform_with_retry(path = pdf)
+  edjobs::edjobs_request(url) %>% perform_with_retry(path = pdf)
   book <- parse_uw_salary_book(pdftools::pdf_text(pdf))
   if (nrow(book) < 1000) stop("UW salary book: only ", nrow(book), " rows parsed from ", url)
   book$Source_URL <- url

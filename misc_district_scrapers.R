@@ -53,7 +53,7 @@ suppressMessages({
 # plain HTTP fetch + rvest::html_text2() reproduces byte-identical content
 # to a chromote-rendered version), so no browser is needed here either.
 fetch_wsba_vacancies <- function(url = "https://www.wsba-wy.org/vacancies") {
-  resp <- request(url) %>% perform_with_retry()
+  resp <- edjobs::edjobs_request(url) %>% perform_with_retry()
   parse_wsba_vacancies(resp_body_string(resp))
 }
 
@@ -255,7 +255,7 @@ empty_misc_result <- function() {
 # blocks: "Open Positions", an application-forms block, and a salary-
 # schedule block; only the first is real postings).
 fetch_wy_edlio_postings <- function(url) {
-  resp <- request(url) %>% perform_with_retry()
+  resp <- edjobs::edjobs_request(url) %>% perform_with_retry()
   parse_wy_edlio_postings(resp_body_string(resp))
 }
 
@@ -356,7 +356,7 @@ parse_wy_edlio_postings <- function(html_text) {
 # since the surrounding page has other unrelated "title" fields that a
 # naive whole-page regex would also match.
 fetch_schoolblocks_postings <- function(url, widget_title = "Current Job Announcements") {
-  resp <- request(url) %>% perform_with_retry()
+  resp <- edjobs::edjobs_request(url) %>% perform_with_retry()
   parse_schoolblocks_postings(resp_body_string(resp), widget_title)
 }
 
@@ -486,12 +486,13 @@ parse_wy_googlesites_postings <- function(rendered_text) {
 # bold <span>, others aren't; the "NEW" tag sometimes shares the title's
 # own line, sometimes gets its own; "(All Positions Filled)" appears
 # inline after the title on some rows and on its own line on others).
-# Requires a real browser User-Agent for the same reason TedK12 does (see
-# fetch_tedk12_postings() in direct_api_scrapers.R) -- unrelated platforms,
-# same underlying cause (bot-detection-driven content negotiation).
+# It once needed a browser User-Agent (httr2's bare default got a different
+# page, as TedK12's did). edjobs' own crawler User-Agent gets the full table:
+# measured 2026-12-11 on both Educational Networks boards (the workspace's
+# claude-notes/2026-12-11_ua-measure/README.md), so it no longer claims to be
+# Chrome.
 fetch_educational_networks_postings <- function(url) {
-  resp <- request(url) %>%
-    req_user_agent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36") %>%
+  resp <- edjobs::edjobs_request(url) %>%
     perform_with_retry()
   parse_educational_networks_postings(resp_body_string(resp))
 }
