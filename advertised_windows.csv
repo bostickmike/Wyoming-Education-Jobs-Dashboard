@@ -1,20 +1,22 @@
 "Segment","Position","Postings","Median_Days"
-"HE","All",16,36
-"HE","Advising and Student Services",3,69
-"HE","Professional",3,33
+"HE","All",20,37
+"HE","Professional",5,33
+"HE","Advising and Student Services",4,69
 "HE","Accounting/Finance",2,30
 "HE","Adjunct/Part-Time Faculty",2,37
 "HE","Maintenance & Service",2,54.5
 "HE","Support Services",2,72
+"HE","Management",1,39
 "HE","Staff",1,20
 "HE","Technical",1,15
-"K-12","All",65,13
-"K-12","Custodial/Maintenance",18,11.5
-"K-12","Support Services",18,14
+"K-12","All",70,13
+"K-12","Support Services",19,14
+"K-12","Custodial/Maintenance",18,10
 "K-12","Paraprofessional",11,13
-"K-12","Athletics",8,25
-"K-12","Administration",4,27
+"K-12","Athletics",10,31.5
+"K-12","Administration",5,33
 "K-12","Food Services",2,23.5
 "K-12","Staff",2,5.5
 "K-12","Other",1,37
 "K-12","Teacher",1,28
+"K-12","Transportation",1,26
