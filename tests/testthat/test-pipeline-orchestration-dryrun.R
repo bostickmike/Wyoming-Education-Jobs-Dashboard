@@ -94,6 +94,10 @@ test_that("the higher-ed scrape and combine keep PeopleAdmin's Page_Places for p
   env$safe_scrape <- function(name, scrape_fn, expected_cols = NULL, log_path = NULL) scrape_fn()
   env$fetch_neogov_postings <- function(feed) posting("Neogov job", "Casper")
   env$fetch_uw_postings <- function() posting("UW job", "Laramie, WY")
+  # Every college platform in the registry is stubbed: an unstubbed one is a live request on every test run (WyoTech's
+  # Paylocity board was, found 2026-12-12 with the suite behind a closed proxy).
+  env$fetch_paylocity_postings <- function(board_url, ...) posting("WyoTech job", "Laramie, WY")
+  env$fetch_css_board_postings <- function(...) posting("College job", "Riverton, WY")
   env$fetch_peopleadmin_atom <- function(feed_url, location_fallback, ...) {
     df <- posting("Extension Educator", location_fallback)
     df$Close_Date <- NA_character_
