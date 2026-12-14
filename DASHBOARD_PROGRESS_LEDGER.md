@@ -2032,6 +2032,10 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   check. Dashboard, README and METHODS text say weekly; "Last seen" says the daily check ran until December 2026.
 - [x] Data-quality test allows `edjobs::ROBOTS_COVERAGE` (2026-12-14, #204): the pipeline gives it to the two classical
   academies since 0.201.0; MT's 12-14 run failed on the same gap, so this goes in before WY's Tue 12-15 run.
+- [x] Pin edjobs 0.202.1 (2026-12-14; https://github.com/bostickmike/edjobs/pull/221): the weekly run commits
+  `boards_not_read.csv` (MT's 12-14 run wrote it but didn't commit it, so the Data tab card never appeared), and the
+  live check reads the state's own dashboard without the robots.txt check (Connect Cloud's robots.txt is
+  `Disallow: /`; MT's 12-14 live check failed on it, MT issue #234). Manifest edjobs entry by hand Also: test-app-reactives.R allows edjobs::ROBOTS_COVERAGE for the two classical academies.
 - [x] Pin edjobs 0.198.0 (2026-12-13; https://github.com/bostickmike/edjobs/pull/216, with 0.197.1's
   https://github.com/bostickmike/edjobs/pull/215): request limits step 2 (Mike chose A, 2026-12-13). PeopleAdmin and
   NEOGOV posting pages are read once and carried forward in `posting_records.csv`, as Workday since 0.197.0; only new
