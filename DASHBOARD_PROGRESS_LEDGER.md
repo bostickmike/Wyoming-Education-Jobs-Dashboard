@@ -2030,6 +2030,8 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   2026-12-13, low-upkeep mode): the update runs once a week, Tuesdays (cron `* * 2`; Tuesdays and Fridays from 2026-11-17).
   presence.yml has no schedule (run by hand only); the daily live-dashboard check's cron is removed too (it still runs after each update and on a deploy push); `presence_scheduled: false` skips the presence-age
   check. Dashboard, README and METHODS text say weekly; "Last seen" says the daily check ran until December 2026.
+- [x] Data-quality test allows `edjobs::ROBOTS_COVERAGE` (2026-12-14, #204): the pipeline gives it to the two classical
+  academies since 0.201.0; MT's 12-14 run failed on the same gap, so this goes in before WY's Tue 12-15 run.
 - [x] Pin edjobs 0.198.0 (2026-12-13; https://github.com/bostickmike/edjobs/pull/216, with 0.197.1's
   https://github.com/bostickmike/edjobs/pull/215): request limits step 2 (Mike chose A, 2026-12-13). PeopleAdmin and
   NEOGOV posting pages are read once and carried forward in `posting_records.csv`, as Workday since 0.197.0; only new
