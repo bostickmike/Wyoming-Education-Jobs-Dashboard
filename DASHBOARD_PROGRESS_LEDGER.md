@@ -2026,6 +2026,10 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   figures; WSBA carries neither); Sheridan, Western Wyoming, Eastern Wyoming and Northwest read from their feeds (131
   postings on 12-11, 111 with pay). The list: 6 boards. METHODS "Boards not read". Manifest edjobs entry by hand.
   Tests (NOT_CRAN=true) 1549 passed, 0 failed, 0 skipped.
+- [x] Weekly updates, pin edjobs 0.202.0 (2026-12-14; https://github.com/bostickmike/edjobs/pull/220; Mike
+  2026-12-13, low-upkeep mode): the update runs once a week, Tuesdays (cron `* * 2`; Tuesdays and Fridays from 2026-11-17).
+  presence.yml has no schedule (run by hand only); the daily live-dashboard check's cron is removed too (it still runs after each update and on a deploy push); `presence_scheduled: false` skips the presence-age
+  check. Dashboard, README and METHODS text say weekly; "Last seen" says the daily check ran until December 2026.
 - [x] Pin edjobs 0.198.0 (2026-12-13; https://github.com/bostickmike/edjobs/pull/216, with 0.197.1's
   https://github.com/bostickmike/edjobs/pull/215): request limits step 2 (Mike chose A, 2026-12-13). PeopleAdmin and
   NEOGOV posting pages are read once and carried forward in `posting_records.csv`, as Workday since 0.197.0; only new

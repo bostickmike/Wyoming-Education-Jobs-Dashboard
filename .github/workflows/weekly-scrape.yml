@@ -6,20 +6,20 @@ name: Weekly job data refresh
 # tests/testthat/test-weekly-workflow-ref.R), and the steps install the package at EDJOBS_VERSION.
 on:
   schedule:
-    # Tuesdays and Fridays 07:17 UTC: just after midnight Mountain (00:17 MST, 01:17 MDT), so a
+    # Tuesdays 07:17 UTC: just after midnight Mountain (00:17 MST, 01:17 MDT), so a
     # run counts for the right Mountain day however late GitHub starts it, and with the
     # 4-9.5 h delays seen so far it is usually done by mid-morning, leaving the day to fix and re-run a
     # failure (Mike, 2026-11-19; 13:00 UTC before, which started 17:00-21:30 UTC).
-    # Twice a week since
-    # 2026-11-17 (Fridays before, the historical weekly cadence of the
-    # archive snapshots). Never on Montana's days (Mondays and Thursdays):
+    # Once a week since December 2026 (Mike 2026-12-13, low upkeep); Tuesdays and
+    # Fridays from 2026-11-17, Fridays before (the historical weekly cadence of the
+    # archive snapshots). Never on Montana's day (Monday):
     # the two projects share one CENSUS_API_KEY.
-    - cron: '17 7 * * 2,5'
+    - cron: '17 7 * * 2'
     # Backups later the same Mountain day (06:17 and 12:17 MST; Mike 2026-12-09): GitHub starts scheduled runs up to
     # ~26 h late. edjobs 0.178.0's guard skips a run that starts on a later day than its cron was due, and the
     # same-day guard skips the backups once the day's update is on main.
-    - cron: '17 13 * * 2,5'
-    - cron: '17 19 * * 2,5'
+    - cron: '17 13 * * 2'
+    - cron: '17 19 * * 2'
   workflow_dispatch:
     inputs:
       full_scrape:
@@ -41,8 +41,10 @@ permissions:
 
 jobs:
   weekly:
-    uses: bostickmike/edjobs/.github/workflows/weekly-run.yml@v0.201.0
+    uses: bostickmike/edjobs/.github/workflows/weekly-run.yml@v0.202.0
     with:
+      # presence.yml runs only by hand since December 2026: don't flag its branch as stale.
+      presence_scheduled: false
       app_dir: Wy_Ed_Jobs
       rmd: Wy_ED_Jobs.Rmd
       # One run date for every step, in the boards' own time zone (2026-11-17).

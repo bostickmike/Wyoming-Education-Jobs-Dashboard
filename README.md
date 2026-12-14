@@ -1,6 +1,6 @@
 # Wyoming Education Jobs Dashboard
 
-A live dashboard of K-12 and higher education job openings across Wyoming, with salary and vacancy-rate data layered in for every district and institution. Updated twice a week.
+A live dashboard of K-12 and higher education job openings across Wyoming, with salary and vacancy-rate data layered in for every district and institution. Updated weekly.
 
 **Live dashboard:** https://bostickmike-wyoming-education-jobs-dashboard.share.connect.posit.cloud
 
@@ -35,7 +35,7 @@ WSBA publishes only the current year's salary settlement with no public archive,
 
 ## Automation
 
-A GitHub Actions workflow runs twice a week just after midnight Mountain time (Tuesdays and Fridays since 2026-11-17; Fridays only before; never on Montana's Mondays and Thursdays or Utah's Wednesdays and Saturdays, since the three dashboards share one `CENSUS_API_KEY`), re-scrapes every source, regenerates every derived dataset, and commits the new files to `main`. It then publishes the app's data files to the `data` branch, which the live dashboard reads when it starts, and moves the `deploy` branch (the one Posit Connect Cloud deploys from) up to `main`, so the app redeploys once per update rather than on every push. The workflow is a short caller of edjobs's reusable `weekly-run.yml`.
+A GitHub Actions workflow runs once a week just after midnight Mountain time (Tuesdays; Tuesdays and Fridays from 2026-11-17 to December 2026; Fridays only before; never on Montana's Mondays and Thursdays or Utah's Wednesdays and Saturdays, since the three dashboards share one `CENSUS_API_KEY`), re-scrapes every source, regenerates every derived dataset, and commits the new files to `main`. It then publishes the app's data files to the `data` branch, which the live dashboard reads when it starts, and moves the `deploy` branch (the one Posit Connect Cloud deploys from) up to `main`, so the app redeploys once per update rather than on every push. The workflow is a short caller of edjobs's reusable `weekly-run.yml`.
 
 These steps stop the run before anything is committed:
 
@@ -62,7 +62,7 @@ Two smaller workflows: `presence.yml` records once a day which postings the plat
 - `DATA_DICTIONARY.md` (and `Wy_Ed_Jobs/data_dictionary.csv`, shown on the dashboard's Data tab) — every published file and column.
 - `history_accumulator.R` — adds each update's newly classified rows to the accumulated datasets (a same-day re-run replaces that day's rows; a column mismatch stops the run) instead of reprocessing the whole raw archive each time.
 - Census context comes from edjobs: `fetch_census_county_context()` (ACS 5-Year Estimates, by county) and `fetch_census_saipe_child_poverty()` (SAIPE child poverty, by district's NCES id), both joined onto each K-12 district in `salarymap2.csv`.
-- `Archivek12_Data/`, `Archived_HE_Data/` — one dated raw snapshot per update (weekly until 2026-11-17, twice a week since), going back to August 2024: the durable source of truth. `scripts/rebuild_*_history_from_archive.R` rebuild the accumulated datasets from these from scratch, for disaster recovery or to check that the incremental path matches a full rebuild (each update checks this too).
+- `Archivek12_Data/`, `Archived_HE_Data/` — one dated raw snapshot per update (weekly, except twice a week from 2026-11-17 to December 2026), going back to August 2024: the durable source of truth. `scripts/rebuild_*_history_from_archive.R` rebuild the accumulated datasets from these from scratch, for disaster recovery or to check that the incremental path matches a full rebuild (each update checks this too).
 - `scripts/repair_uw_pagination_duplicates.R` — a one-time repair for an old University of Wyoming problem: its careers site's paging repeated postings, so some were counted twice. Run it with `--dry-run` and read the report, then with `--apply`; it changes only postings whose Oracle ID repeats and rebuilds the college files they touch.
 - `tests/testthat/` — the test suite, built almost entirely on fixtures captured from the live sources (scraped HTML, downloaded PDFs, API responses) rather than made-up data.
 - `.github/workflows/weekly-scrape.yml` — the automation described above: a short caller of edjobs's reusable `weekly-run.yml` at the pinned tag, holding Wyoming's cron, secrets and state check.

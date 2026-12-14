@@ -480,7 +480,7 @@ ui <- dashboard_page(
 
   # ------------------ Global Introduction ------------------
   # Home tab: edjobs's home_tab_panel() (step 7 slice 2b).
-  home_tab_panel("Wyoming", "each district's own job board, read twice a week, or the Wyoming School Boards Association vacancies list for districts without one.",
+  home_tab_panel("Wyoming", "each district's own job board, read weekly, or the Wyoming School Boards Association vacancies list for districts without one.",
     last_refreshed_date, "Developed by Mike Bostick and Mark Perkins"),
 
   # Map tab: the layout, filters and shared text are edjobs's map_tab_panel(); this is Wyoming's own text.
@@ -570,20 +570,20 @@ ui <- dashboard_page(
       data_tile("download_he_spells"),
       data_tile("download_he_benchmarks"),
       data_tile("download_weekly_totals",
-                "Open posting counts per district at each update (twice a week), all job types. Postings, not vacancies.",
+                "Open posting counts per district at each update (weekly), all job types. Postings, not vacancies.",
                 label = "K-12 Weekly Totals (CSV)"),
       data_tile("download_he_weekly_totals",
-                "Open posting counts per college at each update (twice a week), all job types. Postings, not vacancies."),
+                "Open posting counts per college at each update (weekly), all job types. Postings, not vacancies."),
       data_tile("download_dictionary")
     ),
     dictionary = data_dictionary,
     provenance_title = "Data Provenance & Methodology",
-    provenance_intro = "This project integrates 7 primary public data layers, updated twice a week (job postings) or when each federal or state source publishes (yearly for most):",
+    provenance_intro = "This project integrates 7 primary public data layers, updated weekly (job postings) or when each federal or state source publishes (yearly for most):",
     provenance_headers = c("Data Layer", "Source Organization", "Update Cadence", "Scope & Description"),
     provenance_table_class = "table table-striped table-hover", provenance_table_style = "font-size: 13px;",
     provenance_rows = list(
       data_provenance_row(layer = "Job Openings", source = "District Hiring Portals & Statewide Feeds",
-                          cadence = "Twice weekly", badge = "success",
+                          cadence = "Weekly", badge = "success",
                           description = "Read from each district's job board (AppliTrack, SchoolSpring, Red Rover, TedK12, Paylocity, or its own website), WSBA's statewide vacancies list, and each college's board (NEOGOV, PeopleAdmin, UW's Oracle site). A job listed on both a district board and WSBA counts once; board ads from before the previous school year are left out (except substitute pools and jobs advertised all year); postings are sorted into role categories."),
       data_provenance_row(layer = "Starting Base Salaries", source = "Wyoming School Boards Association (WSBA)", cadence = "Annual",
                           description = paste0("Starting base salary for a teacher with a bachelor's degree (step 1) and the superintendent's salary, from WSBA's salary documents; ",
