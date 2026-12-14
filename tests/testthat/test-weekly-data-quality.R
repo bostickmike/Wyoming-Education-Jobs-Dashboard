@@ -261,7 +261,8 @@ test_that("this week's district totals tie out to combinedclean.csv's distinct r
 # ---------------------------------------------------------------------------
 test_that("Data_Coverage is one of the documented values", {
   dc <- read_wy("salarymap2.csv")$Data_Coverage
-  ok <- c("Full", "Partial (WSBA + own page)", "Partial (WSBA only)")
+  # A board whose robots.txt disallows readers (Platform RobotsTxt, edjobs 0.201.0; misc_district_scrapers.R).
+  ok <- c("Full", "Partial (WSBA + own page)", "Partial (WSBA only)", edjobs::ROBOTS_COVERAGE)
   expect_true(all(is.na(dc) | dc %in% ok),
               info = paste("unexpected Data_Coverage:",
                            paste(setdiff(unique(dc), c(NA, ok)), collapse = ", ")))
