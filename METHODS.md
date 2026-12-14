@@ -26,7 +26,7 @@ covers the choices behind them and their limits.
   Laramie (its Paylocity board; only its Laramie jobs, since the board also lists field recruiters in other states)
   and Wyoming Catholic College in Lander (its own employment page). Wyoming Catholic College takes no federal student
   aid and is not in IPEDS, so it has no IPEDS context figures.
-- **When:** every board is read twice a week, Tuesdays and Fridays (Fridays only before 2026-11-17). Each reading is
+- **When:** every board is read once a week, on Tuesdays (twice a week, Tuesdays and Fridays, from 2026-11-17 to December 2026; Fridays only before). Each reading is
   an *update*, and every file records its date (`Archive_Date`).
 - **Since:** August 2024.
 
@@ -141,10 +141,10 @@ and Gillette College report to IPEDS as one institution while they separate, so 
 
 ## Last seen on its board
 
-The K-12 Jobs table's "Last seen on its board" is the latest day the posting was found on its job board. A daily
-check reads every board on the hiring platforms that give each posting a lasting ID (AppliTrack, SchoolSpring, TedK12
-and Red Rover) and keeps the days it saw each posting; the date is the later of that and the last update. Postings on
-other boards, and WSBA postings, show the date of the last update (twice a week). The table still lists a posting
+The K-12 Jobs table's "Last seen on its board" is the latest day the posting was found on its job board. From
+2026-11-14 to December 2026 a daily check read every board on the hiring platforms that give each posting a lasting ID (AppliTrack, SchoolSpring, TedK12
+and Red Rover) and kept the days it saw each posting; the date is the later of that and the last update. Postings on
+other boards, and WSBA postings, show the date of the last update (weekly). The table still lists a posting
 until the next update finds it gone: an earlier date than today's, on a board checked daily, means the posting has
 since come down from that board. Measured over 4 updates from 2026-11-20, about 2% of the postings shown were already
 gone from their board by the day before the next update.
