@@ -667,12 +667,17 @@ wy_salarymap2_rows <- function(salarymap2) k12_salarymap2_rows(salarymap2, read_
 # structured platform and is implicitly "Full" -- callers coalesce a
 # missing match to that, rather than this function needing to enumerate
 # every fully-covered district too.
-misc_district_coverage_tiers <- function() {
+misc_district_coverage_tiers <- function(registry = read_k12_registry()) {
+  # Boards whose robots.txt asks crawlers not to read them (Platform "RobotsTxt", edjobs 0.201.0; Mike 2026-12-13:
+  # obey robots.txt): not requested, badged, no posting figures. Cheyenne Classical and Wyoming Classical (measured
+  # 2026-12-13); WSBA carries neither.
+  robots <- registry$District[registry$Platform %in% edjobs::ROBOTS_PLATFORM]
   data.frame(
-    District = c(misc_district_registry$District, WSBA_ONLY_ORGS),
+    District = c(misc_district_registry$District, WSBA_ONLY_ORGS, robots),
     Data_Coverage = c(
       rep("Partial (WSBA + own page)", nrow(misc_district_registry)),
-      rep("Partial (WSBA only)", length(WSBA_ONLY_ORGS))
+      rep("Partial (WSBA only)", length(WSBA_ONLY_ORGS)),
+      rep(edjobs::ROBOTS_COVERAGE, length(robots))
     ),
     stringsAsFactors = FALSE
   )

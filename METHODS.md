@@ -30,6 +30,10 @@ covers the choices behind them and their limits.
   an *update*, and every file records its date (`Archive_Date`).
 - **Since:** August 2024.
 
+## Boards not read
+
+Since 2026-12-16 the dashboard obeys each site's robots.txt (edjobs 0.200.0). PeopleAdmin, the hiring system several colleges use, asks automated readers not to read its sites; the dashboard still reads each college's public PeopleAdmin job feed once per update (a feed is published for programs to read), but not the posting pages, so a new posting from these colleges has its title, link, posting date and department but no pay or closing date. Pay read from a posting page before then is kept. The Data tab lists every board not read, or read in part, with a link to it. Wyoming: Sheridan College, Western Wyoming Community College, Eastern Wyoming College and Northwest College are read from their feeds. Cheyenne Classical Academy's and Wyoming Classical Academy's sites ask automated readers not to read them (robots.txt); WSBA carries neither, so their postings are not counted and their map dots show no figures.
+
 ## One posting, one ID
 
 Each posting gets a `Posting_ID` that stays the same in every update it appears in, so counts, "new this week" and

@@ -25,22 +25,26 @@ fetch_in_tempdir <- function(env = parent.frame()) {
   withr::with_dir(dir, fetch_all_misc_district_postings())
 }
 
-test_that("misc_district_registry has exactly the 13 confirmed districts/schools, each with a known platform", {
+test_that("misc_district_registry has exactly the 11 read districts/schools, each with a known platform", {
   # 10 real districts + 3 charter schools (Cheyenne Classical Academy and
   # Wyoming Classical Academy on the Educational Networks CMS, Prairie
   # View Community School on its own bespoke platform -- all found
   # 2026-08-06) -- see the registry's own comment for why standalone
   # schools belong here too, not just LEAs.
-  # Since 2026-11-16 they are k12_district_registry.csv's district-site rows.
-  expect_equal(nrow(misc_district_registry), 13)
+  # Since 2026-11-16 they are k12_district_registry.csv's district-site rows. Since 2026-12-14 the two classical
+  # academies are RobotsTxt (their sites' robots.txt disallows crawlers): 11 read.
+  expect_equal(nrow(misc_district_registry), 11)
+  expect_false(any(c("Cheyenne Classical Academy", "Wyoming Classical Academy") %in% misc_district_registry$District))
   expect_true(all(misc_district_registry$Platform %in% MISC_DISTRICT_PLATFORMS))
   expect_true(all(c("Job_Link", "List_Start", "List_Stop", "List_Skip") %in% names(misc_district_registry)))
-  expect_equal(length(unique(misc_district_registry$District)), 13)
+  expect_equal(length(unique(misc_district_registry$District)), 11)
 })
 
 test_that("misc_district_coverage_tiers labels the 10 registry districts and WSBA-only orgs distinctly", {
   tiers <- misc_district_coverage_tiers()
-  expect_equal(nrow(tiers), nrow(misc_district_registry) + length(WSBA_ONLY_ORGS))
+  robots <- c("Cheyenne Classical Academy", "Wyoming Classical Academy")
+  expect_equal(nrow(tiers), nrow(misc_district_registry) + length(WSBA_ONLY_ORGS) + length(robots))
+  expect_true(all(tiers$Data_Coverage[tiers$District %in% robots] == edjobs::ROBOTS_COVERAGE))
   expect_true(all(misc_district_registry$District %in% tiers$District[tiers$Data_Coverage == "Partial (WSBA + own page)"]))
   expect_true(all(WSBA_ONLY_ORGS %in% tiers$District[tiers$Data_Coverage == "Partial (WSBA only)"]))
   # No district should be double-classified.

@@ -2013,6 +2013,19 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
 - [x] Pin edjobs 0.196.2 (2026-12-12): edjobs 0.196.0 (`bostickmike/edjobs#210`), 0.196.1 (`bostickmike/edjobs#211`, the suites in an offline rehearsal get the closed proxy but not `EDJOBS_OFFLINE`) and 0.196.2 (`bostickmike/edjobs#212`, offline variables exported on their own lines): rehearsals make no requests (Mike 2026-12-12). `edjobs::rehearse()` replays the newest saved results of this repo's weekly runs (`scrape-cache-*`, from 0.195.0) instead of scraping, and runs every step offline (`EDJOBS_OFFLINE`, Chrome and curl on a closed local proxy); `replay = "none"` is an offline smoke test, `live = TRUE` a real scrape. The PR-check and weekly pre-run test steps now run behind the same closed proxy, so a test that would reach a site fails CI. Measured with every suite behind it: MT and UT made no request; WY's HE dry-run test requested WyoTech's Paylocity board (fixed in WY #198). Manifest edjobs entry by hand. Tests (NOT_CRAN=true) 1,557 passed, 0 failed.
 - [x] Pin edjobs 0.196.3 instead (2026-12-13; `bostickmike/edjobs#213`): 0.196.0-0.196.2 set `http_proxy` and `HTTP_PROXY` in one
   workflow `env` block, which Actions rejects (keys are case-insensitive), so this PR's checks failed in 0 s. Lowercase only now.
+- [x] Pin edjobs 0.201.0 (2026-12-14; https://github.com/bostickmike/edjobs/pull/218 and
+  https://github.com/bostickmike/edjobs/pull/219, with 0.199.0's https://github.com/bostickmike/edjobs/pull/217): the
+  dashboard obeys robots.txt (Mike 2026-12-13). Every request first reads the host's robots.txt (once per update); a
+  disallowed URL is not requested; Crawl-delay paces the host; Chrome page loads are checked too. Exception (Mike
+  2026-12-14, option a, after a search found no other usable source: claude-notes/2026-12-14_wy-college-sources/):
+  PeopleAdmin's public feed is read once per update, its posting pages are not, so a new posting from a PeopleAdmin
+  college has title, link, posting date and department but no pay or closing date (pages saved before stay carried).
+  Boards robots.txt fully disallows get registry Platform `RobotsTxt` (not requested; drift and silent-source checks
+  skip it). New Data tab card "Job boards not read, or read in part" (`boards_not_read.csv`, written by the update).
+  Here: Cheyenne Classical and Wyoming Classical Academy -> RobotsTxt (`ROBOTS_COVERAGE`: badged, no posting
+  figures; WSBA carries neither); Sheridan, Western Wyoming, Eastern Wyoming and Northwest read from their feeds (131
+  postings on 12-11, 111 with pay). The list: 6 boards. METHODS "Boards not read". Manifest edjobs entry by hand.
+  Tests (NOT_CRAN=true) 1549 passed, 0 failed, 0 skipped.
 - [x] Pin edjobs 0.198.0 (2026-12-13; https://github.com/bostickmike/edjobs/pull/216, with 0.197.1's
   https://github.com/bostickmike/edjobs/pull/215): request limits step 2 (Mike chose A, 2026-12-13). PeopleAdmin and
   NEOGOV posting pages are read once and carried forward in `posting_records.csv`, as Workday since 0.197.0; only new

@@ -223,6 +223,9 @@ if (nrow(teacher_salary) > 0 && nrow(superintendent_salary) > 0) {
 # genuine structured job-board platform, hence the coalesce to "Full".
 source("misc_district_scrapers.R")
 refresh_data_coverage(misc_district_coverage_tiers(), before = wy_salarymap2_rows)
+# The boards not read, or read in part (edjobs 0.201.0): robots.txt boards, and the PeopleAdmin colleges read from
+# their feed only; the Data tab lists them with links.
+write_boards_not_read(read_k12_registry(), read_he_registry())
 ```
 
 ### K-12 teacher FTE (staff headcount), from NCES's Common Core of Data via the Urban Institute API
