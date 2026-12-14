@@ -188,7 +188,9 @@ test_that("Data_Coverage is carried through to combined_map_data for both K-12 a
   # Both partial tiers are legitimate here: misc_district_registry's 12
   # districts ("WSBA + own page"), plus WSBA_ONLY_ORGS entries like Snowy
   # Range Academy ("WSBA only", no own-page scraper at all).
-  expect_true(all(k12_partial$Data_Coverage %in% c("Partial (WSBA + own page)", "Partial (WSBA only)")))
+  # And boards whose robots.txt disallows readers (Platform RobotsTxt, edjobs 0.201.0): the two classical academies.
+  expect_true(all(k12_partial$Data_Coverage %in% c("Partial (WSBA + own page)", "Partial (WSBA only)",
+                                                   edjobs::ROBOTS_COVERAGE)))
 })
 
 test_that("clean committed data produces no schema-guard issues", {
