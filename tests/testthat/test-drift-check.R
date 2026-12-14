@@ -36,7 +36,8 @@ test_that("build_source_url_lookup covers the k12 registry, the misc districts, 
 # check Wyoming's data: state_config.R's two registries. The "every ... resolves" tests are what
 # catch a wrong call spec -- the live check and repro script depend on it.
 
-wy_k12_registry <- function() read_k12_registry()
+# Boards robots.txt asks crawlers not to read (Platform "RobotsTxt", 2026-12-14) aren't requested: no call.
+wy_k12_registry <- function() { r <- read_k12_registry(); r[!r$Platform %in% edjobs::ROBOTS_PLATFORM, , drop = FALSE] }
 
 test_that("every k12_district_registry.csv district resolves to a real scraper function", {
   k12 <- wy_k12_registry()
