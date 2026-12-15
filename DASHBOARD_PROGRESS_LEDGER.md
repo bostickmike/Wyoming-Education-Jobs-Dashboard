@@ -2032,6 +2032,11 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   check. Dashboard, README and METHODS text say weekly; "Last seen" says the daily check ran until December 2026.
 - [x] Data-quality test allows `edjobs::ROBOTS_COVERAGE` (2026-12-14, #204): the pipeline gives it to the two classical
   academies since 0.201.0; MT's 12-14 run failed on the same gap, so this goes in before WY's Tue 12-15 run.
+- [x] Pin edjobs 0.203.0 (2026-12-14; https://github.com/bostickmike/edjobs/pull/222): the CCD district directory
+  comes from NCES's own files (Urban Institute's robots.txt disallows `/api/`; Mike 12-14, decision 1 of
+  `claude-notes/2026-12-14_robots-gaps-from-mt-run.md`). On 2024-25 the NCES build matched the committed Urban-built
+  tables (names, towns, counties, coordinates, enrollment); teacher FTE keeps NCES's decimals where Urban truncated.
+  The reader uses 2025-26. The weekly run commits the extract `Wy_Ed_Jobs/ccd_districts.csv`. Manifest edjobs entry by hand.
 - [x] Pin edjobs 0.202.1 (2026-12-14; https://github.com/bostickmike/edjobs/pull/221): the weekly run commits
   `boards_not_read.csv` (MT's 12-14 run wrote it but didn't commit it, so the Data tab card never appeared), and the
   live check reads the state's own dashboard without the robots.txt check (Connect Cloud's robots.txt is
