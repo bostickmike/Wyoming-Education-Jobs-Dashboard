@@ -2032,6 +2032,10 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   check. Dashboard, README and METHODS text say weekly; "Last seen" says the daily check ran until December 2026.
 - [x] Data-quality test allows `edjobs::ROBOTS_COVERAGE` (2026-12-14, #204): the pipeline gives it to the two classical
   academies since 0.201.0; MT's 12-14 run failed on the same gap, so this goes in before WY's Tue 12-15 run.
+- [x] Docs brought up to date (2026-12-16): README counts checked against the registries: two charter schools not read and four colleges read in part now stated; METHODS: two of five charter schools read (was four). Weekly updates, presence
+  check by hand only, and district CCD data from NCES's own files. Expansion plans removed; "How to cite" added. Also
+  the Data tab's data dictionary and its manifest checksum, METHODS. Upkeep guide: edjobs `MAINTAINING.md`. Dictionary rows for `boards_not_read.csv` and `ccd_districts.csv`, which the 12-15 run
+  committed undocumented: test-data-dictionary.R failed on main and would have stopped the 12-22 run.
 - [x] Pin edjobs 0.203.0 (2026-12-14; https://github.com/bostickmike/edjobs/pull/222): the CCD district directory
   comes from NCES's own files (Urban Institute's robots.txt disallows `/api/`; Mike 12-14, decision 1 of
   `claude-notes/2026-12-14_robots-gaps-from-mt-run.md`). On 2024-25 the NCES build matched the committed Urban-built
