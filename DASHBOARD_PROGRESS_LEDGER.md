@@ -2032,6 +2032,10 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
   check. Dashboard, README and METHODS text say weekly; "Last seen" says the daily check ran until December 2026.
 - [x] Data-quality test allows `edjobs::ROBOTS_COVERAGE` (2026-12-14, #204): the pipeline gives it to the two classical
   academies since 0.201.0; MT's 12-14 run failed on the same gap, so this goes in before WY's Tue 12-15 run.
+- [x] PeopleAdmin colleges read again (2026-12-16): Sheridan, Western Wyoming, Eastern Wyoming and Northwest came back
+  empty in the 12-15 run because their registry Feed_URL was `/postings/all_jobs`, which robots.txt disallows; the
+  exception covers only the public feed, `/postings/search.atom` (what MT and UT use). Feed_URL changed, Job_Link kept.
+  Read once each on 12-16: 70, 45, 12 and 8 entries. test-peopleadmin-feed-urls.R guards it.
 - [x] Pin edjobs 0.203.0 (2026-12-14; https://github.com/bostickmike/edjobs/pull/222): the CCD district directory
   comes from NCES's own files (Urban Institute's robots.txt disallows `/api/`; Mike 12-14, decision 1 of
   `claude-notes/2026-12-14_robots-gaps-from-mt-run.md`). On 2024-25 the NCES build matched the committed Urban-built
