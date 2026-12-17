@@ -2035,7 +2035,8 @@ Unlike ephemeral conversation logs or local scratch handoffs, this document live
 - [x] Docs brought up to date (2026-12-16): README counts checked against the registries: two charter schools not read and four colleges read in part now stated; METHODS: two of five charter schools read (was four). Weekly updates, presence
   check by hand only, and district CCD data from NCES's own files. Expansion plans removed; "How to cite" added. Also
   the Data tab's data dictionary and its manifest checksum, METHODS. Upkeep guide: edjobs `MAINTAINING.md`. Dictionary rows for `boards_not_read.csv` and `ccd_districts.csv`, which the 12-15 run
-  committed undocumented: test-data-dictionary.R failed on main and would have stopped the 12-22 run.
+  committed undocumented: test-data-dictionary.R failed on main and would have stopped the 12-22 run. The map
+  test in test-app-reactives.R allows the two boards not read to show no count (it also failed on the 12-15 data).
 - [x] Pin edjobs 0.203.0 (2026-12-14; https://github.com/bostickmike/edjobs/pull/222): the CCD district directory
   comes from NCES's own files (Urban Institute's robots.txt disallows `/api/`; Mike 12-14, decision 1 of
   `claude-notes/2026-12-14_robots-gaps-from-mt-run.md`). On 2024-25 the NCES build matched the committed Urban-built
