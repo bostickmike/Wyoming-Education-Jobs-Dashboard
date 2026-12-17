@@ -490,7 +490,11 @@ test_that("Map multi-dimensional filters and reset reactive controls function wi
     )
     initial_df <- map_filtered()
     expect_true(nrow(initial_df) > 0)
-    expect_true(all(initial_df$CurrentCount > 0))
+    # Boards not read (Platform RobotsTxt, since the 2026-12-15 update) stay on the map with no figures: NA, not 0.
+    registry <- read.csv(here::here("k12_district_registry.csv"), stringsAsFactors = FALSE)
+    expect_setequal(initial_df$Name[is.na(initial_df$CurrentCount)],
+                    registry$District[registry$Platform == "RobotsTxt"])
+    expect_true(all(initial_df$CurrentCount > 0, na.rm = TRUE))
     expect_no_error(output$map_filter_count)
 
     # Employer Type filter: K-12 only
@@ -549,7 +553,7 @@ test_that("Map multi-dimensional filters and reset reactive controls function wi
     v_all <- map_filtered()
     session$setInputs(map_urgency = "has_new")
     v_new <- map_filtered()
-    expect_setequal(v_new$Name, v_all$Name[v_all$WeeklyNew > 0])
+    expect_setequal(v_new$Name, v_all$Name[which(v_all$WeeklyNew > 0)])
     expect_true(all(v_new$WeeklyNew > 0))
 
     # Empty match state

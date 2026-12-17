@@ -19,11 +19,11 @@ A live dashboard of K-12 and higher education job openings across Wyoming, with 
 
 | Data | Source |
 |---|---|
-| K-12 job postings | Each district's own job board (AppliTrack, Red Rover, SchoolSpring, TedK12, Paylocity, and school-site CMSs: Apptegy, Edlio, SmartSites, Educational Networks, SchoolBlocks, plus a few district-specific sites; St. Stephens Indian School from the Bureau of Indian Education's vacancies page), plus WSBA's statewide vacancy feed for districts without their own structured board |
-| Higher ed job postings | Each of the 11 colleges' own job boards (NEOGOV, PeopleAdmin, Paylocity, a college website, and the University of Wyoming's own Oracle careers site) |
+| K-12 job postings | Each district's own job board (AppliTrack, Red Rover, SchoolSpring, TedK12, Paylocity, and school-site CMSs: Apptegy, Edlio, SmartSites, Educational Networks, SchoolBlocks, plus a few district-specific sites; St. Stephens Indian School from the Bureau of Indian Education's vacancies page), plus WSBA's statewide vacancy feed for districts without their own structured board. Two charter schools (Cheyenne Classical Academy and Wyoming Classical Academy) are not read, because their sites' robots.txt asks automated readers not to |
+| Higher ed job postings | Each of the 11 colleges' own job boards (NEOGOV, PeopleAdmin, Paylocity, a college website, and the University of Wyoming's own Oracle careers site). The four on PeopleAdmin (Sheridan, Western Wyoming, Eastern Wyoming and Northwest) are read in part: their public feed gives titles, links and dates, but not pay or closing dates |
 | K-12 salary | [WSBA](https://sites.google.com/wsba-wy.org/my-wsba/wy-education-salaries) (Wyoming School Boards Association) annual teacher salary settlement and superintendent salary documents |
 | K-12 staff salaries by position | Wyoming Dept. of Education's WDE602 staff salary collection (`wde602_district_staff_salaries.csv`) |
-| K-12 teacher staffing (for vacancy rate) | NCES Common Core of Data (CCD), via the [Urban Institute Education Data Portal](https://educationdata.urban.org) |
+| K-12 teacher staffing (for vacancy rate) | NCES Common Core of Data (CCD): districts from [NCES's own files](https://nces.ed.gov/ccd/files.asp), school-level figures via the [Urban Institute Education Data Portal](https://educationdata.urban.org) |
 | Higher ed faculty salary | IPEDS (federal Integrated Postsecondary Education Data System), via the Urban Institute Education Data Portal |
 | Higher ed faculty staffing (for vacancy rate) | IPEDS, same source |
 | Higher ed fall enrollment (FTE) | IPEDS via the Urban Institute Education Data Portal, a different survey component from the two rows above — powers a students-per-faculty figure and a 5-year enrollment trend, the HE analogues of K-12's students-per-teacher and county population trend |
@@ -35,7 +35,7 @@ WSBA publishes only the current year's salary settlement with no public archive,
 
 ## Automation
 
-A GitHub Actions workflow runs once a week just after midnight Mountain time (Tuesdays; Tuesdays and Fridays from 2026-11-17 to December 2026; Fridays only before; never on Montana's Mondays and Thursdays or Utah's Wednesdays and Saturdays, since the three dashboards share one `CENSUS_API_KEY`), re-scrapes every source, regenerates every derived dataset, and commits the new files to `main`. It then publishes the app's data files to the `data` branch, which the live dashboard reads when it starts, and moves the `deploy` branch (the one Posit Connect Cloud deploys from) up to `main`, so the app redeploys once per update rather than on every push. The workflow is a short caller of edjobs's reusable `weekly-run.yml`.
+A GitHub Actions workflow runs once a week just after midnight Mountain time (Tuesdays; Tuesdays and Fridays from 2026-11-17 to December 2026; Fridays only before; never on Montana's Mondays or Utah's Wednesdays, since the three dashboards share one `CENSUS_API_KEY`), re-scrapes every source, regenerates every derived dataset, and commits the new files to `main`. It then publishes the app's data files to the `data` branch, which the live dashboard reads when it starts, and moves the `deploy` branch (the one Posit Connect Cloud deploys from) up to `main`, so the app redeploys once per update rather than on every push. The workflow is a short caller of edjobs's reusable `weekly-run.yml`.
 
 These steps stop the run before anything is committed:
 
@@ -50,7 +50,7 @@ These only report (in a rolling "Scraper drift check" GitHub issue), so one find
 - Posted pay that stopped arriving from a source, titles that aren't job titles, sources with no rows in recent runs, and frozen boards (a board whose list hasn't changed in weeks).
 - A rebuild from the raw archives must reproduce the committed files; the run is checked against `run_expectations.csv`; and a meta-check reports any of these steps that crashed.
 
-Two smaller workflows: `presence.yml` records once a day which postings the platform boards and WSBA's statewide list carry (list pages only): it gives the Jobs table's "Last seen on its board" and, from December 2026, dates a posting's end to the day on the boards it reads (see METHODS.md), and `upkeep.yml` keeps the schedule from being switched off by GitHub's 60-day inactivity rule and warns before a token expires.
+Two smaller workflows: `presence.yml` records which postings the platform boards and WSBA's statewide list carry (list pages only). It ran daily from 2026-11-14 to December 2026 and now runs only when started by hand; its records still date some postings' last sighting and end to the day (see METHODS.md). `upkeep.yml` keeps the schedule from being switched off by GitHub's 60-day inactivity rule and warns before a token expires.
 
 ## Repository layout
 
@@ -118,8 +118,12 @@ testthat::test_dir("tests/testthat")
 | Wyoming | [live](https://bostickmike-wyoming-education-jobs-dashboard.share.connect.posit.cloud) | [bostickmike/Wyoming-Education-Jobs-Dashboard](https://github.com/bostickmike/Wyoming-Education-Jobs-Dashboard) |
 | Utah | [live](https://bostickmike-utah-education-jobs-dashboard.share.connect.posit.cloud) (since 2026-12-10) | [bostickmike/Utah-Education-Jobs-Dashboard](https://github.com/bostickmike/Utah-Education-Jobs-Dashboard) |
 
-All three run on [edjobs](https://github.com/bostickmike/edjobs). The plan is to add more Mountain West states, then
-work toward national coverage.
+All three run on [edjobs](https://github.com/bostickmike/edjobs). Day-to-day upkeep is described in edjobs's
+[MAINTAINING.md](https://github.com/bostickmike/edjobs/blob/main/MAINTAINING.md).
+
+## How to cite
+
+> Bostick, M., & Perkins, M. (2026). *Wyoming Education Jobs Dashboard: Longitudinal Staffing Demand, Compensation, and Socioeconomic Context.* https://github.com/bostickmike/Wyoming-Education-Jobs-Dashboard
 
 ## Licensing
 
