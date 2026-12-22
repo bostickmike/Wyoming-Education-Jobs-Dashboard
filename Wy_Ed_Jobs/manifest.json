@@ -726,26 +726,27 @@
       "description": {
         "Package": "conflicted",
         "Title": "An Alternative Conflict Resolution Strategy",
-        "Version": "1.2.1",
+        "Version": "1.3.0",
         "Authors@R": "c(\n    person(\"Hadley\", \"Wickham\", , \"hadley@posit.co\", role = c(\"aut\", \"cre\")),\n    person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\"))\n  )",
         "Description": "R's default conflict management system gives the most\n    recently loaded package precedence. This can make it hard to detect\n    conflicts, particularly when they arise because a package update\n    creates ambiguity that did not previously exist. 'conflicted' takes a\n    different approach, making every conflict an error and forcing you to\n    choose which function to use.",
         "License": "MIT + file LICENSE",
         "URL": "https://conflicted.r-lib.org/, https://github.com/r-lib/conflicted",
         "BugReports": "https://github.com/r-lib/conflicted/issues",
-        "Depends": "R (>= 3.6)",
-        "Imports": "cli (>= 3.4.0), memoise, rlang (>= 1.0.0)",
-        "Suggests": "callr, covr, dplyr, Matrix, methods, pkgload, testthat (>=\n3.0.0), withr",
-        "Config/Needs/website": "tidyverse/tidytemplate",
+        "Depends": "R (>= 4.1)",
+        "Imports": "cli (>= 3.4.0), memoise, rlang (>= 1.1.0)",
+        "Suggests": "callr, covr, dplyr, Matrix, methods, pkgload, testthat (>=\n3.0.0)",
+        "Config/Needs/website": "tidyverse/tidytemplate, rmarkdown",
         "Config/roxygen2/version": "8.1.1",
         "Config/testthat/edition": "3",
+        "Config/testthat/parallel": "true",
         "Encoding": "UTF-8",
         "NeedsCompilation": "no",
-        "Packaged": "2026-11-30 19:53:27 UTC; hadleywickham",
+        "Packaged": "2026-12-16 14:22:21 UTC; hadleywickham",
         "Author": "Hadley Wickham [aut, cre],\n  Posit Software, PBC [cph, fnd]",
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-12-01 06:00:19 UTC",
-        "Built": "R 4.6.0; ; 2026-12-02 03:46:59 UTC; unix"
+        "Date/Publication": "2026-12-16 15:30:15 UTC",
+        "Built": "R 4.6.0; ; 2026-12-17 03:29:41 UTC; unix"
       }
     },
     "cpp11": {
@@ -888,8 +889,8 @@
       }
     },
     "dbplyr": {
-      "Source": "CRAN",
-      "Repository": "https://cran.rstudio.com",
+      "Source": "RSPM",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Type": "Package",
         "Package": "dbplyr",
@@ -915,9 +916,9 @@
         "Packaged": "2026-12-14 21:40:33 UTC; hadleywickham",
         "Author": "Hadley Wickham [aut, cre],\n  Maximilian Girlich [aut],\n  Edgar Ruiz [aut],\n  Posit Software, PBC [cph, fnd]",
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-12-15 06:50:02 UTC",
-        "Built": "R 4.6.2; ; 2026-12-16 03:04:53 UTC; unix"
+        "Built": "R 4.6.0; ; 2026-12-16 03:53:44 UTC; unix"
       }
     },
     "digest": {
@@ -1064,10 +1065,10 @@
         "GithubRef": "v0.203.1",
         "GithubSHA1": "304c04d3828b14160fd0d4d812c282a3cefeb290",
         "NeedsCompilation": "no",
-        "Packaged": "2026-12-17 03:47:02 UTC; mikebostick",
+        "Packaged": "2026-12-22 15:02:46 UTC; runner",
         "Author": "Mike Bostick [aut, cre],\n  Mark Perkins [ctb, cph] (original Wyoming Education Jobs Dashboard,\n    which this package grew out of)",
         "Maintainer": "Mike Bostick <bostickmike@gmail.com>",
-        "Built": "R 4.6.2; ; 2026-12-17 03:47:06 UTC; unix"
+        "Built": "R 4.6.2; ; 2026-12-22 15:02:48 UTC; unix"
       }
     },
     "evaluate": {
@@ -1458,7 +1459,7 @@
       "description": {
         "Package": "haven",
         "Title": "Import and Export 'SPSS', 'Stata' and 'SAS' Files",
-        "Version": "2.6.0",
+        "Version": "2.6.1",
         "Authors@R": "c(\n    person(\"Hadley\", \"Wickham\", , \"hadley@posit.co\", role = c(\"aut\", \"cre\")),\n    person(\"Evan\", \"Miller\", role = c(\"aut\", \"cph\"),\n           comment = \"Author of included ReadStat code\"),\n    person(\"Danny\", \"Smith\", role = \"aut\"),\n    person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\"))\n  )",
         "Description": "Import foreign statistical formats into R via the embedded\n    'ReadStat' C library, <https://github.com/WizardMac/ReadStat>.",
         "License": "MIT + file LICENSE",
@@ -1466,7 +1467,7 @@
         "BugReports": "https://github.com/tidyverse/haven/issues",
         "Depends": "R (>= 3.6)",
         "Imports": "cli (>= 3.0.0), forcats (>= 0.2.0), hms, lifecycle, methods,\nrlang (>= 1.2.0), S7 (>= 1.0.0), tibble, tidyselect, vctrs (>=\n0.3.0)",
-        "Suggests": "covr, fs, knitr, pillar (>= 1.4.0), rmarkdown, testthat (>=\n3.0.0), utf8",
+        "Suggests": "covr, fs, knitr, pillar (>= 1.4.0), rmarkdown, testthat (>=\n3.0.0), utf8, withr",
         "LinkingTo": "cli, cpp11",
         "VignetteBuilder": "knitr",
         "Config/build/compilation-database": "true",
@@ -1476,12 +1477,12 @@
         "Encoding": "UTF-8",
         "SystemRequirements": "GNU make, zlib: zlib1g-dev (deb), zlib-devel (rpm)",
         "NeedsCompilation": "yes",
-        "Packaged": "2026-12-01 02:15:49 UTC; hadleywickham",
+        "Packaged": "2026-12-18 17:49:23 UTC; hadleywickham",
         "Author": "Hadley Wickham [aut, cre],\n  Evan Miller [aut, cph] (Author of included ReadStat code),\n  Danny Smith [aut],\n  Posit Software, PBC [cph, fnd]",
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-12-02 16:00:02 UTC",
-        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-03 03:41:20 UTC; unix"
+        "Date/Publication": "2026-12-19 00:50:02 UTC",
+        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-19 03:37:22 UTC; unix"
       }
     },
     "highr": {
@@ -2606,8 +2607,8 @@
       }
     },
     "purrr": {
-      "Source": "CRAN",
-      "Repository": "https://cran.rstudio.com",
+      "Source": "RSPM",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Package": "purrr",
         "Title": "Functional Programming Tools",
@@ -2633,9 +2634,9 @@
         "Packaged": "2026-12-14 14:41:22 UTC; hadleywickham",
         "Author": "Hadley Wickham [aut, cre] (ORCID:\n    <https://orcid.org/0000-0003-4757-117X>),\n  Lionel Henry [aut],\n  Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)",
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-12-15 07:40:02 UTC",
-        "Built": "R 4.6.2; x86_64-pc-linux-gnu; 2026-12-16 03:04:37 UTC; unix"
+        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-16 03:37:18 UTC; unix"
       }
     },
     "ragg": {
@@ -2964,8 +2965,8 @@
       }
     },
     "rvest": {
-      "Source": "CRAN",
-      "Repository": "https://cran.rstudio.com",
+      "Source": "RSPM",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Package": "rvest",
         "Title": "Easily Harvest (Scrape) Web Pages",
@@ -2989,9 +2990,9 @@
         "Packaged": "2026-12-14 14:43:22 UTC; hadleywickham",
         "Author": "Hadley Wickham [aut, cre],\n  Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)",
         "Maintainer": "Hadley Wickham <hadley@posit.co>",
-        "Repository": "CRAN",
+        "Repository": "RSPM",
         "Date/Publication": "2026-12-15 07:20:02 UTC",
-        "Built": "R 4.6.2; ; 2026-12-16 03:04:47 UTC; unix"
+        "Built": "R 4.6.0; ; 2026-12-16 03:39:18 UTC; unix"
       }
     },
     "s2": {
@@ -3150,7 +3151,7 @@
         "Type": "Package",
         "Package": "shiny",
         "Title": "Web Application Framework for R",
-        "Version": "1.16.0",
+        "Version": "1.16.1",
         "Authors@R": "c(\n    person(\"Winston\", \"Chang\", , \"winston@posit.co\", role = \"aut\",\n           comment = c(ORCID = \"0000-0002-1576-2126\")),\n    person(\"Joe\", \"Cheng\", , \"joe@posit.co\", role = \"aut\"),\n    person(\"JJ\", \"Allaire\", , \"jj@posit.co\", role = \"aut\"),\n    person(\"Carson\", \"Sievert\", , \"carson@posit.co\", role = c(\"aut\", \"cre\"),\n           comment = c(ORCID = \"0000-0002-4958-2844\")),\n    person(\"Barret\", \"Schloerke\", , \"barret@posit.co\", role = \"aut\",\n           comment = c(ORCID = \"0000-0001-9986-114X\")),\n    person(\"Garrick\", \"Aden-Buie\", , \"garrick@adenbuie.com\", role = \"aut\",\n           comment = c(ORCID = \"0000-0002-7111-0077\")),\n    person(\"Yihui\", \"Xie\", , \"yihui@posit.co\", role = \"aut\"),\n    person(\"Jeff\", \"Allen\", role = \"aut\"),\n    person(\"Jonathan\", \"McPherson\", , \"jonathan@posit.co\", role = \"aut\"),\n    person(\"Alan\", \"Dipert\", role = \"aut\"),\n    person(\"Barbara\", \"Borges\", role = \"aut\"),\n    person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\"),\n           comment = c(ROR = \"03wc8by49\")),\n    person(, \"jQuery Foundation\", role = \"cph\",\n           comment = \"jQuery library and jQuery UI library\"),\n    person(, \"jQuery contributors\", role = c(\"ctb\", \"cph\"),\n           comment = \"jQuery library; authors listed in inst/www/shared/jquery-AUTHORS.txt\"),\n    person(, \"jQuery UI contributors\", role = c(\"ctb\", \"cph\"),\n           comment = \"jQuery UI library; authors listed in inst/www/shared/jqueryui/AUTHORS.txt\"),\n    person(\"Mark\", \"Otto\", role = \"ctb\",\n           comment = \"Bootstrap library\"),\n    person(\"Jacob\", \"Thornton\", role = \"ctb\",\n           comment = \"Bootstrap library\"),\n    person(, \"Bootstrap contributors\", role = \"ctb\",\n           comment = \"Bootstrap library\"),\n    person(, \"Twitter, Inc\", role = \"cph\",\n           comment = \"Bootstrap library\"),\n    person(\"Prem Nawaz\", \"Khan\", role = \"ctb\",\n           comment = \"Bootstrap accessibility plugin\"),\n    person(\"Victor\", \"Tsaran\", role = \"ctb\",\n           comment = \"Bootstrap accessibility plugin\"),\n    person(\"Dennis\", \"Lembree\", role = \"ctb\",\n           comment = \"Bootstrap accessibility plugin\"),\n    person(\"Srinivasu\", \"Chakravarthula\", role = \"ctb\",\n           comment = \"Bootstrap accessibility plugin\"),\n    person(\"Cathy\", \"O'Connor\", role = \"ctb\",\n           comment = \"Bootstrap accessibility plugin\"),\n    person(, \"PayPal, Inc\", role = \"cph\",\n           comment = \"Bootstrap accessibility plugin\"),\n    person(\"Stefan\", \"Petre\", role = c(\"ctb\", \"cph\"),\n           comment = \"Bootstrap-datepicker library\"),\n    person(\"Andrew\", \"Rowls\", role = c(\"ctb\", \"cph\"),\n           comment = \"Bootstrap-datepicker library\"),\n    person(\"Brian\", \"Reavis\", role = c(\"ctb\", \"cph\"),\n           comment = \"selectize.js library\"),\n    person(\"Salmen\", \"Bejaoui\", role = c(\"ctb\", \"cph\"),\n           comment = \"selectize-plugin-a11y library\"),\n    person(\"Denis\", \"Ineshin\", role = c(\"ctb\", \"cph\"),\n           comment = \"ion.rangeSlider library\"),\n    person(\"Sami\", \"Samhuri\", role = c(\"ctb\", \"cph\"),\n           comment = \"Javascript strftime library\"),\n    person(, \"SpryMedia Limited\", role = c(\"ctb\", \"cph\"),\n           comment = \"DataTables library\"),\n    person(\"Ivan\", \"Sagalaev\", role = c(\"ctb\", \"cph\"),\n           comment = \"highlight.js library\"),\n    person(\"R Core Team\", role = c(\"ctb\", \"cph\"),\n           comment = \"tar implementation from R\")\n  )",
         "Description": "Makes it incredibly easy to build interactive web\n    applications with R. Automatic \"reactive\" binding between inputs and\n    outputs and extensive prebuilt widgets make it possible to build\n    beautiful, responsive, and powerful applications with minimal effort.",
         "License": "MIT + file LICENSE",
@@ -3165,12 +3166,12 @@
         "Encoding": "UTF-8",
         "Collate": "'app-handle.R' 'globals.R' 'app-state.R' 'app_template.R'\n'bind-cache.R' 'bind-event.R' 'bookmark-state-local.R'\n'bookmark-state.R' 'bootstrap-deprecated.R'\n'bootstrap-layout.R' 'conditions.R' 'map.R' 'utils.R'\n'bootstrap.R' 'busy-indicators-spinners.R' 'busy-indicators.R'\n'cache-utils.R' 'deprecated.R' 'devmode.R' 'diagnose.R'\n'extended-task.R' 'fileupload.R' 'graph.R' 'reactives.R'\n'reactive-domains.R' 'history.R' 'hooks.R' 'html-deps.R'\n'image-interact-opts.R' 'image-interact.R' 'imageutils.R'\n'input-action.R' 'input-checkbox.R' 'input-checkboxgroup.R'\n'input-date.R' 'input-daterange.R' 'input-file.R'\n'input-numeric.R' 'input-password.R' 'input-radiobuttons.R'\n'input-select.R' 'input-slider.R' 'input-submit.R'\n'input-text.R' 'input-textarea.R' 'input-utils.R'\n'insert-tab.R' 'insert-ui.R' 'jqueryui.R' 'knitr.R'\n'middleware-shiny.R' 'middleware.R' 'timer.R' 'shiny.R'\n'mock-session.R' 'modal.R' 'modules.R' 'notifications.R'\n'otel-attr-srcref.R' 'otel-collect.R' 'otel-enable.R'\n'otel-error.R' 'otel-label.R' 'otel-reactive-update.R'\n'otel-session.R' 'otel-shiny.R' 'otel-with.R' 'priorityqueue.R'\n'progress.R' 'react.R' 'reexports.R' 'render-cached-plot.R'\n'render-plot.R' 'render-table.R' 'run-url.R' 'runapp.R'\n'serializers.R' 'server-input-handlers.R'\n'server-resource-paths.R' 'server.R' 'shiny-options.R'\n'shiny-package.R' 'shinyapp.R' 'shinyui.R' 'shinywrappers.R'\n'showcase.R' 'snapshot.R' 'staticimports.R' 'tar.R'\n'test-export.R' 'test-server.R' 'test.R' 'update-input.R'\n'utils-lang.R' 'utils-tags.R' 'version_bs_date_picker.R'\n'version_ion_range_slider.R' 'version_jquery.R'\n'version_jqueryui.R' 'version_selectize.R' 'version_strftime.R'\n'viewer.R' 'websocket-origin.R'",
         "NeedsCompilation": "no",
-        "Packaged": "2026-12-09 23:42:42 UTC; cpsievert",
+        "Packaged": "2026-12-15 22:53:56 UTC; cpsievert",
         "Author": "Winston Chang [aut] (ORCID: <https://orcid.org/0000-0002-1576-2126>),\n  Joe Cheng [aut],\n  JJ Allaire [aut],\n  Carson Sievert [aut, cre] (ORCID:\n    <https://orcid.org/0000-0002-4958-2844>),\n  Barret Schloerke [aut] (ORCID: <https://orcid.org/0000-0001-9986-114X>),\n  Garrick Aden-Buie [aut] (ORCID:\n    <https://orcid.org/0000-0002-7111-0077>),\n  Yihui Xie [aut],\n  Jeff Allen [aut],\n  Jonathan McPherson [aut],\n  Alan Dipert [aut],\n  Barbara Borges [aut],\n  Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>),\n  jQuery Foundation [cph] (jQuery library and jQuery UI library),\n  jQuery contributors [ctb, cph] (jQuery library; authors listed in\n    inst/www/shared/jquery-AUTHORS.txt),\n  jQuery UI contributors [ctb, cph] (jQuery UI library; authors listed in\n    inst/www/shared/jqueryui/AUTHORS.txt),\n  Mark Otto [ctb] (Bootstrap library),\n  Jacob Thornton [ctb] (Bootstrap library),\n  Bootstrap contributors [ctb] (Bootstrap library),\n  Twitter, Inc [cph] (Bootstrap library),\n  Prem Nawaz Khan [ctb] (Bootstrap accessibility plugin),\n  Victor Tsaran [ctb] (Bootstrap accessibility plugin),\n  Dennis Lembree [ctb] (Bootstrap accessibility plugin),\n  Srinivasu Chakravarthula [ctb] (Bootstrap accessibility plugin),\n  Cathy O'Connor [ctb] (Bootstrap accessibility plugin),\n  PayPal, Inc [cph] (Bootstrap accessibility plugin),\n  Stefan Petre [ctb, cph] (Bootstrap-datepicker library),\n  Andrew Rowls [ctb, cph] (Bootstrap-datepicker library),\n  Brian Reavis [ctb, cph] (selectize.js library),\n  Salmen Bejaoui [ctb, cph] (selectize-plugin-a11y library),\n  Denis Ineshin [ctb, cph] (ion.rangeSlider library),\n  Sami Samhuri [ctb, cph] (Javascript strftime library),\n  SpryMedia Limited [ctb, cph] (DataTables library),\n  Ivan Sagalaev [ctb, cph] (highlight.js library),\n  R Core Team [ctb, cph] (tar implementation from R)",
         "Maintainer": "Carson Sievert <carson@posit.co>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-12-10 16:10:08 UTC",
-        "Built": "R 4.6.0; ; 2026-12-11 03:32:16 UTC; unix"
+        "Date/Publication": "2026-12-16 11:30:02 UTC",
+        "Built": "R 4.6.0; ; 2026-12-17 03:35:50 UTC; unix"
       }
     },
     "shinyWidgets": {
@@ -3179,7 +3180,7 @@
       "description": {
         "Package": "shinyWidgets",
         "Title": "Custom Inputs Widgets for Shiny",
-        "Version": "0.9.1",
+        "Version": "0.9.2",
         "Authors@R": "c(\n  person(\"Victor\", \"Perrier\", email = \"victor.perrier@dreamrs.fr\", role = c(\"aut\", \"cre\", \"cph\")),\n  person(\"Fanny\", \"Meyer\", role = \"aut\"),\n  person(\"David\", \"Granjon\", role = \"aut\"),\n  person(\"Ian\", \"Fellows\", role = \"ctb\", comment = \"Methods for mutating vertical tabs & updateMultiInput\"),\n  person(\"Wil\", \"Davis\", role = \"ctb\", comment = \"numericRangeInput function\"),\n  person(\"Spencer\", \"Matthews\", role = \"ctb\", comment = \"autoNumeric methods\"),\n  person(family = \"JavaScript and CSS libraries authors\", role = c(\"ctb\", \"cph\"), comment = \"All authors are listed in LICENSE.md\")\n  )",
         "Description": "Collection of custom input controls and user interface components for 'Shiny' applications. \n  Give your applications a unique and colorful style !",
         "URL": "https://github.com/dreamRs/shinyWidgets,\nhttps://dreamrs.github.io/shinyWidgets/",
@@ -3187,17 +3188,17 @@
         "License": "GPL-3",
         "Encoding": "UTF-8",
         "LazyData": "true",
-        "RoxygenNote": "7.3.3",
-        "Depends": "R (>= 3.1.0)",
+        "Depends": "R (>= 3.5.0)",
         "Imports": "bslib, sass, shiny (>= 1.6.0), htmltools (>= 0.5.1), jsonlite,\ngrDevices, rlang",
         "Suggests": "testthat, covr, ggplot2, DT, scales, shinydashboard,\nshinydashboardPlus",
+        "Config/roxygen2/version": "8.1.1",
         "NeedsCompilation": "no",
-        "Packaged": "2026-03-06 05:06:15 UTC; perri",
+        "Packaged": "2026-12-16 06:28:42 UTC; perri",
         "Author": "Victor Perrier [aut, cre, cph],\n  Fanny Meyer [aut],\n  David Granjon [aut],\n  Ian Fellows [ctb] (Methods for mutating vertical tabs &\n    updateMultiInput),\n  Wil Davis [ctb] (numericRangeInput function),\n  Spencer Matthews [ctb] (autoNumeric methods),\n  JavaScript and CSS libraries authors [ctb, cph] (All authors are listed\n    in LICENSE.md)",
         "Maintainer": "Victor Perrier <victor.perrier@dreamrs.fr>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-03-09 08:30:02 UTC",
-        "Built": "R 4.6.0; ; 2026-08-12 20:29:55 UTC; unix"
+        "Date/Publication": "2026-12-16 07:40:02 UTC",
+        "Built": "R 4.6.0; ; 2026-12-17 03:41:37 UTC; unix"
       }
     },
     "shinycssloaders": {
@@ -3426,14 +3427,14 @@
       }
     },
     "terra": {
-      "Source": "CRAN",
-      "Repository": "https://cran.rstudio.com",
+      "Source": "RSPM",
+      "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Package": "terra",
         "Type": "Package",
         "Title": "Spatial Data Analysis",
-        "Version": "1.9-62",
-        "Date": "2026-11-25",
+        "Version": "1.9-67",
+        "Date": "2026-12-16",
         "Depends": "R (>= 3.5.0), methods",
         "Suggests": "parallel, tinytest, ncdf4, sf (>= 0.9-8), igraph, deldir,\nXML, leaflet (>= 2.2.1), htmlwidgets, future, future.apply",
         "LinkingTo": "Rcpp",
@@ -3449,11 +3450,11 @@
         "LazyLoad": "yes",
         "Authors@R": "c(\n\tperson(\"Robert J.\", \"Hijmans\", role=c(\"cre\", \"aut\"),  \n\t\t\temail=\"r.hijmans@gmail.com\", comment=c(ORCID=\"0000-0001-5872-2872\")),\t\t\t\n    person(\"Andrew\", \"Brown\", role=\"aut\", comment=c(ORCID=\"0000-0002-4565-533X\")),\n    person(c(\"A.\", \"Márcia\"), \"Barbosa\", role=\"aut\", comment=c(ORCID=\"0000-0001-8972-7713\")),\n    person(\"Emanuele\", \"Cordano\", role=\"aut\",comment=c(ORCID=\"0000-0002-3508-5898\")),\n    person(\"Krzysztof\", \"Dyba\", role=\"aut\", comment=c(ORCID=\"0000-0002-8614-3816\")),\n    person(\"Michael D.\", \"Sumner\", role=\"aut\", comment=c(ORCID=\"0000-0002-2471-7511\")),\t\n    person(\"Roger\", \"Bivand\", role=\"ctb\", comment=c(ORCID=\"0000-0003-2392-6140\")),\n    person(\"Michael\", \"Chirico\", role=\"ctb\", comment=c(ORCID=\"0000-0003-0787-087X\")),\n    person(\"Edzer\", \"Pebesma\", role=\"ctb\", comment=c(ORCID=\"0000-0001-8049-7069\")),\n    person(\"Barry\", \"Rowlingson\", role=\"ctb\", comment=c(ORCID=\"0000-0002-8586-6625\")))",
         "NeedsCompilation": "yes",
-        "Packaged": "2026-11-25 17:11:04 UTC; rhijm",
+        "Packaged": "2026-12-16 08:50:45 UTC; rhijm",
         "Author": "Robert J. Hijmans [cre, aut] (ORCID:\n    <https://orcid.org/0000-0001-5872-2872>),\n  Andrew Brown [aut] (ORCID: <https://orcid.org/0000-0002-4565-533X>),\n  A. Márcia Barbosa [aut] (ORCID:\n    <https://orcid.org/0000-0001-8972-7713>),\n  Emanuele Cordano [aut] (ORCID: <https://orcid.org/0000-0002-3508-5898>),\n  Krzysztof Dyba [aut] (ORCID: <https://orcid.org/0000-0002-8614-3816>),\n  Michael D. Sumner [aut] (ORCID:\n    <https://orcid.org/0000-0002-2471-7511>),\n  Roger Bivand [ctb] (ORCID: <https://orcid.org/0000-0003-2392-6140>),\n  Michael Chirico [ctb] (ORCID: <https://orcid.org/0000-0003-0787-087X>),\n  Edzer Pebesma [ctb] (ORCID: <https://orcid.org/0000-0001-8049-7069>),\n  Barry Rowlingson [ctb] (ORCID: <https://orcid.org/0000-0002-8586-6625>)",
-        "Repository": "CRAN",
-        "Date/Publication": "2026-12-15 19:40:25 UTC",
-        "Built": "R 4.6.2; x86_64-pc-linux-gnu; 2026-12-16 02:59:18 UTC; unix"
+        "Repository": "RSPM",
+        "Date/Publication": "2026-12-17 08:00:02 UTC",
+        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-18 03:39:03 UTC; unix"
       }
     },
     "textshaping": {
@@ -3701,7 +3702,7 @@
       "Repository": "https://packagemanager.posit.co/cran/latest",
       "description": {
         "Package": "units",
-        "Version": "1.1-0",
+        "Version": "1.1-1",
         "Title": "Measurement Units for R Vectors",
         "Authors@R": "c(person(\"Edzer\", \"Pebesma\", role = c(\"aut\", \"cre\"), email = \"edzer.pebesma@uni-muenster.de\", comment = c(ORCID = \"0000-0001-8049-7069\")),\n    person(\"Thomas\", \"Mailund\", role = \"aut\", email = \"mailund@birc.au.dk\"),\n    person(\"Tomasz\", \"Kalinowski\", role = \"aut\"),\n    person(\"James\", \"Hiebert\", role = \"ctb\"),\n    person(\"Iñaki\", \"Ucar\", role = \"aut\", email = \"iucar@fedoraproject.org\", comment = c(ORCID = \"0000-0001-6403-5550\")),\n    person(\"Thomas Lin\", \"Pedersen\", role = \"ctb\")\n    )",
         "Depends": "R (>= 3.5.0)",
@@ -3718,12 +3719,12 @@
         "Config/testthat/edition": "3",
         "Config/roxygen2/version": "8.1.2",
         "NeedsCompilation": "yes",
-        "Packaged": "2026-12-12 16:58:01 UTC; edzer",
+        "Packaged": "2026-12-15 15:20:00 UTC; edzer",
         "Author": "Edzer Pebesma [aut, cre] (ORCID:\n    <https://orcid.org/0000-0001-8049-7069>),\n  Thomas Mailund [aut],\n  Tomasz Kalinowski [aut],\n  James Hiebert [ctb],\n  Iñaki Ucar [aut] (ORCID: <https://orcid.org/0000-0001-6403-5550>),\n  Thomas Lin Pedersen [ctb]",
         "Maintainer": "Edzer Pebesma <edzer.pebesma@uni-muenster.de>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-12-14 07:10:02 UTC",
-        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-15 03:36:11 UTC; unix"
+        "Date/Publication": "2026-12-16 12:30:02 UTC",
+        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-17 03:30:54 UTC; unix"
       }
     },
     "utf8": {
@@ -3968,7 +3969,7 @@
         "Package": "xfun",
         "Type": "Package",
         "Title": "Supporting Functions for Packages Maintained by 'Yihui Xie'",
-        "Version": "0.63",
+        "Version": "0.64",
         "Authors@R": "c(\n  person(\"Yihui\", \"Xie\", role = c(\"aut\", \"cre\", \"cph\"), email = \"xie@yihui.name\", comment = c(ORCID = \"0000-0003-0645-5666\", URL = \"https://yihui.org\")),\n  person(\"Wush\", \"Wu\", role = \"ctb\"),\n  person(\"Daijiang\", \"Li\", role = \"ctb\"),\n  person(\"Xianying\", \"Tan\", role = \"ctb\"),\n  person(\"Salim\", \"Brüggemann\", role = \"ctb\", email = \"salim-b@pm.me\", comment = c(ORCID = \"0000-0002-5329-5987\")),\n  person(\"Christophe\", \"Dervieux\", role = \"ctb\"),\n  person()\n  )",
         "Description": "Miscellaneous functions commonly used in other packages maintained by 'Yihui Xie'.",
         "Depends": "R (>= 3.2.0)",
@@ -3977,14 +3978,14 @@
         "URL": "https://github.com/yihui/xfun",
         "BugReports": "https://github.com/yihui/xfun/issues",
         "Encoding": "UTF-8",
-        "Config/roxygen2/version": "8.1.1",
+        "Config/roxygen2/version": "8.1.2",
         "NeedsCompilation": "yes",
-        "Packaged": "2026-11-30 03:56:56 UTC; yihui",
+        "Packaged": "2026-12-17 06:21:46 UTC; yihui",
         "Author": "Yihui Xie [aut, cre, cph] (ORCID:\n    <https://orcid.org/0000-0003-0645-5666>, URL: https://yihui.org),\n  Wush Wu [ctb],\n  Daijiang Li [ctb],\n  Xianying Tan [ctb],\n  Salim Brüggemann [ctb] (ORCID: <https://orcid.org/0000-0002-5329-5987>),\n  Christophe Dervieux [ctb]",
         "Maintainer": "Yihui Xie <xie@yihui.name>",
         "Repository": "RSPM",
-        "Date/Publication": "2026-11-30 04:50:02 UTC",
-        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-01 16:19:34 UTC; unix"
+        "Date/Publication": "2026-12-17 07:10:02 UTC",
+        "Built": "R 4.6.0; x86_64-pc-linux-gnu; 2026-12-18 03:38:19 UTC; unix"
       }
     },
     "xml2": {
@@ -4075,16 +4076,16 @@
   },
   "files": {
     "allnow_he.csv": {
-      "checksum": "74b38c8b07ad96e80fed48b63199cfc0"
+      "checksum": "31e61e1159ecdc5144e9dfd6503d6ee2"
     },
     "allnow.csv": {
-      "checksum": "5c8e0682f03076507ed57fffa98cbe24"
+      "checksum": "04bdb1093b3eee86bfc7d1d63a3c52e5"
     },
     "allsum_he.csv": {
-      "checksum": "4795d334aa9b0ab4846b8d1c49cd94aa"
+      "checksum": "057d4cdf7f7f82ad79af57055e75c321"
     },
     "allsum.csv": {
-      "checksum": "a2649677c8c9764ece697138bf3a04c7"
+      "checksum": "95cbd386b02c1745f4628aba09173440"
     },
     "app.R": {
       "checksum": "5241062b6ff6dfb2d3fdb3b74383f85a"
@@ -4096,7 +4097,7 @@
       "checksum": "bbc1acc09ac69f83493245a6ac22fe46"
     },
     "combinedclean.csv": {
-      "checksum": "da4f2a23a90faa22d75b9517f806170c"
+      "checksum": "fbba6645f0c99adfb66df9c1ccba4347"
     },
     "data_dictionary.csv": {
       "checksum": "69874af0332a6f2541eaa43be2698803"
@@ -4105,55 +4106,55 @@
       "checksum": "ca82da5e420a3ed875257de21dfe06c4"
     },
     "facultydata.csv": {
-      "checksum": "64c783177bd486cd368fc4656c80f192"
+      "checksum": "50b8208ca2d7edcda6c0620374f00681"
     },
     "he_institution_weekly_totals.csv": {
-      "checksum": "df33ad0a2479f931368a809a13cb4225"
+      "checksum": "75a0297bded56714d3aba8eeaf01d048"
     },
     "he_job_duration_spells.csv": {
-      "checksum": "4b4fe680c6b4d43c1d3621b25b0a638c"
+      "checksum": "18c1f0917b2400bd26cee095a6bda884"
     },
     "he_jobtype_weekly_totals.csv": {
-      "checksum": "b40992ac856fe717a37609169676c6b1"
+      "checksum": "72df5caf5c82005758a2c8cb2a40c4b3"
     },
     "he_recent_postings.csv": {
-      "checksum": "154b134c995b057505cba8ca8f2c5a41"
+      "checksum": "92b865c6d359ecd9428d8ca526f0771f"
     },
     "hedata.xlsx": {
-      "checksum": "2d384d1f77bd6051a54c1b8826b9e049"
+      "checksum": "4d620cec6273f181c0ef86851f85602a"
     },
     "ipeds_staff_salaries.csv": {
       "checksum": "b5a8e82b453c6862ca3cea904094a171"
     },
     "job_duration_spells.csv": {
-      "checksum": "207cfdcc8dc7ddd7b08014d1431313c1"
+      "checksum": "a87a6db6769b81cc57463ab2b24e3baf"
     },
     "k12_district_weekly_totals.csv": {
-      "checksum": "8d9aeadce9cdfa2db23aa9754a47267a"
+      "checksum": "b50429f1cbd98e1b12a43b9955fe22da"
     },
     "k12_jobtype_weekly_totals.csv": {
-      "checksum": "b62e896421964e68dc381e53278e5f8c"
+      "checksum": "99c2da625c751d78eede65d688fdff18"
     },
     "k12_recent_postings.csv": {
-      "checksum": "375129759af9b34c7308c693f85130af"
+      "checksum": "d6674da2f68a80a69eab9e80827a24d8"
     },
     "k12_salary_history.csv": {
       "checksum": "9e49d9d39ad05d745044d4a2cbea6e9b"
     },
     "k12jobanalysis.csv": {
-      "checksum": "bd97fc602db2fc8d211fb2f988c497a8"
+      "checksum": "1fae892842dd6be99bb0ec53eb195eda"
     },
     "listing_durations_he.csv": {
-      "checksum": "189c1b9b92b56b756eade30280bc1e83"
+      "checksum": "44e491d3a6859580a02f4ed1eb8ca206"
     },
     "listing_durations_k12.csv": {
-      "checksum": "c4a5f766124d185b1a5e4067fb4a353d"
+      "checksum": "e3c80b634efe05e20eb98eddeeac6c97"
     },
     "oews_role_wages.csv": {
       "checksum": "e76d522f393eef5f4b3d04f6b08c35da"
     },
     "posting_first_seen.csv": {
-      "checksum": "3cc45e625bfbc08b972d87f272422a82"
+      "checksum": "53874ce7c9015997c484278b2b9d6ebe"
     },
     "qcew_county_school_pay.csv": {
       "checksum": "878f496a43d7d58b3cad681aa38ea910"
@@ -4162,10 +4163,10 @@
       "checksum": "beb4ef9eeea0ea470948e176475a7f86"
     },
     "salarymap2.csv": {
-      "checksum": "729e4bafa971d9df13fe55a7381385f6"
+      "checksum": "5f2f56b664761e38858d11233d9da63e"
     },
     "source_retrieved_dates.csv": {
-      "checksum": "33629e53446d8b2563295d93a7ce69db"
+      "checksum": "c5afb25048e9c467ad18bfb9dc4dca9b"
     },
     "uw_salary_book.csv": {
       "checksum": "56027ba3824b3367afc2b83495196c86"
